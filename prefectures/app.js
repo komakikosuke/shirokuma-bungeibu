@@ -23,7 +23,7 @@
     return {
       key: raw.key, url, title: raw.title.slice(0, 500), publishedAt: raw.publishedAt,
       author: {handle: author.handle, name: author.name.slice(0, 150), avatarUrl: imageUrl(author.avatarUrl)},
-      imageUrl: imageUrl(raw.imageUrl), tags, isPaid: raw.isPaid === true
+      imageUrl: imageUrl(raw.imageUrl), tags, isPaid: raw.isPaid === true, isMember: raw.isMember === true
     };
   }
   function normalizeArticle(raw, prefectures) {
@@ -34,7 +34,7 @@
     return {...article, prefectures: codes};
   }
   function parseDocument(data, prefectures) {
-    if (!data || data.version !== 1 || data.sample === true || (data.purpose === "prefecture-atlas-preview" || data.purpose === "prefecture-atlas-history-demo") || data.tag !== TAG || !Array.isArray(data.articles)) throw Error("掲載データの形式が違います");
+    if (!data || data.version !== 1 || data.sample === true || data.previewOnly || data.purpose || data.tag !== TAG || !Array.isArray(data.articles)) throw Error("掲載データの形式が違います");
     const unique = new Map();
     for (const raw of data.articles) {
       const article = normalizeArticle(raw, prefectures);
@@ -67,7 +67,7 @@
     return articles.filter(article => {
       if (state.prefecture && !article.prefectures.includes(state.prefecture)) return false;
       return true;
-    }).sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.key.localeCompare(b.key));
+    }).sort((a, b) => Number(b.isMember === true) - Number(a.isMember === true) || Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.key.localeCompare(b.key));
   }
   function parseHistory(data, prefectures) {
     if (!Array.isArray(data.history) || !Number.isFinite(Date.parse(data.generatedAt))) return [];
@@ -248,14 +248,27 @@
     }
     return node;
   }
-  function authorLink(author) {
+  function authorLink(author, isMember = false) {
     const link = externalLink("", "https://note.com/" + author.handle, "article-author");
-    link.append(avatar(author), element("span", "article-author-name", author.name));
+    const name = element("span", "article-author-name", author.name);
+    link.append(avatar(author), name);
+    if (isMember) {
+      const badge = element("span", "member-check");
+      badge.setAttribute("role", "img"); badge.setAttribute("aria-label", "シロクマ文芸部メンバー");
+      badge.title = "シロクマ文芸部メンバー";
+      name.append(document.createTextNode("\u00a0"), badge);
+    }
     return link;
   }
   function articleCard(article) {
-    const card = element("article", "article-card");
-    card.append(authorLink(article.author));
+    const card = element("article", "article-card" + (article.isMember ? " is-member" : ""));
+    if (article.isMember) {
+      const ribbon = element("div", "member-ribbon");
+      const icon = element("img", "member-club-icon"); icon.src = "../assets/polarbear-icon.png"; icon.alt = "";
+      ribbon.append(icon, element("span", "", "シロクマ文芸部　メンバー記事")); card.append(ribbon);
+    }
+    const content = element("div", "article-content");
+    content.append(authorLink(article.author, article.isMember));
     const body = externalLink("", article.url, "article-body");
     body.append(element("h3", "", article.title));
     const thumb = element("span", "article-thumbnail");
@@ -265,11 +278,11 @@
       img.addEventListener("error", () => img.remove(), {once: true});
       thumb.append(img);
     }
-    body.append(thumb); card.append(body);
+    body.append(thumb); content.append(body);
     const meta = element("div", "article-meta");
     const date = element("time", "", dateLabel.format(new Date(article.publishedAt))); date.dateTime = article.publishedAt; meta.append(date);
     if (article.isPaid) meta.append(element("span", "paid-label", "有料"));
-    meta.append(externalLink("noteで読む", article.url, "article-read")); card.append(meta);
+    meta.append(externalLink("noteで読む", article.url, "article-read")); content.append(meta); card.append(content);
     return card;
   }
   function emptyMessage() {
@@ -353,10 +366,13 @@
       // Data commits made by GitHub Actions need not rebuild the Pages HTML.
       // Read the current feed directly on the public origin, as the home counter does.
       const normalMeta = document.querySelector('meta[name="atlas-feed"]');
+      const previewEnabled = document.querySelector('meta[name="atlas-preview-features"]')?.content === "membership";
+      const preview = previewEnabled ? await import("./membership-preview.mjs?v=1") : null;
+      const previewData = preview ? await preview.readDocument(getJson) : null;
       const feedUrl = normalMeta?.content || (location.hostname === "komakikosuke.github.io"
         ? "https://raw.githubusercontent.com/komakikosuke/shirokuma-bungeibu/main/data/prefecture-atlas.json"
         : "../data/prefecture-atlas.json");
-      const feed = getJson(feedUrl).catch(error => {
+      const feed = previewData ? Promise.resolve(previewData) : getJson(feedUrl).catch(error => {
         if (normalMeta?.dataset.fallback) return getJson(normalMeta.dataset.fallback);
         throw error;
       });
@@ -374,6 +390,16 @@
       $("prefectureTotal").textContent = number.format(stats.prefectures);
       $("updatedAt").textContent = data.generatedAt && Number.isFinite(Date.parse(data.generatedAt)) ? "最終更新 " + updateLabel.format(new Date(data.generatedAt)) + "（日本時間）" : "これから記事が集まります";
       buildMap(); configureHistory(data); renderMapCounts(); renderPrefectureList(); renderView(); renderResults();
+      if (preview) preview.mountControls({
+        showDocument(next) {
+          articles = parseDocument(next, prefectures); stats = summarize(articles, prefectures);
+          state.prefecture = "13"; state.view = "map"; state.limit = 6;
+          closeHistory(); writeHash(); renderMapCounts(); renderPrefectureList(); renderView(); renderResults();
+          $("articleTotal").textContent = number.format(stats.articles);
+          $("creatorTotal").textContent = number.format(stats.creators);
+          $("prefectureTotal").textContent = number.format(stats.prefectures);
+        }
+      });
     } catch (error) {
       console.error("図鑑の読み込みに失敗しました", error);
       $("loadError").hidden = false;

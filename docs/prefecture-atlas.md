@@ -44,3 +44,23 @@
 
 
 公開用画面にはデバッグの入口・バナー・URL切り替え・仮データ生成を含めない。`?debug=history` や `?debug=komaki` が付いていても実際の掲載データだけを表示する。掲載JSONの `sample: true` とプレビュー用途のデータは読み込みエラーとして拒否する。
+
+## メンバー記事の優先表示
+
+`classify_prefecture_members.py` が記事収集の直後に実行され、みんなの部室の非公開メンバー名簿と記事の著者IDを照合する。ActionsのOIDC認証はこのリポジトリの収集ワークフローと main / feature/prefecture-atlas ブランチだけを許可する。名簿全体・入退会情報・認証情報は掲載JSONに含めず、記事ごとの `isMember` 真偽値だけを保存する。照合に失敗した場合は新しい掲載データをコミットせず前回分を保持する。
+
+県別・全国の記事一覧はメンバーを先にし、それぞれの区分で公開日時の新しい順に並べる。メンバー記事には公式アイコン付きの帯、水色の枠と背景、クリエイター名末尾の丸いチェックを付ける。件数・地図の濃さ・履歴は優遇によって変えない。
+
+名簿は20字小説と同じ保存済みのものを共用する。収集のたびにnoteの取得スクリプトを実行する必要はないが、noteの新しい入退会は名簿を再取得・取り込みした後に反映される。保存済み名簿の取得日時は `membership.source.capturedAt`、今回の照合日時は `membership.checkedAt`。正常終了後は `membership.status=ok` と今回の照合日時も確認する。
+
+## メンバー表示の比較（制作確認専用）
+
+通常のHTML・通常ビルドは比較を無効にする。所有者限定の制作プレビューだけ `python3 scripts/build_prefecture_atlas_preview.py --membership-preview` で有効にする。比較モジュール・操作欄・確認データはすべて `<meta name="atlas-preview-features" content="membership">` の一か所で有効化する。
+
+- `?memberPreview=mixed#pref=13`：メンバー＋一般の記事。
+- `?memberPreview=consecutive#pref=13`：メンバー記事が連続する一覧。
+- `?memberPreview=live#pref=13`：実際の掲載JSON。
+
+確認データは既存の公開記事を使うが、メンバー区分・参加県は見た目確認用。収集処理・正式な掲載JSON・実際の名簿には一切書き戻さない。ファイルは `tests/fixtures/prefecture-atlas-membership-preview.json` にまとめる。
+
+**一括削除**：ビルド時の `--membership-preview` を外す。比較用meta・データ・モジュールは同梱されなくなる。手作業の場合も上記metaを一行削除すれば、確認操作・仮データ・URL切り替えがすべて無効になる。既に開いた比較URLも実データに戻る。帯やチェックなど本番のメンバー表示は残る。

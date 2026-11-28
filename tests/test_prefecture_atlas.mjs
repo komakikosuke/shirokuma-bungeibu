@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {createRequire} from "node:module";
 import {readFileSync} from "node:fs";
+import {scenarioDocument} from "../prefectures/membership-preview.mjs";
 const require = createRequire(import.meta.url);
 const model = require("../prefectures/app.js");
 const {prefectures} = JSON.parse(readFileSync(new URL("../prefectures/map.json", import.meta.url), "utf8"));
@@ -9,6 +10,15 @@ const sample = (key, handle, tags, extra = {}) => ({
   key, url: "https://note.com/" + handle + "/n/" + key, title: "京都の旅",
   publishedAt: "2026-11-24T20:00:00+09:00",
   author: {handle, name: "旅人"}, tags: [model.TAG, ...tags], ...extra
+});
+
+test("membership comparison scenarios are isolated from collected data", () => {
+  const source = {articles:[{key:"one"},{key:"two"},{key:"three"}],history:[{at:"original"}]};
+  const before = JSON.stringify(source);
+  assert.deepEqual(scenarioDocument(source,"mixed").articles.map(a => a.isMember),[true,false,false]);
+  assert.deepEqual(scenarioDocument(source,"consecutive").articles.map(a => a.isMember),[true,true,true]);
+  assert.equal(JSON.stringify(source),before);
+  assert.deepEqual(scenarioDocument(source,"mixed").history,[]);
 });
 
 test("multiple prefectures count once globally and once in each prefecture", () => {
@@ -104,4 +114,23 @@ test("production page and runtime have no debug entry or URL switch", () => {
   const runtime = readFileSync(new URL("../prefectures/app.js", import.meta.url), "utf8");
   for (const text of ["debugNotice", "historyDemoLink", "atlas-debug-feed"]) assert.equal(page.includes(text), false);
   for (const text of ["historyDemo", "parseDebugDocument", "buildHistoryDemo", 'get("debug")']) assert.equal(runtime.includes(text), false);
+});
+
+
+test("members sort first, then date, and only boolean true grants the highlight", () => {
+  const older = model.normalizeArticle(sample("n400", "member", ["東京都"], {publishedAt: "2026-11-20T00:00:00Z", isMember: true}), prefectures);
+  const newer = model.normalizeArticle(sample("n401", "member2", ["東京都"], {isMember: true}), prefectures);
+  const regular = model.normalizeArticle(sample("n402", "regular", ["東京都"], {publishedAt: "2026-11-29T00:00:00Z", isMember: "true"}), prefectures);
+  assert.deepEqual(model.filterArticles([regular, older, newer], {prefecture:"13"}).map(a => a.key), ["n401","n400","n402"]);
+  assert.equal(regular.isMember, false);
+});
+test("member check is attached after the full creator name and preview is gated by one meta flag", () => {
+  const runtime = readFileSync(new URL("../prefectures/app.js", import.meta.url), "utf8");
+  const page = readFileSync(new URL("../prefectures/index.html", import.meta.url), "utf8");
+  assert.ok(runtime.includes('meta[name="atlas-preview-features"]'));
+  assert.equal(page.includes('name="atlas-preview-features"'), false);
+  assert.ok(runtime.indexOf('element("span", "article-author-name", author.name)') < runtime.indexOf('name.append(document.createTextNode('));
+  const fixture = JSON.parse(readFileSync(new URL("./fixtures/prefecture-atlas-membership-preview.json", import.meta.url), "utf8"));
+  assert.throws(() => model.parseDocument(fixture, prefectures));
+  assert.equal(model.parseDocument(scenarioDocument(fixture, "mixed"), prefectures).length,3);
 });
