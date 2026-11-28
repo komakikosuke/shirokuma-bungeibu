@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-11-27T22:51:04Z",
+  "generatedAt": "2026-11-28T19:30:44Z",
   "articles": [],
   "sync": {
     "status": "ok",
@@ -10,5 +10,13 @@
     "checkedArticles": 0,
     "failedArticles": 0
   },
-  "history": []
+  "history": [],
+  "membership": {
+    "status": "ok",
+    "checkedAt": "2026-11-28T19:30:45.546Z",
+    "source": {
+      "snapshotId": "a5292364-7d2a-4af0-a7ea-6f01877ff0c3",
+      "capturedAt": 1795495972832
+    }
+  }
 }
