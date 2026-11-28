@@ -256,7 +256,10 @@
       const badge = element("span", "member-check");
       badge.setAttribute("role", "img"); badge.setAttribute("aria-label", "シロクマ文芸部メンバー");
       badge.title = "シロクマ文芸部メンバー";
-      name.append(document.createTextNode("\u00a0"), badge);
+      const characters = [...author.name];
+      const tail = element("span", "member-name-tail", characters.pop());
+      tail.append(document.createTextNode("\u00a0"), badge);
+      name.replaceChildren(document.createTextNode(characters.join("")), tail);
     }
     return link;
   }

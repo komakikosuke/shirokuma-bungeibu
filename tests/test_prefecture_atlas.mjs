@@ -129,7 +129,7 @@ test("member check is attached after the full creator name and preview is gated 
   const page = readFileSync(new URL("../prefectures/index.html", import.meta.url), "utf8");
   assert.ok(runtime.includes('meta[name="atlas-preview-features"]'));
   assert.equal(page.includes('name="atlas-preview-features"'), false);
-  assert.ok(runtime.indexOf('element("span", "article-author-name", author.name)') < runtime.indexOf('name.append(document.createTextNode('));
+  assert.ok(runtime.indexOf('element("span", "article-author-name", author.name)') < runtime.indexOf('tail.append(document.createTextNode('));
   const fixture = JSON.parse(readFileSync(new URL("./fixtures/prefecture-atlas-membership-preview.json", import.meta.url), "utf8"));
   assert.throws(() => model.parseDocument(fixture, prefectures));
   assert.equal(model.parseDocument(scenarioDocument(fixture, "mixed"), prefectures).length,3);
