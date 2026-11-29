@@ -6,10 +6,30 @@ on:
     paths:
       - "scripts/sync-candidates.py"
       - "scripts/build-magazine-eligible.py"
+      - "scripts/mac/first-comment-collector.js"
+      - "scripts/mac/first-comment-result.js"
+      - "scripts/mac/first-comment-retry.js"
+      - "scripts/build_first_comment_macros.py"
+      - "mac/first-comment-safety.kmmacros"
+      - "tests/test_candidate_collection.py"
+      - "tests/first_comment_cases.js"
+      - "tests/test_first_comment_collector.mjs"
+      - ".github/workflows/sync-candidates.yml"
+  pull_request:
+    paths:
+      - "scripts/sync-candidates.py"
+      - "scripts/mac/**"
+      - "scripts/build_first_comment_macros.py"
+      - "mac/first-comment-safety.kmmacros"
+      - "tests/test_candidate_collection.py"
+      - "tests/first_comment_cases.js"
+      - "tests/test_first_comment_collector.mjs"
       - ".github/workflows/sync-candidates.yml"
   schedule:
-    # JST 00:30, 06:30, 12:30, 18:30
-    - cron: "30 3,9,15,21 * * *"
+    # Checks persisted state every five minutes. Normal note collection remains
+    # JST 00:30 / 06:30 / 12:30 / 18:30. Other ticks make zero note requests
+    # unless continuing a saved batch or resuming an expired 30-minute pause.
+    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
@@ -19,16 +39,31 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  collect:
+  test:
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
     runs-on: ubuntu-latest
-    timeout-minutes: 17
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
-      - name: Discover public first-comment candidates
-        run: python3 scripts/sync-candidates.py
+      - name: Test collection policy with fake HTTP and clocks
+        run: |
+          python3 -m unittest discover -s tests -p 'test_candidate_collection.py' -v
+          node --test tests/test_first_comment_collector.mjs
+          python3 scripts/build_first_comment_macros.py --check
+
+  collect:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect due work or save a thirty-minute pause
+        run: python3 scripts/sync-candidates.py --scheduled
       - name: Prepare site-published works for future magazine automation
         run: python3 scripts/build-magazine-eligible.py
-      - name: Save discovered candidates
+      - name: Save completed checks and resume time, including on errors
+        if: always()
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
@@ -37,7 +72,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No candidate changes."
           else
-            git commit -m "Refresh discovered first-comment candidate list"
+            git commit -m "Checkpoint first-comment collection progress"
             for attempt in 1 2 3; do
               if git push origin HEAD:main; then exit 0; fi
               git pull --rebase origin main
@@ -45,3 +80,4 @@ jobs:
             done
             exit 1
           fi
+
