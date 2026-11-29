@@ -1,255 +1,334 @@
 #!/usr/bin/env python3
-"""Collect first-comment featured candidates from public note APIs.
+"""Collect first-comment candidates, checking comments only on the last seven days.
 
-Matches the existing Safari collector's rules:
- - hashtag シロクマ文芸部, current Japanese month (and previous month when the current weekly window crosses a month)
- - oldest comment on a participation article
- - first commenter must be someone other than that article's author
- - their latest participation article published in the same calendar month as the comment, before it
- - one candidate per commenter per JST Thursday 20:00 week (earliest first-comment opportunity)
-Approval decisions are NEVER modified by this collector.
+Keep the monthly article index and existing approval/candidate records. Only
+comment API eligibility has a rolling seven-day publication window. All note
+requests are serial, at least three seconds apart. A 403/429 checkpoints the
+run immediately and prevents further requests for thirty minutes.
 """
+import argparse
 import datetime as dt
 import json
 import pathlib
 import re
 import time
-import urllib.parse
 import urllib.error
+import urllib.parse
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CACHE_FILE = ROOT / "data/candidate-discovery-cache.json"
 OUT_FILE = ROOT / "data/candidates.json"
 TZ = dt.timezone(dt.timedelta(hours=9))
-NOW_JST = dt.datetime.now(TZ)
-MONTH = NOW_JST.strftime("%Y-%m")
-MONTH_START = NOW_JST.replace(day=1,hour=0,minute=0,second=0,microsecond=0)
-
-def week_start(value):
-    """JST Thursday 20:00 start for the window containing value."""
-    local = value.astimezone(TZ)
-    days = (local.weekday() - 3) % 7  # Python Thursday = 3
-    start = (local - dt.timedelta(days=days)).replace(hour=20,minute=0,second=0,microsecond=0)
-    return start if local >= start else start - dt.timedelta(days=7)
-
-SCAN_START = min(MONTH_START,week_start(NOW_JST))
-EARLIEST_MONTH = SCAN_START.strftime("%Y-%m")
-
-def week_key(timestamp):
-    try:
-        parsed = dt.datetime.fromisoformat(str(timestamp).replace("Z","+00:00"))
-        if parsed.tzinfo is None:
-            parsed = parsed.replace(tzinfo=TZ)
-        return week_start(parsed).date().isoformat()
-    except (ValueError,TypeError):
-        return None
-
+UTC = dt.timezone.utc
 TAG = "シロクマ文芸部"
 MAX_PAGES = 20
 URL = "https://note.com"
 HANDLE = re.compile(r"^[a-zA-Z0-9_-]{2,100}$")
 KEY = re.compile(r"^[a-zA-Z0-9]+$")
+COMMENT_LOOKBACK = dt.timedelta(days=7)
+COMMENT_RECHECK_SECONDS = 6 * 3600
+REQUEST_GAP_SECONDS = 3
+COOLDOWN_SECONDS = 30 * 60
+MAX_REQUESTS = 80
+RUN_BUDGET_SECONDS = 240
 
 
-def get(path):
-    url = URL + path
-    req = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Version/18.1 Safari/605.1.15",
-        "Accept": "application/json",
-        "Referer": "https://note.com/",
-    })
-    last_error = None
-    for attempt in range(3):
-        try:
-            with urllib.request.urlopen(req, timeout=25) as r:
-                return json.load(r)
-        except urllib.error.HTTPError as exc:
-            last_error = exc
-            if exc.code not in (429, 503) or attempt == 2:
-                raise
-        except Exception as exc:
-            last_error = exc
-            if attempt == 2:
-                raise
-        time.sleep((attempt+1)*2)
-    raise last_error
+def utcnow():
+    return dt.datetime.now(UTC)
+
+
+def iso(value):
+    return value.astimezone(UTC).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+def to_time(value):
+    try:
+        parsed = dt.datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=TZ)
+        return parsed.timestamp()
+    except (TypeError, ValueError, OverflowError):
+        return float("-inf")
+
+
+def week_start(value):
+    local = value.astimezone(TZ)
+    start = (local - dt.timedelta(days=(local.weekday() - 3) % 7)).replace(
+        hour=20, minute=0, second=0, microsecond=0)
+    return start if local >= start else start - dt.timedelta(days=7)
+
+
+def week_key(value):
+    stamp = to_time(value)
+    return week_start(dt.datetime.fromtimestamp(stamp, TZ)).date().isoformat() if stamp != float("-inf") else None
+
+
+def scheduled_slot(now):
+    local = now.astimezone(TZ)
+    slot = local.replace(hour=(local.hour // 6) * 6, minute=30, second=0, microsecond=0)
+    return slot if local >= slot else slot - dt.timedelta(hours=6)
 
 
 def read_json(path, default):
     try:
-        d = json.loads(path.read_text(encoding="utf-8"))
-        return d if isinstance(d, dict) else default
+        result = json.loads(path.read_text(encoding="utf-8"))
+        return result if isinstance(result, dict) else default
     except (OSError, ValueError):
         return default
+
+
+def write_json(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(path.name + ".tmp")
+    temporary.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    temporary.replace(path)
+
+
+def is_handle(value):
+    return isinstance(value, str) and bool(HANDLE.fullmatch(value))
+
+
+def is_key(value):
+    return isinstance(value, str) and bool(KEY.fullmatch(value))
 
 
 def canonical_note_url(handle, key):
     return f"https://note.com/{handle}/n/{key}"
 
 
-def is_handle(s):
-    return isinstance(s, str) and bool(HANDLE.fullmatch(s))
+def comment_eligible(note, now):
+    published = to_time(note.get("publishedAt"))
+    return (now - COMMENT_LOOKBACK).timestamp() <= published <= now.timestamp()
 
 
-def is_key(s):
-    return isinstance(s, str) and bool(KEY.fullmatch(s))
+def comment_due(note, previous, now):
+    if not comment_eligible(note, now):
+        return False
+    if previous.get("firstCommenter") and previous.get("firstCommentAt"):
+        return False
+    if to_time(previous.get("retryAfter")) > now.timestamp():
+        return False
+    checked = to_time(previous.get("checkedAt"))
+    return now.timestamp() - checked >= COMMENT_RECHECK_SECONDS
 
 
-def to_time(s):
-    try:
-        return dt.datetime.fromisoformat(str(s).replace("Z", "+00:00")).timestamp()
-    except (TypeError, ValueError):
-        return float("-inf")
+class BudgetReached(Exception):
+    pass
 
 
-def scan():
-    old = read_json(CACHE_FILE, {})
-    cache = old.get("months", {}) if isinstance(old.get("months"), dict) else {}
-    prior_notes = {}
-    prior_comments = {}
-    for month in sorted({MONTH, EARLIEST_MONTH}):
-        month_cache = cache.get(month,{}) if isinstance(cache.get(month),dict) else {}
-        if isinstance(month_cache.get("notes"),dict):
-            prior_notes.update(month_cache["notes"])
-        if isinstance(month_cache.get("comments"),dict):
-            prior_comments.update(month_cache["comments"])
-    notes = dict(prior_notes)
-    comments = dict(prior_comments)
+class AccessPaused(Exception):
+    def __init__(self, status, path, resume_after):
+        self.status, self.path, self.resume_after = status, path, resume_after
+        super().__init__(f"HTTP {status}; resume after {iso(resume_after)}")
 
-    seen_boundary = False
-    page_count = 0
-    for page in range(1, MAX_PAGES+1):
-        tag = urllib.parse.quote(TAG, safe="")
-        j = get(f"/api/v3/hashtags/{tag}/notes?order=new&page={page}")
-        d = j.get("data") or {}
-        items = d.get("notes") or []
-        if not isinstance(items, list):
-            raise RuntimeError("Unexpected hashtag response")
-        page_count += 1
-        for row in items:
-            if not isinstance(row, dict):
-                continue
-            published = str(row.get("publish_at") or "")
-            month = published[:7]
-            if month < EARLIEST_MONTH:
-                seen_boundary = True
-                break
-            if to_time(published) < SCAN_START.timestamp():
-                continue
-            key = row.get("key")
-            handle = (row.get("user") or {}).get("urlname") if isinstance(row.get("user"), dict) else None
-            if not is_handle(handle) or not is_key(key):
-                continue
-            notes[key] = {
-                "key": key,
-                "title": str(row.get("name") or "")[:300],
-                "handle": handle,
-                "publishedAt": published,
-                "url": canonical_note_url(handle, key),
-            }
-        if seen_boundary or not items or d.get("is_last_page") or d.get("next_page") is None:
-            seen_boundary = True
-            break
-        time.sleep(.2)
-    if not seen_boundary:
-        raise RuntimeError("Reached hashtag API 20-page limit; preserving previous candidate data")
-    print(f"Window scan since {SCAN_START.isoformat()}, pages {page_count}, notes {len(notes)}", flush=True)
 
-    now = dt.datetime.now(dt.timezone.utc)
-    count_checked, failed = 0, []
-    for key, note in sorted(notes.items(), key=lambda kv: kv[1].get("publishedAt",""), reverse=True):
-        prev = comments.get(key, {})
-        first = prev.get("firstCommenter")
-        when = prev.get("firstCommentAt")
-        if first and when:
-            continue
-        checked = to_time(prev.get("checkedAt"))
-        if checked > 0 and now.timestamp()-checked < 6*3600:
-            continue
+class NoteClient:
+    def __init__(self, clock=utcnow, monotonic=time.monotonic, sleep=time.sleep,
+                 opener=urllib.request.urlopen, max_requests=MAX_REQUESTS,
+                 budget_seconds=RUN_BUDGET_SECONDS):
+        self.clock, self.monotonic, self.sleep, self.opener = clock, monotonic, sleep, opener
+        self.max_requests, self.deadline = max_requests, monotonic() + budget_seconds
+        self.next_request, self.requests, self.pause = monotonic(), 0, None
+
+    def get(self, path):
+        if self.pause:
+            raise self.pause
+        if self.requests >= self.max_requests or self.monotonic() >= self.deadline:
+            raise BudgetReached()
+        wait = max(0, self.next_request - self.monotonic())
+        if self.monotonic() + wait >= self.deadline:
+            raise BudgetReached()
+        if wait:
+            self.sleep(wait)
+        self.next_request = self.monotonic() + REQUEST_GAP_SECONDS
+        self.requests += 1
+        request = urllib.request.Request(URL + path, headers={
+            "User-Agent": "Mozilla/5.0 (compatible; ShirokumaFirstComment/2.0)",
+            "Accept": "application/json", "Referer": URL + "/"})
         try:
-            j = get(f"/api/v3/notes/{key}/note_comments?order=oldest&per_page=1")
-            items = j.get("data") or []
-            if not isinstance(items, list):
-                raise RuntimeError("Unexpected comment list")
-            first_row = items[0] if items else {}
-            commenter = first_row.get("user") or {}
-            person = commenter.get("urlname") if isinstance(commenter,dict) else None
-            at = first_row.get("created_at")
-            comments[key] = {
-                "firstCommenter":person if is_handle(person) else None,
-                "firstCommentAt":str(at) if at else None,
-                "checkedAt":now.isoformat(timespec="seconds").replace("+00:00","Z"),
-                "commentCount":j.get("total_count", len(items)),
-            }
-            count_checked += 1
-        except Exception as exc:
-            failed.append(f"{key}: {exc}")
-        time.sleep(.15)
-    print(f"Checked {count_checked} comments; failures {len(failed)}", flush=True)
+            with self.opener(request, timeout=25) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            print(f"note request {self.requests}: HTTP {error.code} {path}", flush=True)
+            if error.code in (403, 429):
+                self.pause = AccessPaused(error.code, path, self.clock() + dt.timedelta(seconds=COOLDOWN_SECONDS))
+                raise self.pause from error
+            raise
 
-    notes_by_author={}
+
+def should_run(control, previous_output, now, scheduled):
+    resume = to_time(control.get("resumeAfter"))
+    if control.get("state") == "paused":
+        return now.timestamp() >= resume
+    if control.get("pending"):
+        return True
+    if not scheduled:
+        return True
+    previous = control.get("lastScheduledSlot")
+    if not previous and to_time(previous_output.get("generatedAt")) != float("-inf"):
+        previous = iso(scheduled_slot(dt.datetime.fromtimestamp(to_time(previous_output["generatedAt"]), UTC)))
+    return previous != iso(scheduled_slot(now))
+
+
+def candidate_output(notes, comments, previous, scan_start, now):
+    by_author = {}
     for note in notes.values():
-        notes_by_author.setdefault(note["handle"],[]).append(note)
-    for arr in notes_by_author.values():
-        arr.sort(key=lambda x:to_time(x["publishedAt"]),reverse=True)
-
+        by_author.setdefault(note["handle"], []).append(note)
+    for works in by_author.values():
+        works.sort(key=lambda work: to_time(work["publishedAt"]), reverse=True)
     discovered = []
     for note in notes.values():
-        r = comments.get(note["key"]) or {}
-        first = r.get("firstCommenter")
-        when = r.get("firstCommentAt")
-        if not is_handle(first) or first==note["handle"] or not isinstance(when,str) or to_time(when)<SCAN_START.timestamp():
+        comment = comments.get(note["key"], {})
+        person, when = comment.get("firstCommenter"), comment.get("firstCommentAt")
+        if not is_handle(person) or person == note["handle"] or to_time(when) < scan_start.timestamp():
             continue
-        prior = [n for n in notes_by_author.get(first,[]) if n["publishedAt"][:7]==dt.datetime.fromtimestamp(to_time(when),TZ).strftime("%Y-%m") and to_time(n["publishedAt"])<=to_time(when)]
-        if not prior:
-            continue
-        work=prior[0]
-        discovered.append({
-            "month":dt.datetime.fromtimestamp(to_time(when),TZ).strftime("%Y-%m"),"weekStart":week_key(when),"handle":first,"title":work["title"],"url":work["url"],
-            "firstCommentAt":when,"commentedNoteUrl":note["url"]
-        })
-    discovered.sort(key=lambda w:to_time(w["firstCommentAt"]))
-    first_per_author={}
-    for w in discovered:
-        first_per_author.setdefault(w["weekStart"]+"|"+w["handle"],w)
-
-    # Do not remove any previously discovered candidates if a public API yields partial results.
-    prev_out=read_json(OUT_FILE,{})
-    old_works=prev_out.get("works",[]) if isinstance(prev_out.get("works"),list) else []
-    candidates={}
-    for w in old_works:
-        if isinstance(w,dict) and isinstance(w.get("month"),str) and is_handle(w.get("handle")):
-            period=w.get("weekStart") or week_key(w.get("firstCommentAt"))
+        month = dt.datetime.fromtimestamp(to_time(when), TZ).strftime("%Y-%m")
+        work = next((work for work in by_author.get(person, [])
+                     if dt.datetime.fromtimestamp(to_time(work["publishedAt"]), TZ).strftime("%Y-%m") == month
+                     and to_time(work["publishedAt"]) <= to_time(when)), None)
+        if work:
+            discovered.append({"month": month, "weekStart": week_key(when), "handle": person,
+                               "title": work["title"], "url": work["url"],
+                               "firstCommentAt": when, "commentedNoteUrl": note["url"]})
+    candidates = {}
+    for work in previous.get("works", []):
+        if isinstance(work, dict) and is_handle(work.get("handle")):
+            period = work.get("weekStart") or week_key(work.get("firstCommentAt"))
             if period:
-                candidates.setdefault(period+"|"+w["handle"],{**w,"weekStart":period})
-    for w in first_per_author.values():
-        candidates.setdefault(w["weekStart"]+"|"+w["handle"],w)
-
-    for note in notes.values():
-        period_month=note["publishedAt"][:7]
-        if period_month==MONTH:
-            month_store=cache.setdefault(MONTH,{"notes":{},"comments":{}})
-        else:
-            month_store=cache.setdefault(period_month,{"notes":{},"comments":{}})
-        month_store.setdefault("notes",{})[note["key"]]=note
-        if note["key"] in comments:
-            month_store.setdefault("comments",{})[note["key"]]=comments[note["key"]]
-    # Preserve older months in the cache, but keep new monthly notes separated.
-    CACHE_FILE.parent.mkdir(parents=True,exist_ok=True)
-    CACHE_FILE.write_text(json.dumps({"version":1,"months":cache},ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
-    out={
-        "version":1,
-        "generatedAt":now.isoformat(timespec="seconds").replace("+00:00","Z"),
-        "works":sorted(candidates.values(),key=lambda w:w.get("firstCommentAt",""),reverse=True)
-    }
-    OUT_FILE.write_text(json.dumps(out,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
-    print(f"Weekly candidates newly discovered in scan: {len(first_per_author)}. Total stored: {len(out['works'])}",flush=True)
-    if failed:
-        print("Some comment checks failed. Previous data was preserved.",flush=True)
-        for x in failed[:5]:
-            print(x,flush=True)
+                candidates.setdefault(period + "|" + work["handle"], dict(work, weekStart=period))
+    for work in sorted(discovered, key=lambda work: to_time(work["firstCommentAt"])):
+        candidates.setdefault(work["weekStart"] + "|" + work["handle"], work)
+    return {"version": 1, "generatedAt": iso(now),
+            "works": sorted(candidates.values(), key=lambda work: work.get("firstCommentAt", ""), reverse=True)}
 
 
-if __name__=="__main__":
-    scan()
+def scan(scheduled=False, clock=utcnow, client=None):
+    now = clock()
+    local = now.astimezone(TZ)
+    month_start = local.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+    scan_start = min(month_start, week_start(now), now - COMMENT_LOOKBACK)
+    old = read_json(CACHE_FILE, {})
+    cache = old.get("months", {}) if isinstance(old.get("months"), dict) else {}
+    control = dict(old.get("collectionControl") or {})
+    previous_output = read_json(OUT_FILE, {"works": []})
+    if not should_run(control, previous_output, now, scheduled):
+        print(json.dumps({"state": "waiting", "resumeAfter": control.get("resumeAfter"),
+                          "noteRequests": 0}, ensure_ascii=False), flush=True)
+        return "waiting"
+    continuing = control.get("pending") is True and control.get("phase") == "comments"
+    interrupted_index = control.get("pending") is True and control.get("phase") == "articles"
+    stop_at_known = control.get("articleIndexComplete") and not interrupted_index
+    notes, comments = {}, {}
+    for month in sorted({local.strftime("%Y-%m"), scan_start.astimezone(TZ).strftime("%Y-%m")}):
+        stored = cache.get(month, {})
+        notes.update(stored.get("notes", {}))
+        comments.update(stored.get("comments", {}))
+    known = set(notes)
+    client = client or NoteClient(clock=clock)
+    control.update(version=2, state="running", pending=True, startedAt=iso(now),
+                   commentWindowStart=iso(now - COMMENT_LOOKBACK),
+                   lastScheduledSlot=iso(scheduled_slot(now)), noteRequests=0)
+    control.pop("resumeAfter", None)
+    checked, failed = 0, []
+
+    def persist(rebuild=False):
+        for note in notes.values():
+            month = dt.datetime.fromtimestamp(to_time(note["publishedAt"]), TZ).strftime("%Y-%m")
+            stored = cache.setdefault(month, {"notes": {}, "comments": {}})
+            stored.setdefault("notes", {})[note["key"]] = note
+            if note["key"] in comments:
+                stored.setdefault("comments", {})[note["key"]] = comments[note["key"]]
+        control.update(updatedAt=iso(clock()), noteRequests=client.requests, commentsChecked=checked)
+        write_json(CACHE_FILE, {"version": 1, "months": cache, "collectionControl": control})
+        if rebuild:
+            write_json(OUT_FILE, candidate_output(notes, comments, previous_output, scan_start, clock()))
+
+    try:
+        persist()
+        if not continuing:
+            control["phase"] = "articles"
+            boundary = False
+            for page in range(1, MAX_PAGES + 1):
+                payload = client.get(f"/api/v3/hashtags/{urllib.parse.quote(TAG, safe='')}/notes?order=new&page={page}")
+                data = payload.get("data") or {}
+                rows = data.get("notes") or []
+                if not isinstance(rows, list):
+                    raise RuntimeError("Unexpected hashtag response")
+                for row in rows:
+                    if not isinstance(row, dict):
+                        continue
+                    published = str(row.get("publish_at") or "")
+                    stamp = to_time(published)
+                    if stamp < scan_start.timestamp():
+                        boundary = True
+                        break
+                    key = row.get("key")
+                    person = (row.get("user") or {}).get("urlname")
+                    if stamp > now.timestamp() or not is_key(key) or not is_handle(person):
+                        continue
+                    if key in known and stop_at_known:
+                        boundary = True
+                        break
+                    notes[key] = {"key": key, "title": str(row.get("name") or "")[:300],
+                                  "handle": person, "publishedAt": published,
+                                  "url": canonical_note_url(person, key)}
+                control["pages"] = page
+                persist()
+                if boundary or not rows or data.get("is_last_page") or data.get("next_page") is None:
+                    boundary = True
+                    break
+            if not boundary:
+                raise RuntimeError("Reached hashtag API 20-page limit; preserving previous data")
+            control.update(phase="comments", articleIndexComplete=True, harvestedAt=iso(clock()))
+            persist()
+        eligible = [note for note in notes.values() if comment_eligible(note, now)]
+        control["eligibleArticles"] = len(eligible)
+        for note in sorted(eligible, key=lambda work: to_time(work["publishedAt"]), reverse=True):
+            key = note["key"]
+            previous = comments.get(key, {})
+            if not comment_due(note, previous, now):
+                continue
+            try:
+                payload = client.get(f"/api/v3/notes/{key}/note_comments?order=oldest&per_page=1")
+                rows = payload.get("data") or []
+                if not isinstance(rows, list):
+                    raise RuntimeError("Unexpected comment list")
+                first = rows[0] if rows else {}
+                person = (first.get("user") or {}).get("urlname")
+                comments[key] = {"firstCommenter": person if is_handle(person) else None,
+                                 "firstCommentAt": str(first["created_at"]) if first.get("created_at") else None,
+                                 "checkedAt": iso(clock()), "commentCount": payload.get("total_count", len(rows))}
+                checked += 1
+            except (AccessPaused, BudgetReached):
+                raise
+            except Exception as error:
+                failed.append(f"{key}: {error}")
+                comments[key] = dict(previous, lastError=str(error)[:200], lastAttemptAt=iso(clock()),
+                                     retryAfter=iso(clock() + dt.timedelta(seconds=COMMENT_RECHECK_SECONDS)))
+            persist()
+        control.update(state="success" if not failed else "partial", pending=False,
+                       phase="complete", finishedAt=iso(clock()), failureCount=len(failed))
+    except AccessPaused as error:
+        control.update(state="paused", pending=True, resumeAfter=iso(error.resume_after),
+                       lastErrorStatus=error.status, lastErrorPath=error.path)
+    except BudgetReached:
+        control.update(state="pending", pending=True)
+    except Exception as error:
+        control.update(state="error", pending=False, error=str(error)[:300])
+        persist(rebuild=True)
+        raise
+    persist(rebuild=True)
+    print(json.dumps({key: control.get(key) for key in
+                      ("state", "phase", "noteRequests", "eligibleArticles", "commentsChecked", "resumeAfter")},
+                     ensure_ascii=False), flush=True)
+    for error in failed[:5]:
+        print(error, flush=True)
+    return control["state"]
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--scheduled", action="store_true", help="Only collect on the regular slot or a due continuation")
+    scan(scheduled=parser.parse_args().scheduled)
+
