@@ -11,6 +11,7 @@ on:
       - "scripts/sync-candidates.py"
       - "tests/test_twenty_char.py"
       - "tests/test_twenty_char_transport.py"
+      - "data/twenty-char-request.json"
       - ".github/workflows/extract-20char.yml"
       - "twenty-credits/app.js"
       - "tests/test_twenty_playback.mjs"
@@ -46,14 +47,49 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: twenty-char-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      requested: ${{ steps.request.outputs.requested }}
+      event_date: ${{ steps.request.outputs.event_date }}
+      publish: ${{ steps.request.outputs.publish }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 2
+      - name: Read an explicitly changed recovery request
+        id: request
+        if: github.event_name == 'push'
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+        shell: bash
+        run: |
+          if ! git cat-file -e "${PUSH_BEFORE}^{commit}"; then
+            git fetch --no-tags --depth=1 origin "$PUSH_BEFORE"
+          fi
+          changed="$(git diff --name-only --diff-filter=AM "$PUSH_BEFORE" HEAD -- data/twenty-char-request.json)"
+          if [[ "$changed" != "data/twenty-char-request.json" ]]; then exit 0; fi
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, re
+          from datetime import datetime
+          from pathlib import Path
+          request = json.loads(Path("data/twenty-char-request.json").read_text())
+          event_date = request["eventDate"]
+          if (not isinstance(event_date, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", event_date)
+                  or datetime.strptime(event_date, "%Y-%m-%d").weekday() != 1
+                  or type(request.get("publish")) is not bool):
+              raise ValueError("Recovery request requires a Tuesday eventDate and boolean publish")
+          print("requested=true")
+          print("event_date=" + event_date)
+          print("publish=" + str(request["publish"]).lower())
+          PY
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -65,7 +101,7 @@ jobs:
         run: node tests/test_twenty_playback.mjs
 
   extract-and-build:
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || needs.test.outputs.requested == 'true'
     needs: test
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -83,9 +119,10 @@ jobs:
         id: window
         env:
           REQUESTED_DATE: ${{ inputs.event_date }}
+          RECOVERY_DATE: ${{ needs.test.outputs.event_date }}
         shell: bash
         run: |
-          event_date="$REQUESTED_DATE"
+          event_date="${REQUESTED_DATE:-$RECOVERY_DATE}"
           if [[ -z "$event_date" ]]; then
             event_date="$(python -c 'from datetime import datetime,timedelta; from zoneinfo import ZoneInfo; day=datetime.now(ZoneInfo("Asia/Tokyo")).date(); print((day-timedelta(days=(day.weekday()-1)%7)).isoformat())')"
           fi
@@ -134,7 +171,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
       - name: Publish latest end roll
-        if: github.event_name == 'schedule' || inputs.publish
+        if: github.event_name == 'schedule' || inputs.publish || needs.test.outputs.publish == 'true'
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
@@ -154,7 +191,7 @@ jobs:
           exit 1
 
   refresh-published-membership:
-    if: github.event_name == 'push'
+    if: github.event_name == 'push' && needs.test.outputs.requested != 'true'
     needs: test
     runs-on: ubuntu-latest
     permissions:
