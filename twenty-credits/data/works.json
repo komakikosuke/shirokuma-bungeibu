@@ -7,11 +7,11 @@
     "since": "2026-12-01T19:00:00+09:00",
     "until": "2026-12-02T00:00:00+09:00"
   },
-  "generatedAt": "2026-12-01T18:44:21Z",
+  "generatedAt": "2026-12-01T19:09:58Z",
   "countRule": "extended-grapheme-clusters:regex-2024.11.6:unicode-16.0",
   "sourceSummary": {
     "checked": 149,
-    "extracted": 140
+    "extracted": 143
   },
   "works": [
     {
@@ -161,6 +161,18 @@
       "title": "【20字小説】十二月は悲喜こもごも【シロクマ文芸部】",
       "publishedAt": "2026-12-01T20:08:21+09:00",
       "url": "https://note.com/miyunuko/n/nfcc6153c354a"
+    },
+    {
+      "key": "n066ae19c7ff2",
+      "text": "亡き愛猫のヒゲを見つけた、衣替えの午後。",
+      "charCount": 20,
+      "authorName": "ホシガラス",
+      "handle": "ganiwara",
+      "creditGroup": "membership",
+      "sourceType": "extracted",
+      "title": "２０字小説にトライ（#はじめてのnote）",
+      "publishedAt": "2026-12-01T20:10:30+09:00",
+      "url": "https://note.com/ganiwara/n/n066ae19c7ff2"
     },
     {
       "key": "n79665b9f2d03",
@@ -1059,6 +1071,18 @@
       "url": "https://note.com/yukihiran/n/na584aa37d27b"
     },
     {
+      "key": "ne922c5df4e57",
+      "text": "テレビおでんとウチおでん。比較にならん！",
+      "charCount": 20,
+      "authorName": "dora315",
+      "handle": "dora315",
+      "creditGroup": "club",
+      "sourceType": "extracted",
+      "title": "寒い冬の食卓",
+      "publishedAt": "2026-12-01T20:00:30+09:00",
+      "url": "https://note.com/dora315/n/ne922c5df4e57"
+    },
+    {
       "key": "n79bdc36d992c",
       "text": "あん時、物理ちゃんとやっとけばよかったな",
       "charCount": 20,
@@ -1537,6 +1561,18 @@
       "title": "知人B【シロクマ文芸部｜20字小説】",
       "publishedAt": "2026-12-01T20:28:26+09:00",
       "url": "https://note.com/brainy_elk1055/n/neaac3d109400"
+    },
+    {
+      "key": "n45def24d2060",
+      "text": "眼前は真っ赤っか、空は快晴、心も晴れた。",
+      "charCount": 20,
+      "authorName": "イオ@高知県認定障害ピアサポーター",
+      "handle": "lucky_briony6904",
+      "creditGroup": "club",
+      "sourceType": "extracted",
+      "title": "決行の日/シロクマ文芸部",
+      "publishedAt": "2026-12-01T20:29:53+09:00",
+      "url": "https://note.com/lucky_briony6904/n/n45def24d2060"
     },
     {
       "key": "n2f8032e1ed53",
