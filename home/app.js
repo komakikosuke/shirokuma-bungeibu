@@ -50,5 +50,33 @@ async function loadEndrollStatus() {
     console.info("エンドロールの公開状況を取得できませんでした", error);
   }
 }
+function scheduleMapLaunch() {
+  const entry = document.getElementById("mapEntry");
+  if (!entry || entry.hasAttribute("href")) return;
+  // The explicit offset keeps the launch at 20:00 in Japan in every time zone.
+  const launchAt = Date.parse(entry.dataset.launchAt);
+  if (!Number.isFinite(launchAt)) return;
+  let timer;
+  function update() {
+    clearTimeout(timer);
+    const remaining = launchAt - Date.now();
+    if (remaining > 0) {
+      timer = setTimeout(update, Math.min(remaining, 60000));
+      return;
+    }
+    entry.href = "./prefectures/";
+    entry.removeAttribute("aria-disabled");
+    entry.removeAttribute("tabindex");
+    entry.closest(".content-card").classList.remove("coming-soon");
+    document.getElementById("mapEntryButton").classList.remove("coming-label");
+    document.getElementById("mapEntryLabel").textContent = "日本地図を見る";
+    document.removeEventListener("visibilitychange", update);
+    window.removeEventListener("pageshow", update);
+  }
+  document.addEventListener("visibilitychange", update);
+  window.addEventListener("pageshow", update);
+  update();
+}
 loadHashtagCount();
 loadEndrollStatus();
+scheduleMapLaunch();
