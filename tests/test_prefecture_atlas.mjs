@@ -82,8 +82,8 @@ test("renamed campaign tag is required in the browser model", () => {
 
 test('history requires ordered timestamps and all 47 nonnegative counts', () => {
   const counts = Object.fromEntries(prefectures.map(p => [p.code, 0]));
-  const first = {at: '2026-11-30T15:00:00Z', counts};
-  const last = {at: '2026-11-30T18:00:00Z', counts: {...counts, '13': 2}};
+  const first = {at: '2026-12-01T00:51:36Z', counts};
+  const last = {at: '2026-12-01T03:48:34Z', counts: {...counts, '13': 2}};
   const data = {generatedAt: last.at, history: [first, last]};
   assert.equal(model.parseHistory(data, prefectures).length, 2);
   assert.deepEqual(model.parseHistory({...data, history: [last, first]}, prefectures), []);
@@ -220,4 +220,20 @@ test("a backgrounded page rechecks actual time on return and preserves the selec
   assert.equal(page.nodes.get("resultsTitle").textContent, "京都府");
   page.events.pageshow(); page.events.focus();
   assert.equal(page.timers.size, 0);
+});
+
+
+test("history playback starts at December 1 09:51 JST without changing saved frames", () => {
+  const counts = Object.fromEntries(prefectures.map(p => [p.code, 0]));
+  const empty = at => ({at, counts: {...counts}});
+  const old = [empty("2026-11-30T15:00:00Z"), empty("2026-11-30T15:47:18Z"), empty("2026-11-30T18:48:01Z"), empty("2026-11-30T21:54:58Z")];
+  const first = empty("2026-12-01T00:51:36Z");
+  const added = {at:"2026-12-01T03:48:34Z", counts:{...counts, "13":1}};
+  const unchanged = {...added, at:"2026-12-01T06:52:38Z"};
+  const removed = empty("2026-12-01T09:49:16Z");
+  const data = {generatedAt:removed.at, history:[...old, first, added, unchanged, removed]};
+  const before = JSON.stringify(data);
+  assert.deepEqual(model.parseHistory(data, prefectures), [first, added, unchanged, removed]);
+  assert.equal(JSON.stringify(data), before);
+  assert.deepEqual(model.parseHistory({generatedAt:old.at(-1).at, history:old}, prefectures), []);
 });

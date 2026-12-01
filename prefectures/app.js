@@ -4,6 +4,7 @@
   const PAGE_SIZE = 3;
   const MOBILE_SELECTION_DELAY = 450;
   const MEMBER_PRIORITY_MS = 48 * 60 * 60 * 1000;
+  const HISTORY_PLAYBACK_START = Date.parse("2026-12-01T00:51:00Z"); // December 1, 09:51 JST
   const SVG_NS = "http://www.w3.org/2000/svg";
   const normalize = value => String(value || "").normalize("NFKC").trim();
   const tagName = value => normalize(value).replace(/^[#＃]/, "");
@@ -99,7 +100,8 @@
           !codes.every(code => Number.isSafeInteger(frame.counts[code]) && frame.counts[code] >= 0)) return [];
       frames.push({at: frame.at, counts: {...frame.counts}}); previous = time;
     }
-    return frames;
+    // Keep the saved history intact; skip only the empty opening period in playback.
+    return frames.filter(frame => Date.parse(frame.at) >= HISTORY_PLAYBACK_START);
   }
   const model = Object.freeze({TAG, normalizeArticle, parseDocument, summarize, colorLevel, filterArticles, hasMemberPriority, nextPriorityExpiry, topPrefectures, parseHistory});
   if (typeof module !== "undefined" && module.exports) module.exports = model;
