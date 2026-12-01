@@ -1,13 +1,39 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-01T00:51:36Z",
-  "articles": [],
+  "generatedAt": "2026-12-01T03:48:34Z",
+  "articles": [
+    {
+      "key": "nbd16200d955f",
+      "url": "https://note.com/riyuh_8848/n/nbd16200d955f",
+      "title": "【山形旅行記（1）】約束果たして、膝笑う",
+      "publishedAt": "2026-12-01T10:10:24+09:00",
+      "author": {
+        "handle": "riyuh_8848",
+        "name": "りゆう⌇不運だけど不幸じゃない",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/324274509/profile_edf6280beff90c1781dd33bdcc954e4a.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343117253/rectangle_large_type_2_66e10919cdc52eec395c93203978679d.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "わたしの旅行記",
+        "友だち",
+        "山寺",
+        "山形",
+        "旅行記",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "isMember": false
+    }
+  ],
   "sync": {
     "status": "ok",
     "scannedPages": 1,
-    "discoveredArticles": 0,
-    "checkedArticles": 0,
+    "discoveredArticles": 1,
+    "checkedArticles": 1,
     "failedArticles": 0
   },
   "history": [
@@ -270,11 +296,63 @@
         "46": 0,
         "47": 0
       }
+    },
+    {
+      "at": "2026-12-01T03:48:34Z",
+      "counts": {
+        "01": 0,
+        "02": 0,
+        "03": 0,
+        "04": 0,
+        "05": 0,
+        "06": 1,
+        "07": 0,
+        "08": 0,
+        "09": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 0,
+        "23": 0,
+        "24": 0,
+        "25": 0,
+        "26": 0,
+        "27": 0,
+        "28": 0,
+        "29": 0,
+        "30": 0,
+        "31": 0,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0,
+        "40": 0,
+        "41": 0,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 0,
+        "47": 0
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-01T00:51:38.113Z",
+    "checkedAt": "2026-12-01T03:48:35.038Z",
     "source": {
       "snapshotId": "a5292364-7d2a-4af0-a7ea-6f01877ff0c3",
       "capturedAt": 1795495972832
