@@ -55,7 +55,7 @@ def main():
                 raise ValueError("入力ファイルと出力先は分けてください")
         if output == log_path:
             raise ValueError("結果JSONとログは別ファイルにしてください")
-        result = run_extraction(NoteClient(max_requests=args.limit + args.max_pages),
+        result = run_extraction(NoteClient(max_requests=2 * args.limit + args.max_pages),
                                 tag=tag, output=output, log_path=log_path,
                                 max_pages=args.max_pages, limit=args.limit, since=since,
                                 until=until, seeds=seeds, delay=args.delay)

@@ -79,6 +79,22 @@ class TransportTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "収集が完了していない"):
                     build_documents(result, set(), "2026-12-01")
 
+    def test_missing_article_nickname_fetches_a_paced_identity_matched_profile(self):
+        user = {"id": 123, "key": "stable-key", "urlname": "test_author", "nickname": None}
+        row = {"key": "n123", "name": "作品", "user": user,
+               "publish_at": "2026-12-01T20:00:00+09:00"}
+        article = {"data": {**row, "body": "<p>" + "あ" * 20 + "</p>",
+                   "status": "published", "type": "TextNote",
+                   "hashtag_notes": [{"hashtag": {"name": "#２０字小説"}}]}}
+        profile = {"data": {**user, "nickname": "プロフィールの作者名"}}
+        client = self.client([{"data": {"notes": [row], "is_last_page": True}}, article, profile])
+        with tempfile.TemporaryDirectory() as directory:
+            result = self.extract(client, directory)
+        self.assertEqual(result["summary"]["success"], 1)
+        self.assertEqual(result["works"][0]["authorName"], "プロフィールの作者名")
+        self.assertEqual(self.calls[-1][1], "https://note.com/api/v2/creators/test_author")
+        self.assertEqual([call[0] for call in self.calls], [0, 3, 6])
+
 
 if __name__ == "__main__":
     unittest.main()
