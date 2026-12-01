@@ -47,6 +47,21 @@ class FakeServices:
 
 
 class SyncTests(unittest.TestCase):
+    def test_forced_installer_can_retry_local_safari_setup_without_waiting(self):
+        with tempfile.TemporaryDirectory() as directory:
+            state_path = Path(directory) / "state.json"
+            state_path.write_text(json.dumps({
+                "version": 1, "retryAt": NOW + 1800_000,
+                "lastVerifiedDay": None, "pending": None,
+                "lastError": "SAFARI_DOCUMENT_LOST",
+            }), encoding="utf-8")
+            services = FakeServices()
+            result = M.SyncJob(directory).run(
+                collect=services.collect, publish=services.publish,
+                readback=services.readback, now_ms=NOW, force=True,
+            )
+            self.assertEqual(result["status"], "verified")
+
     def setUp(self):
         self.temporary = tempfile.TemporaryDirectory()
         self.addCleanup(self.temporary.cleanup)
