@@ -64,6 +64,7 @@ class AdapterTests(unittest.TestCase):
         snapshot = {"version": 1, "members": []}
         client.publish(snapshot)
         self.assertEqual(requests[0][0].get_header("Authorization"), "Bearer " + "x" * 40)
+        self.assertEqual(requests[0][0].get_header("User-agent"), M.HTTP_USER_AGENT)
         self.assertEqual(requests[1][0].get_header("Content-type"), "application/json")
         self.assertEqual(json.loads(requests[1][0].data), snapshot)
 
