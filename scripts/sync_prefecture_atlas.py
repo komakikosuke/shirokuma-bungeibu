@@ -24,6 +24,32 @@ TAG = "記事で塗る日本地図"
 HANDLE = re.compile(r"^[A-Za-z0-9_-]{1,100}$")
 KEY = re.compile(r"^n[A-Za-z0-9]+$")
 UTC = dt.timezone.utc
+COLLECTION_TIME = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
+
+
+def collection_time(value):
+    """Unknown legacy timestamps stay unknown; never infer them from publication."""
+    if not isinstance(value, str) or not COLLECTION_TIME.fullmatch(value):
+        return None
+    try:
+        dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return value
+
+
+def collection_times(previous):
+    # Retain keys of removed articles too, so rejoining cannot restart priority.
+    times = previous.get("firstCollectedAtByKey", {})
+    if not isinstance(times, dict) or any(
+        not KEY.fullmatch(str(key)) or (at is not None and collection_time(at) is None)
+        for key, at in times.items()
+    ):
+        raise ValueError("初回収集日時の記録が不正です")
+    times = dict(times)
+    for article in previous["articles"]:
+        times.setdefault(article["key"], collection_time(article.get("firstCollectedAt")))
+    return times
 
 
 def normalize_tag(value: str) -> str:
@@ -188,6 +214,7 @@ class NoteClient:
 def sync_atlas(client, previous, prefectures, now=None, max_pages=200):
     if previous.get("version") != 1 or previous.get("tag") != TAG or not isinstance(previous.get("articles"), list):
         raise ValueError("前回の図鑑データの形式が違います")
+    first_collected = collection_times(previous)
     seeds, page_count = client.discover(max_pages=max_pages)
     queue = {seed["key"]: seed for seed in seeds}
     old = {}
@@ -216,12 +243,17 @@ def sync_atlas(client, previous, prefectures, now=None, max_pages=200):
     if failed and not checked:
         raise RuntimeError("記事の確認にすべて失敗しました。前回の掲載データは保持します")
     timestamp = (now or dt.datetime.now(UTC)).astimezone(UTC).isoformat(timespec="seconds").replace("+00:00", "Z")
+    for key, article in result.items():
+        first_collected.setdefault(key, timestamp)
+        article = {**article, "firstCollectedAt": first_collected[key]}
+        result[key] = article
     articles = sorted(result.values(), key=lambda article: (article["publishedAt"], article["key"]), reverse=True)
     document = {
         "version": 1,
         "tag": TAG,
         "generatedAt": timestamp,
         "articles": articles,
+        "firstCollectedAtByKey": first_collected,
         "sync": {
             "status": "partial" if failed else "ok",
             "scannedPages": page_count,
