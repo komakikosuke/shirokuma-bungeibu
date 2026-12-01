@@ -1,8 +1,58 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-01T20:32:46Z",
+  "generatedAt": "2026-12-01T21:53:39Z",
   "articles": [
+    {
+      "key": "n0e61c7ff77e3",
+      "url": "https://note.com/serene_tiger5389/n/n0e61c7ff77e3",
+      "title": "大阪･北新地の蜆楽通り | 記事で塗る日本地図",
+      "publishedAt": "2026-12-02T06:02:36+09:00",
+      "author": {
+        "handle": "serene_tiger5389",
+        "name": "urutorabonjin",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/204848745/profile_4187a38b73013c143e4b02a60e5faa58.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/342154894/rectangle_large_type_2_f99ee1d762cee54398d4a0f4327b502e.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "北新地",
+        "大阪府",
+        "曾根崎恵美寿",
+        "蜆楽通り",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-01T21:53:39Z",
+      "isMember": false
+    },
+    {
+      "key": "nb49a42d1a630",
+      "url": "https://note.com/happy_crow8048/n/nb49a42d1a630",
+      "title": "十二月・記事で塗る日本地図「シロクマ文芸部」",
+      "publishedAt": "2026-12-02T05:50:16+09:00",
+      "author": {
+        "handle": "happy_crow8048",
+        "name": "Shinta83",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/194285851/profile_16f05773f65462a9482f6e960cbee6e0.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343372660/rectangle_large_type_2_47ed94de9542f89d81c631ac7775b5a2.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "北海道",
+        "日常写真",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-01T21:53:39Z",
+      "isMember": true
+    },
     {
       "key": "n97e3505c8b01",
       "url": "https://note.com/3104deepblue/n/n97e3505c8b01",
@@ -653,13 +703,15 @@
     "nbd16200d955f": "2026-12-01T03:48:34Z",
     "n37002d35b278": "2026-12-01T15:52:51Z",
     "n11e827d4637a": "2026-12-01T15:52:51Z",
-    "nce7bb21fe53f": "2026-12-01T15:52:51Z"
+    "nce7bb21fe53f": "2026-12-01T15:52:51Z",
+    "n0e61c7ff77e3": "2026-12-01T21:53:39Z",
+    "nb49a42d1a630": "2026-12-01T21:53:39Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 1,
-    "discoveredArticles": 23,
-    "checkedArticles": 23,
+    "discoveredArticles": 25,
+    "checkedArticles": 25,
     "failedArticles": 0
   },
   "history": [
@@ -1338,11 +1390,63 @@
         "46": 0,
         "47": 0
       }
+    },
+    {
+      "at": "2026-12-01T21:53:39Z",
+      "counts": {
+        "01": 4,
+        "02": 1,
+        "03": 0,
+        "04": 1,
+        "05": 1,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 0,
+        "10": 0,
+        "11": 3,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 1,
+        "16": 0,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 1,
+        "23": 2,
+        "24": 1,
+        "25": 0,
+        "26": 1,
+        "27": 1,
+        "28": 0,
+        "29": 1,
+        "30": 0,
+        "31": 1,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 2,
+        "40": 0,
+        "41": 0,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 0,
+        "47": 0
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-01T20:32:47.772Z",
+    "checkedAt": "2026-12-01T21:53:40.458Z",
     "source": {
       "snapshotId": "20239e84-90d1-489d-abe8-865b2b400847",
       "capturedAt": 1796115268206
