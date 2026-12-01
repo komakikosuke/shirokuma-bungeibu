@@ -22,7 +22,7 @@ from membership_sync_state import OWNER, SyncError, SyncJob
 SITE_ORIGIN = "https://shirokuma-writing-room.komakikosuke.chatgpt.site"
 KEYCHAIN_SERVICE = "jp.komakikosuke.shirokuma-membership-sync"
 KEYCHAIN_ACCOUNT = "ROOM_MEMBERSHIP_SYNC_TOKEN"
-NOTE_MEMBERS_URL = "https://note.com/membership/settings/members?shirokuma_sync=1"
+NOTE_MEMBERS_URL = "https://note.com/membership/settings/members"
 NOTE_MEMBERS_PATH = "/membership/settings/members"
 RESULT_KEY = "__shirokumaMembershipRosterSync"
 # The public Sites edge rejects Python's default urllib user agent before the
@@ -57,46 +57,45 @@ def _run_osascript(source, timeout=45):
 
 
 class SafariController:
-    """A dedicated marked Safari document used only for this collection run."""
+    """A dedicated Safari window tracked by its stable AppleScript window id."""
 
-    marker = "shirokuma_sync=1"
+    def __init__(self):
+        self.window_id = None
 
     def open(self):
         source = f'''tell application "Safari"
   if not running then launch
-  set targetDocument to missing value
-  repeat with candidate in documents
-    try
-      if (URL of candidate contains {_apple_string(self.marker)}) then set targetDocument to candidate
-    end try
-  end repeat
-  if targetDocument is missing value then
-    set targetDocument to make new document with properties {{URL:{_apple_string(NOTE_MEMBERS_URL)}}}
-  else
-    set URL of targetDocument to {_apple_string(NOTE_MEMBERS_URL)}
-  end if
-  return "opened"
+  make new document with properties {{URL:{_apple_string(NOTE_MEMBERS_URL)}}}
+  return (id of front window) as text
 end tell'''
-        _run_osascript(source)
+        raw = _run_osascript(source)
+        try:
+            self.window_id = int(raw)
+        except (TypeError, ValueError):
+            raise SyncError("SAFARI_WINDOW_ID_FAILED") from None
 
     def evaluate(self, javascript):
+        if self.window_id is None:
+            raise SyncError("SAFARI_DOCUMENT_LOST")
         source = f'''tell application "Safari"
-  set targetDocument to missing value
-  repeat with candidate in documents
+  set targetWindow to missing value
+  repeat with candidate in windows
     try
-      if (URL of candidate contains {_apple_string(self.marker)}) then set targetDocument to candidate
+      if (id of candidate) is {self.window_id} then set targetWindow to candidate
     end try
   end repeat
-  if targetDocument is missing value then return "__MISSING__"
-  return do JavaScript {_apple_string(javascript)} in targetDocument
+  if targetWindow is missing value then return "__MISSING__"
+  return do JavaScript {_apple_string(javascript)} in current tab of targetWindow
 end tell'''
         return _run_osascript(source)
 
     def close(self):
+        if self.window_id is None:
+            return
         source = f'''tell application "Safari"
-  repeat with candidate in documents
+  repeat with candidate in windows
     try
-      if (URL of candidate contains {_apple_string(self.marker)}) then close candidate
+      if (id of candidate) is {self.window_id} then close candidate
     end try
   end repeat
 end tell'''
@@ -104,6 +103,8 @@ end tell'''
             _run_osascript(source)
         except SyncError:
             pass
+        finally:
+            self.window_id = None
 
 
 class SafariRosterCollector:
