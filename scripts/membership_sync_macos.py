@@ -25,6 +25,13 @@ KEYCHAIN_ACCOUNT = "ROOM_MEMBERSHIP_SYNC_TOKEN"
 NOTE_MEMBERS_URL = "https://note.com/membership/settings/members?shirokuma_sync=1"
 NOTE_MEMBERS_PATH = "/membership/settings/members"
 RESULT_KEY = "__shirokumaMembershipRosterSync"
+# The public Sites edge rejects Python's default urllib user agent before the
+# request reaches the Room worker.  Match the owner's Safari client so the
+# authenticated admin request is dispatched to the existing route.
+HTTP_USER_AGENT = (
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+    "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
+)
 
 
 def _apple_string(value):
@@ -186,6 +193,7 @@ class RoomRosterClient:
         request = urllib.request.Request(self.endpoint, data=body, method=method, headers={
             "Accept": "application/json",
             "Authorization": "Bearer " + self.token,
+            "User-Agent": HTTP_USER_AGENT,
             **({"Content-Type": "application/json"} if body is not None else {}),
         })
         try:
@@ -267,3 +275,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     sys.exit(main())
+918020bba1a5f9b78c53a694f5536783fbbcc498
