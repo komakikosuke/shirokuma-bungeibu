@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-01T18:49:06Z",
+  "generatedAt": "2026-12-01T20:19:59Z",
   "articles": [
     {
       "key": "n97e3505c8b01",
@@ -28,6 +28,7 @@
         "01"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": true
     },
     {
@@ -50,6 +51,7 @@
         "24"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -76,6 +78,7 @@
         "02"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": true
     },
     {
@@ -101,6 +104,7 @@
         "39"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -128,6 +132,7 @@
         "22"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": true
     },
     {
@@ -162,6 +167,7 @@
         "31"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -190,6 +196,7 @@
         "15"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": true
     },
     {
@@ -229,6 +236,7 @@
         "39"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -253,6 +261,7 @@
         "29"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -277,6 +286,7 @@
         "18"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -300,6 +310,7 @@
         "04"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -323,6 +334,7 @@
         "05"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -344,6 +356,7 @@
         "26"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -378,6 +391,7 @@
         "01"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -412,6 +426,7 @@
         "23"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -439,6 +454,7 @@
         "01"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": true
     },
     {
@@ -465,6 +481,7 @@
         "06"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -490,6 +507,7 @@
         "06"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -515,6 +533,7 @@
         "06"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -546,6 +565,7 @@
         "11"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -576,6 +596,7 @@
         "11"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     },
     {
@@ -606,9 +627,34 @@
         "11"
       ],
       "isPaid": false,
+      "firstCollectedAt": null,
       "isMember": false
     }
   ],
+  "firstCollectedAtByKey": {
+    "n97e3505c8b01": null,
+    "neee4485db54b": null,
+    "ne5e82b649703": null,
+    "ndb613951932f": null,
+    "nbee757a016b1": null,
+    "n6ea900089410": null,
+    "n79665b9f2d03": null,
+    "n10df046d0aea": null,
+    "nf22bdf495ae6": null,
+    "nc0be902b041e": null,
+    "n6876fd9b1158": null,
+    "neaac297adc88": null,
+    "n4bf336bddc32": null,
+    "n004da2947286": null,
+    "ne5a714f7dae7": null,
+    "n206f5bbc471f": null,
+    "n47276144e41a": null,
+    "n8184dddd0968": null,
+    "nbd16200d955f": null,
+    "n37002d35b278": null,
+    "n11e827d4637a": null,
+    "nce7bb21fe53f": null
+  },
   "sync": {
     "status": "ok",
     "scannedPages": 1,
@@ -1188,11 +1234,63 @@
         "46": 0,
         "47": 0
       }
+    },
+    {
+      "at": "2026-12-01T20:19:59Z",
+      "counts": {
+        "01": 3,
+        "02": 1,
+        "03": 0,
+        "04": 1,
+        "05": 1,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 0,
+        "10": 0,
+        "11": 3,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 1,
+        "16": 0,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 1,
+        "23": 2,
+        "24": 1,
+        "25": 0,
+        "26": 1,
+        "27": 0,
+        "28": 0,
+        "29": 1,
+        "30": 0,
+        "31": 1,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 2,
+        "40": 0,
+        "41": 0,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 0,
+        "47": 0
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-01T18:49:06.715Z",
+    "checkedAt": "2026-12-01T20:20:00.639Z",
     "source": {
       "snapshotId": "20239e84-90d1-489d-abe8-865b2b400847",
       "capturedAt": 1796115268206
