@@ -113,7 +113,7 @@ class CollectionTests(unittest.TestCase):
                 self.assertEqual(state, 'paused')
                 self.assertEqual(len(http.calls), 2)
                 self.assertIn('nnew', saved['months']['2026-11']['comments'])
-                self.assertNotIn('nnext', saved['months']['2026-11']['comments'])
+                self.assertNotIn('checkedAt', saved['months']['2026-11']['comments']['nnext'])
                 due = collector.to_time(saved['collectionControl']['resumeAfter'])
                 self.assertEqual(due - clock.clock().timestamp(), 1800)
                 state, http, _ = self.run_scan(clock, [])
@@ -136,6 +136,61 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual(state, 'paused')
         self.assertEqual(len(http.calls), 1)
         self.assertEqual(collector.to_time(saved['collectionControl']['resumeAfter']) - first_due, 1800)
+
+    def test_forbidden_article_does_not_starve_other_comments_after_cooldown(self):
+        clock = Clock()
+        self.seed([note('nblocked', '2026-11-29T12:00:00+09:00'),
+                   note('nnext', '2026-11-28T12:00:00+09:00')])
+        state, http, saved = self.run_scan(clock, [403])
+        self.assertEqual(state, 'paused')
+        failure = saved['months']['2026-11']['comments']['nblocked']
+        self.assertEqual(failure['lastErrorStatus'], 403)
+        self.assertNotIn('firstCommenter', failure)
+        clock.sleep(1800)
+        state, http, saved = self.run_scan(clock, [dict(data=[], total_count=0), 403])
+        self.assertEqual(state, 'paused')
+        self.assertIn('/nnext/', http.calls[0][1])
+        self.assertIn('/nblocked/', http.calls[1][1])
+        self.assertIn('checkedAt', saved['months']['2026-11']['comments']['nnext'])
+
+    def test_long_pause_does_not_recheck_recent_empty_articles_before_unchecked(self):
+        clock = Clock()
+        self.seed([note('nnew', '2026-11-29T12:00:00+09:00'),
+                   note('nolder', '2026-11-28T12:00:00+09:00')])
+        state, _, _ = self.run_scan(clock, [dict(data=[], total_count=0)], max_requests=1)
+        self.assertEqual(state, 'pending')
+        clock.sleep(7 * 3600)
+        state, http, _ = self.run_scan(clock, [dict(data=[], total_count=0)], max_requests=1)
+        self.assertEqual(state, 'pending')
+        self.assertIn('/nolder/', http.calls[0][1])
+
+    def test_paused_backlog_refreshes_new_articles_in_later_scheduled_slot(self):
+        clock = Clock('2026-12-02T06:30:00+09:00')
+        self.seed([note('nblocked', '2026-11-28T12:00:00+09:00')],
+                  comments=dict(nblocked=dict(lastAttemptAt='2026-12-01T20:00:00Z')),
+                  control=dict(state='paused', phase='comments', pending=True,
+                               articleIndexComplete=True, harvestedAt='2026-11-29T05:33:03Z',
+                               resumeAfter='2026-12-01T20:30:00Z'))
+        row = dict(key='nnewsource', publish_at='2026-12-02T05:00:00+09:00',
+                   user=dict(urlname='new_writer'), name='new work')
+        state, http, saved = self.run_scan(clock, [
+            dict(data=dict(notes=[row], next_page=None)), dict(data=[], total_count=0), 403])
+        self.assertEqual(state, 'paused')
+        self.assertIn('/hashtags/', http.calls[0][1])
+        self.assertIn('/nnewsource/', http.calls[1][1])
+        self.assertIn('nnewsource', saved['months']['2026-12']['notes'])
+        self.assertGreater(collector.to_time(saved['collectionControl']['harvestedAt']),
+                           collector.to_time('2026-11-29T05:33:03Z'))
+
+    def test_cooldown_blocks_even_stale_article_refresh(self):
+        clock = Clock('2026-12-02T06:00:00+09:00')
+        self.seed([], control=dict(state='paused', phase='comments', pending=True,
+                                   harvestedAt='2026-11-29T05:33:03Z',
+                                   resumeAfter='2026-12-02T00:00:00Z'))
+        before = collector.CACHE_FILE.read_bytes()
+        state, http, _ = self.run_scan(clock, [])
+        self.assertEqual((state, len(http.calls)), ('waiting', 0))
+        self.assertEqual(before, collector.CACHE_FILE.read_bytes())
 
     def test_budget_checkpoint_continues_in_later_batch(self):
         clock = Clock()
@@ -203,7 +258,8 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual(state, 'partial')
         self.assertEqual(saved['months']['2026-11']['comments']['n1']['commentCount'], 0)
         state, http, _ = self.run_scan(clock, [dict(data=dict(notes=[], next_page=None))])
-        self.assertEqual((state, len(http.calls)), ('success', 1))
+        self.assertEqual((state, len(http.calls)), ('partial', 1))
+        self.assertEqual(saved['months']['2026-11']['comments']['n1']['commentCount'], 0)
         self.assertNotIn('note_comments', http.calls[0][1])
 
 

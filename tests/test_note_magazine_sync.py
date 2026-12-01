@@ -240,6 +240,52 @@ class StateAndScheduleTests(unittest.TestCase):
         if operation == 'open':return '42'
         return 'ok'
 
+    def test_featured_only_preserves_baseline_and_never_loads_other_channels(self):
+        works = {row['url']: row for row in feed(4)['works']}
+        urls = sorted(works)
+        sync.save_state(dict(version=1, baselineAt='2026-11-15T00:00:00Z',
+                             seen=urls[:2], added=[urls[1]], failures=[]), sync.STATE_FILE)
+        with patch.object(sync, 'load_feed', return_value=works), \
+                patch.object(sync, 'load_room_feed') as room, \
+                patch.object(sync, 'load_endroll_feed') as endroll, \
+                patch.object(sync.sys, 'platform', 'darwin'), \
+                patch.object(sync, 'applescript', side_effect=self.safari), \
+                patch.object(sync.time, 'sleep'), \
+                patch.object(sync, 'process', return_value='already') as process:
+            sync.main(featured_only=True)
+        room.assert_not_called()
+        endroll.assert_not_called()
+        self.assertEqual([call.args[1]['url'] for call in process.call_args_list], urls[2:])
+        self.assertTrue(all(call.args[2] == sync.TARGET for call in process.call_args_list))
+        self.assertFalse(sync.ROOM_STATE_FILE.exists())
+        self.assertFalse(sync.ENDROLL_STATE_FILE.exists())
+        self.assertNotIn(urls[0], sync._load_state(sync.STATE_FILE)['added'])
+
+    def test_featured_diagnosis_is_read_only_and_distinguishes_baseline(self):
+        works = {row['url']: row for row in feed(3)['works']}
+        urls = sorted(works)
+        sync.save_state(dict(version=1, baselineAt='2026-11-15T00:00:00Z',
+                             seen=urls[:2], added=[urls[1]], failures=[]), sync.STATE_FILE)
+        before = {path.name: path.read_bytes() for path in sync.DATA_DIR.iterdir()}
+        with patch.object(sync, 'load_feed', return_value=works), \
+                patch.object(sync, 'load_featured_magazine_keys', return_value=set()), \
+                patch.object(sync, 'applescript') as safari, patch('builtins.print'):
+            report = sync.diagnose_featured()
+        self.assertEqual(report['baselineMissing'], [urls[0]])
+        self.assertEqual(report['recordedAddedButPublicMissing'], [urls[1]])
+        self.assertEqual(report['pendingAccordingToLocalState'], [urls[2]])
+        self.assertEqual(before, {path.name: path.read_bytes() for path in sync.DATA_DIR.iterdir()})
+        safari.assert_not_called()
+
+    def test_featured_diagnosis_never_initializes_a_missing_state(self):
+        with patch.object(sync, 'load_feed', return_value={}), \
+                patch.object(sync, 'load_featured_magazine_keys', return_value=set()), \
+                patch('builtins.print'):
+            report = sync.diagnose_featured()
+        self.assertFalse(report['localStateExists'])
+        self.assertIsNone(report['pendingAccordingToLocalState'])
+        self.assertFalse(sync.STATE_FILE.exists())
+
     def test_first_endroll_run_caps_at_50_and_old_channels_still_cap_at_five(self):
         works = {row['url']: row for row in feed(113)['works']}
         channel = sync._prepare_channel('20字小説', works, sync.ENDROLL_STATE_FILE,

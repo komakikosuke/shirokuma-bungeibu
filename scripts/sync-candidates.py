@@ -113,6 +113,14 @@ def comment_due(note, previous, now):
     return now.timestamp() - checked >= COMMENT_RECHECK_SECONDS
 
 
+def comment_priority(note, comments):
+    """Finish unchecked work before revisiting articles that failed or were empty."""
+    previous = comments.get(note["key"], {})
+    attempted = max(to_time(previous.get("checkedAt")),
+                    to_time(previous.get("lastAttemptAt")))
+    return attempted, -to_time(note.get("publishedAt")), note["key"]
+
+
 class BudgetReached(Exception):
     pass
 
@@ -217,6 +225,11 @@ def scan(scheduled=False, clock=utcnow, client=None):
                           "noteRequests": 0}, ensure_ascii=False), flush=True)
         return "waiting"
     continuing = control.get("pending") is True and control.get("phase") == "comments"
+    # A comment endpoint can remain forbidden for days. Continue its checkpoint
+    # without allowing that backlog to freeze discovery of new publications.
+    harvested = to_time(control.get("harvestedAt"))
+    refresh_articles = (continuing and harvested != float("-inf")
+                        and harvested < scheduled_slot(now).timestamp())
     interrupted_index = control.get("pending") is True and control.get("phase") == "articles"
     stop_at_known = control.get("articleIndexComplete") and not interrupted_index
     notes, comments = {}, {}
@@ -246,7 +259,7 @@ def scan(scheduled=False, clock=utcnow, client=None):
 
     try:
         persist()
-        if not continuing:
+        if not continuing or refresh_articles:
             control["phase"] = "articles"
             boundary = False
             for page in range(1, MAX_PAGES + 1):
@@ -284,7 +297,7 @@ def scan(scheduled=False, clock=utcnow, client=None):
             persist()
         eligible = [note for note in notes.values() if comment_eligible(note, now)]
         control["eligibleArticles"] = len(eligible)
-        for note in sorted(eligible, key=lambda work: to_time(work["publishedAt"]), reverse=True):
+        for note in sorted(eligible, key=lambda work: comment_priority(work, comments)):
             key = note["key"]
             previous = comments.get(key, {})
             if not comment_due(note, previous, now):
@@ -300,7 +313,16 @@ def scan(scheduled=False, clock=utcnow, client=None):
                                  "firstCommentAt": str(first["created_at"]) if first.get("created_at") else None,
                                  "checkedAt": iso(clock()), "commentCount": payload.get("total_count", len(rows))}
                 checked += 1
-            except (AccessPaused, BudgetReached):
+            except AccessPaused as error:
+                # Keep the global thirty-minute cooldown. Record this article's
+                # attempt too, so resumption can reach other unchecked articles
+                # before returning to a persistently forbidden endpoint.
+                comments[key] = dict(previous, lastError=str(error)[:200],
+                                     lastErrorStatus=error.status,
+                                     lastAttemptAt=iso(clock()),
+                                     retryAfter=iso(error.resume_after))
+                raise
+            except BudgetReached:
                 raise
             except Exception as error:
                 failed.append(f"{key}: {error}")
@@ -318,9 +340,19 @@ def scan(scheduled=False, clock=utcnow, client=None):
         control.update(state="error", pending=False, error=str(error)[:300])
         persist(rebuild=True)
         raise
+    control["latestIndexedPublication"] = max((note["publishedAt"] for note in notes.values()), default=None)
+    control["outstandingCommentErrors"] = sum(
+        bool(comments.get(note["key"], {}).get("lastError"))
+        for note in notes.values() if comment_eligible(note, clock()))
+    if control["state"] == "success":
+        if control["outstandingCommentErrors"]:
+            control["state"] = "partial"
+        else:
+            control["lastSuccessAt"] = iso(clock())
     persist(rebuild=True)
     print(json.dumps({key: control.get(key) for key in
-                      ("state", "phase", "noteRequests", "eligibleArticles", "commentsChecked", "resumeAfter")},
+                      ("state", "phase", "noteRequests", "eligibleArticles", "commentsChecked",
+                       "harvestedAt", "latestIndexedPublication", "outstandingCommentErrors", "resumeAfter")},
                      ensure_ascii=False), flush=True)
     for error in failed[:5]:
         print(error, flush=True)
