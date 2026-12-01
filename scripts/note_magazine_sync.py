@@ -585,6 +585,77 @@ def prepare_channels(endroll_only=False):
     return channels, errors
 
 
+def prepare_featured_channel():
+    """Explicit recovery mode; never load or initialize either other channel."""
+    channel = _prepare_channel('注目記事', load_feed(), STATE_FILE, TARGET, True,
+                               lambda work: (work.get('firstCommentAt', ''), work['url']))
+    return [channel], []
+
+
+def load_featured_magazine_keys(fetch=public_json):
+    keys, pages = set(), set()
+    page = 1
+    for _ in range(1000):
+        if page in pages:
+            raise RuntimeError('Repeated featured magazine page; diagnosis incomplete')
+        pages.add(page)
+        payload = fetch(f'https://note.com/api/v1/magazines/mc02c43cae693/notes?page={page}')
+        block = payload.get('data') if isinstance(payload, dict) else None
+        if (not isinstance(block, dict) or block.get('key') != 'mc02c43cae693'
+                or block.get('name') != TARGET or block.get('status') != 'public'
+                or block.get('magazine_url') != MAGAZINE
+                or (block.get('user') or {}).get('urlname') != AUTHOR
+                or not isinstance(block.get('notes'), list)):
+            raise RuntimeError('Unexpected public featured magazine page; diagnosis incomplete')
+        for note in block['notes']:
+            key = note.get('key') if isinstance(note, dict) else None
+            if not isinstance(key, str) or not re.fullmatch(r'n[A-Za-z0-9]+', key):
+                raise RuntimeError('Invalid public featured article; diagnosis incomplete')
+            keys.add(key)
+        next_page = block.get('next_page')
+        if next_page is None and block.get('last_page') is True:
+            return keys
+        if (type(next_page) is not int or next_page <= page
+                or block.get('last_page') is not False or not block['notes']):
+            raise RuntimeError('Incomplete featured magazine pagination; diagnosis incomplete')
+        page = next_page
+        time.sleep(3)
+    raise RuntimeError('Too many featured magazine pages; diagnosis incomplete')
+
+
+def diagnose_featured():
+    """Read state, logs and public membership without initializing or resuming sync."""
+    works = load_feed()
+    public_keys = load_featured_magazine_keys()
+    state = _load_state(STATE_FILE) if STATE_FILE.exists() else None
+    seen = set(state.get('seen', [])) if state else set()
+    added = set(state.get('added', [])) if state else set()
+    missing = {url for url in works if url.rsplit('/', 1)[-1] not in public_keys}
+    lines = (LOG_FILE.read_text(encoding='utf-8', errors='replace').splitlines()
+             if LOG_FILE.exists() else [])
+    confirmed = [line for line in lines if re.search(r'\[注目記事\] (ADDED|ALREADY):', line)]
+    activity = [line for line in lines if '[注目記事]' in line or
+                ('Processing ' in line and '注目記事' in line)]
+    report = {
+        'checkedAt': datetime.now(timezone.utc).isoformat(),
+        'localStateExists': state is not None,
+        'baselineAt': state.get('baselineAt') if state else None,
+        'eligibleCount': len(works), 'publicMagazineCount': len(public_keys),
+        'publicMissingCount': len(missing),
+        'pendingAccordingToLocalState': sorted(missing - seen - added) if state else None,
+        'baselineMissing': sorted(missing & (seen - added)) if state else None,
+        'recordedAddedButPublicMissing': sorted(missing & added) if state else None,
+        'latestFeaturedConfirmationLog': confirmed[-1] if confirmed else None,
+        'recentFeaturedActivity': activity[-30:],
+        'safariGuard': (json.loads(SAFARI_GUARD_FILE.read_text(encoding='utf-8'))
+                        if SAFARI_GUARD_FILE.exists() else None),
+        'hourlyQuota': addition_quota(),
+        'latestFailures': (state.get('failures') or [])[-5:] if state else [],
+    }
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+    return report
+
+
 def agent_config(script_path):
     # launchd calendar fields use the Mac's local timezone. Installation verifies JST.
     # Recheck hourly capacity and unfinished work even after Wednesday night.
@@ -677,7 +748,7 @@ def safari_guard(stage, error=None):
         notify_safari_pause()
 
 
-def main(endroll_only=False, resume_safari=False, max_works=None):
+def main(endroll_only=False, resume_safari=False, max_works=None, featured_only=False):
     if sys.platform!='darwin':raise RuntimeError('Only runs on your Mac (macOS)')
     # Prevent overlapping scheduled invocations.
     import fcntl
@@ -695,7 +766,8 @@ def main(endroll_only=False, resume_safari=False, max_works=None):
                 return
             SAFARI_GUARD_FILE.unlink()
             log('RESUMED: explicit Safari retry requested')
-        channels,channel_errors=prepare_channels(endroll_only)
+        channels,channel_errors=(prepare_featured_channel() if featured_only
+                                 else prepare_channels(endroll_only))
         pending_count=sum(len(channel['pending']) for channel in channels)
         if not pending_count:
             if channel_errors:raise RuntimeError(' / '.join(channel_errors))
@@ -777,6 +849,8 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     mode=parser.add_mutually_exclusive_group()
     mode.add_argument('--endroll-only',action='store_true',help='Run only the gated end-roll channel')
+    mode.add_argument('--featured-only',action='store_true',help='Run only featured articles; preserve the initial baseline and five-work limit')
+    mode.add_argument('--diagnose-featured',action='store_true',help='Read featured state, logs and public membership without operating Safari or writing state')
     mode.add_argument('--check-endroll',action='store_true',help='Read-only release and work-count check')
     mode.add_argument('--install-endroll',action='store_true',help='Install Wednesday 21:00 scheduling on macOS')
     mode.add_argument('--repair-endroll',action='store_true',help='Update the Mac code, pause Safari retries and print logs; does not open windows')
@@ -785,7 +859,7 @@ if __name__=='__main__':
     parser.add_argument('--max-works',type=int,help='Limit a manual verification run to this many works')
     args=parser.parse_args()
     if args.max_works is not None and args.max_works < 1:parser.error('--max-works must be positive')
-    if args.resume_safari and (args.check_endroll or args.install_endroll or args.repair_endroll or args.diagnose_endroll):
+    if args.resume_safari and (args.check_endroll or args.install_endroll or args.repair_endroll or args.diagnose_endroll or args.diagnose_featured):
         parser.error('--resume-safari requires a sync run')
     try:
         if args.check_endroll:
@@ -799,9 +873,11 @@ if __name__=='__main__':
             diagnose_endroll()
         elif args.diagnose_endroll:
             diagnose_endroll()
+        elif args.diagnose_featured:
+            diagnose_featured()
         else:
-            main(args.endroll_only,args.resume_safari,args.max_works)
+            main(args.endroll_only,args.resume_safari,args.max_works,args.featured_only)
     except Exception as ex:
-        if args.check_endroll:print('ERROR: '+str(ex),file=sys.stderr)
+        if args.check_endroll or args.diagnose_featured:print('ERROR: '+str(ex),file=sys.stderr)
         else:log('ERROR: '+str(ex))
         sys.exit(1)
