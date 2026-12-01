@@ -1,6 +1,29 @@
 # noteメンバー名簿の毎日更新：作業記録
 
-2026-12-01更新。**自動更新はまだ有効化していません。**
+2026-12-01更新。**自動更新はまだ有効化していません。初回の本番照合が成功するまで有効化しない設計です。**
+
+## 元の開発環境で確定した本番仕様と追加実装
+
+- 部室version 50（source commit `3df206cb3ceb9a5a8e1704740de1991ca792204b`）のソースを取得し、管理APIの契約を実装から確認した。
+  - `GET /api/admin/members` と `POST /api/admin/members` はどちらも `Authorization: Bearer <ROOM_MEMBERSHIP_SYNC_TOKEN>`。
+  - GETは `roster.snapshotId / capturedAt / importedAt / totalCount` のみを返す。
+  - POSTは収集済みの完全スナップショットを受け取り、D1の `room_membership_state` と `room_members` をトランザクションで更新する。
+  - 同じsnapshotId・同じ内容は成功として扱い、同じIDの別内容・古い名簿・24時間超の名簿・不完全な名簿は拒否する。失敗時は以前の完全名簿を維持する。
+- `scripts/membership_sync_macos.py` に本番アダプターを追加した。
+  - Safariに専用のnoteメンバー画面を開き、ログインCookieを外へ出さずに既存の全件取得処理を実行する。
+  - 正規化済み名簿だけを受け取り、部室への更新用トークンはmacOSキーチェーンから読む。
+  - GETの読戻し、POST保存、再度GETの照合を既存状態管理へ接続した。
+  - 401、403、429、409、通信切断を安定した状態コードへ変換し、名簿・秘密値・例外本文をログへ出さない。
+- `scripts/install_membership_sync_macos.sh` にMacへの安全な配置と日次登録を追加した。
+  - コードを権限600、状態ディレクトリを700でApplication Supportへ置く。
+  - 更新用トークンをキーチェーンへ保存する。
+  - 最初に強制同期を1回だけ実行し、取得・保存・読戻し照合が `verified` になった場合に限りLaunchAgentを有効化する。
+  - LaunchAgentは30分ごとに起動するが、状態管理が日本時間の1日1回だけ収集する。403/429等の保留中は30分以上待ち、成功済みの日はnoteにも部室にもアクセスしない。Macのスリープ後は起床時の起動で未実行分を処理する。
+- `scripts/membership_sync_bootstrap_macos.sh.template` は、更新用トークンを公開Gitへ入れずに一度だけMacへ渡すための雛形。実行時は必要ファイルをmainから取得し、トークンを標準入力でインストーラーへ渡し、成否にかかわらず一時ファイルと自分自身を削除する。
+- `tests/test_membership_sync_macos.py` にSafari境界、Bearer認証、管理APIのGET/POST契約、403/429保留、初期空名簿のテストを追加した。
+- GitHub側は既存24件＋Mac本番アダプター5件の計29件が成功した。部室version 50側も管理API10件、設定経由2件、累計時間16件、日本地図4件、20字小説5件の計37件が成功した。
+
+このLinux実行環境からユーザーのMac Safari・キーチェーン・launchdは操作できないため、**初回の本番取得・照合と日次登録は未実施**。Macで一度だけインストーラーを実行し、その出力が `verified` になった後にだけ日次登録が有効になる。
 
 ## 12月1日の追加作業
 
