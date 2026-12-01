@@ -137,6 +137,8 @@ class ExtractionTests(unittest.TestCase):
     def test_leading_hashtag_only_lines_are_skipped_including_links_and_honorifics(self):
         prefixes = [
             "<p>#20字小説</p>",
+            "<p>#２０字小説</p>",
+            "<p>＃２０字小説</p>",
             "<p>＃20字小説<br>#シロクマ文芸部</p><p><br></p>",
             "<p>#20字小説 #シロクマ文芸部</p>",
             "<p>#20字小説#シロクマ文芸部</p>",
@@ -313,11 +315,28 @@ class ExtractionTests(unittest.TestCase):
         self.assertIn("invisible_characters", row["reasonCodes"])
 
     def test_removed_or_unknown_hashtag_is_pending(self):
-        for tags in [None, [], [{"hashtag": {"name": "#20文字小説"}}]]:
+        for tags in [None, [], *[[{"hashtag": {"name": name}}] for name in
+                               ["#20文字小説", "#２０文字小説", "#１２０字小説", "#２０字小説作品"]]]:
             with self.subTest(tags=tags):
                 row = extract(hashtag_notes=tags)
                 self.assertEqual(row["status"], "pending")
                 self.assertIn("hashtag_unverified", row["reasonCodes"])
+
+    def test_full_width_digits_are_equivalent_in_verified_article_tags(self):
+        for name in ["#２０字小説", "＃２０字小説", "２０字小説", "#２0字小説"]:
+            with self.subTest(name=name):
+                payload = article(hashtag_notes=[{"hashtag": {"name": name}}])
+                for requested_tag in ("20字小説", "２０字小説"):
+                    row = extract_article(SEED, payload, requested_tag)
+                    self.assertEqual((row["text"], row["charCount"], row["status"]),
+                                     (STORY, 20, "success"))
+
+    def test_tag_normalization_never_changes_full_width_digits_in_the_story(self):
+        original = "１２３４５６７８９０１２３４５６７８９０"
+        row = extract(f"<p>#２０字小説</p><p>{original}</p>",
+                      hashtag_notes=[{"hashtag": {"name": "#２０字小説"}}])
+        self.assertEqual((row["text"], row["charCount"], row["status"]),
+                         (original, 20, "success"))
 
     def test_paid_article_public_opening_is_allowed(self):
         for fields in [{"price": 100},
@@ -344,6 +363,27 @@ class ExtractionTests(unittest.TestCase):
         row = extract(user={"urlname": "test_author"})
         self.assertEqual(row["status"], "pending")
         self.assertIn("metadata_incomplete", row["reasonCodes"])
+
+    def test_missing_article_author_uses_only_the_matching_public_profile(self):
+        user = {"id": 123, "key": "stable-key", "urlname": "test_author", "nickname": None}
+        payload = article(user=user)
+        profile = {"data": {**user, "nickname": "プロフィールの作者名"}}
+        row = extract_article(SEED, payload, "20字小説", author_profile=profile)
+        self.assertEqual((row["authorName"], row["status"]), ("プロフィールの作者名", "success"))
+        self.assertIn("identity matched", row["authorNameSource"])
+        self.assertIsNone(payload["data"]["user"]["nickname"])
+        for field, value in [("id", 456), ("key", "different-key"), ("urlname", "another_author"),
+                             ("nickname", None), ("nickname", "  ")]:
+            with self.subTest(field=field, value=value):
+                invalid = {"data": {**profile["data"], field: value}}
+                row = extract_article(SEED, payload, "20字小説", author_profile=invalid)
+                self.assertEqual(row["status"], "pending")
+                self.assertIn("metadata_incomplete", row["reasonCodes"])
+                self.assertNotIn("authorNameSource", row)
+        existing = article(user={**user, "nickname": "記事側の作者名"})
+        row = extract_article(SEED, existing, "20字小説", author_profile=profile)
+        self.assertEqual(row["authorName"], "記事側の作者名")
+        self.assertNotIn("authorNameSource", row)
 
     def test_invalid_payload_wrong_identity_and_draft_are_failures(self):
         for payload, reason in [(None, "invalid_payload"), ({"data": []}, "invalid_payload"),
@@ -523,6 +563,8 @@ class InputTests(unittest.TestCase):
 
     def test_hashtag_normalization_and_date_timezone(self):
         self.assertEqual(normalize_hashtag(" #20字小説 "), "20字小説")
+        self.assertEqual(normalize_hashtag(" ＃２０字小説　"), "20字小説")
+        self.assertEqual(normalize_hashtag("#ｶﾀｶﾅ"), "ｶﾀｶﾅ")
         self.assertEqual(parse_time("2026-11-13").utcoffset().total_seconds(), 9 * 3600)
         self.assertEqual(parse_time("2026-11-13T11:00:00Z").tzinfo, timezone.utc)
 

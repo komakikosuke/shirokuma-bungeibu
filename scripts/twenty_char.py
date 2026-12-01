@@ -22,6 +22,7 @@ JST = timezone(timedelta(hours=9))
 COUNT_RULE = "extended-grapheme-clusters:regex-2024.11.6:unicode-16.0"
 GRAPHEMES = regex.compile(r"\X")
 MAX_STORY_LINES = 4
+DIGIT_WIDTHS = str.maketrans("０１２３４５６７８９", "0123456789")
 TEXT_SEPARATOR = re.compile(r"([-_＿─━―ー=＝*＊])\1{2,}")
 # note can return ruby as literal editor notation instead of <ruby>/<rt>.
 # Require its explicit marker; ordinary brackets and escaped notation stay text.
@@ -58,7 +59,8 @@ def without_ruby_readings(text, kinds):
 
 
 def normalize_hashtag(value):
-    tag = value.strip().removeprefix("#").removeprefix("＃")
+    # Compare tag spellings only; story text keeps every original character.
+    tag = value.strip().removeprefix("#").removeprefix("＃").translate(DIGIT_WIDTHS)
     if not tag or len(tag) > 100 or any(c.isspace() or c in "#＃/" for c in tag):
         raise ValueError("ハッシュタグは空白や / を含めず指定してください")
     return tag
@@ -325,6 +327,9 @@ class NoteClient:
     def article(self, key):
         return self.get(f"/api/v3/notes/{key}")
 
+    def author_profile(self, handle):
+        return self.get(f"/api/v2/creators/{quote(handle, safe='')}")
+
     def discover(self, tag, max_pages, since, until, progress, emit):
         page = 1
         for _ in range(max_pages):
@@ -460,7 +465,7 @@ def explain(record, codes, status):
     return record
 
 
-def extract_article(seed, payload, tag):
+def extract_article(seed, payload, tag, *, author_profile=None):
     record = empty_record(seed)
     data = payload.get("data") if isinstance(payload, dict) else None
     if not isinstance(data, dict):
@@ -468,12 +473,26 @@ def extract_article(seed, payload, tag):
     if data.get("key") != seed["key"]:
         return explain(record, ["identity_mismatch"], "failed")
     user = data.get("user") if isinstance(data.get("user"), dict) else {}
+    author_name = user.get("nickname")
+    # Some note v3 article users have nickname:null while the v2 public profile
+    # supplies the displayed name. Match both stable identifiers and the handle.
+    profile = author_profile.get("data") if isinstance(author_profile, dict) else None
+    if (not isinstance(author_name, str) or not author_name.strip()) and isinstance(profile, dict):
+        if (type(user.get("id")) is int and user["id"] > 0
+                and type(profile.get("id")) is int and profile["id"] == user["id"]
+                and isinstance(user.get("key"), str) and user["key"]
+                and profile.get("key") == user["key"]
+                and LEGACY.is_handle(user.get("urlname"))
+                and profile.get("urlname") == user["urlname"]
+                and isinstance(profile.get("nickname"), str) and profile["nickname"].strip()):
+            author_name = profile["nickname"]
+            record["authorNameSource"] = "note API v2 creator profile (identity matched)"
     codes = []
     if LEGACY.is_handle(user.get("urlname")):
         record["handle"] = user["urlname"]
         record["url"] = LEGACY.canonical_note_url(user["urlname"], seed["key"])
     for dest, value in {
-        "title": data.get("name"), "authorName": user.get("nickname"),
+        "title": data.get("name"), "authorName": author_name,
         "publishedAt": data.get("publish_at"),
     }.items():
         if isinstance(value, str) and value.strip():
@@ -497,8 +516,11 @@ def extract_article(seed, payload, tag):
         for item in tags:
             raw = item.get("hashtag") if isinstance(item, dict) else None
             if isinstance(raw, dict) and isinstance(raw.get("name"), str):
-                names.add(raw["name"].removeprefix("#"))
-    if tag not in names:
+                try:
+                    names.add(normalize_hashtag(raw["name"]))
+                except ValueError:
+                    continue
+    if normalize_hashtag(tag) not in names:
         codes.append("hashtag_unverified")
     # Paid articles are allowed when the public API supplies the opening body.
     # This does not fetch private or paywalled text that the API does not expose.
@@ -624,7 +646,15 @@ def run_extraction(client, *, tag, output, log_path, max_pages=5, limit=100,
                     break
                 seen.add(seed["key"])
                 try:
-                    record = extract_article(seed, client.article(seed["key"]), tag)
+                    payload = client.article(seed["key"])
+                    record = extract_article(seed, payload, tag)
+                    data = payload.get("data") if isinstance(payload, dict) else None
+                    user = data.get("user") if isinstance(data, dict) else None
+                    if (record["isCandidate"] and "metadata_incomplete" in record["reasonCodes"]
+                            and isinstance(user, dict) and LEGACY.is_handle(user.get("urlname"))
+                            and (not isinstance(user.get("nickname"), str) or not user["nickname"].strip())):
+                        record = extract_article(seed, payload, tag,
+                                                 author_profile=client.author_profile(user["urlname"]))
                 except (LEGACY.AccessPaused, LEGACY.BudgetReached):
                     # A blocked or incomplete batch must not publish a partial
                     # end roll, including when this is the last discovery page.
