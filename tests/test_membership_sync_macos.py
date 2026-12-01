@@ -50,6 +50,29 @@ class FakeSafari:
 
 
 class AdapterTests(unittest.TestCase):
+    def test_safari_controller_tracks_the_created_window_by_id_not_url(self):
+        scripts = []
+        original = M._run_osascript
+        try:
+            def fake(source, timeout=45):
+                scripts.append(source)
+                if "make new document" in source:
+                    return "314"
+                if "do JavaScript" in source:
+                    return "ok"
+                return ""
+            M._run_osascript = fake
+            browser = M.SafariController()
+            browser.open()
+            self.assertEqual(browser.window_id, 314)
+            self.assertEqual(browser.evaluate("1+1"), "ok")
+            browser.close()
+        finally:
+            M._run_osascript = original
+        self.assertIn("id of candidate) is 314", scripts[1])
+        self.assertIn("current tab of targetWindow", scripts[1])
+        self.assertNotIn("shirokuma_sync", "\n".join(scripts))
+
     def test_room_client_uses_bearer_and_translates_exact_readback_contract(self):
         requests = []
 
