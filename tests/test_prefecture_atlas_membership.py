@@ -34,3 +34,17 @@ class MembershipClassificationTests(unittest.TestCase):
         with self.assertRaises(ValueError):self.classify({**self.document(),'previewOnly':True},self.result())
     def test_authentication_is_required(self):
         with self.assertRaises(ValueError):module.classify_members(self.document(),environ={})
+    def test_membership_refresh_preserves_collection_times_and_map_history(self):
+        doc=self.document()
+        doc['firstCollectedAtByKey']={'n1':'2026-12-01T12:00:00Z','n2':None,'n3':'2026-12-01T00:00:00Z'}
+        doc['history']=[{'at':'2026-12-01T12:00:00Z','counts':{'13':2}}]
+        for article in doc['articles']:
+            article['firstCollectedAt']=doc['firstCollectedAtByKey'][article['key']]
+        original=copy.deepcopy(doc)
+        for flags in [(True,False),(False,True),(True,False)]:
+            result=self.result()
+            for row,flag in zip(result['creators'],flags):row['isMember']=flag
+            doc=self.classify(doc,result)
+            self.assertEqual(original['firstCollectedAtByKey'],doc['firstCollectedAtByKey'])
+            self.assertEqual(original['history'],doc['history'])
+            self.assertEqual([a['firstCollectedAt'] for a in original['articles']],[a['firstCollectedAt'] for a in doc['articles']])

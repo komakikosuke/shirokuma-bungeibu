@@ -3,9 +3,14 @@
   const TAG = "記事で塗る日本地図";
   const PAGE_SIZE = 3;
   const MOBILE_SELECTION_DELAY = 450;
+  const MEMBER_PRIORITY_MS = 48 * 60 * 60 * 1000;
   const SVG_NS = "http://www.w3.org/2000/svg";
   const normalize = value => String(value || "").normalize("NFKC").trim();
   const tagName = value => normalize(value).replace(/^[#＃]/, "");
+  function collectionTime(value) {
+    if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(value) || !Number.isFinite(Date.parse(value))) return null;
+    return new Date(value).toISOString().replace(".000Z", "Z") === value ? value : null;
+  }
   const imageUrl = value => {
     try {
       const url = new URL(value);
@@ -22,6 +27,7 @@
     const tags = [...new Set((Array.isArray(raw.tags) ? raw.tags : []).filter(t => typeof t === "string").map(tagName))];
     return {
       key: raw.key, url, title: raw.title.slice(0, 500), publishedAt: raw.publishedAt,
+      firstCollectedAt: collectionTime(raw.firstCollectedAt),
       author: {handle: author.handle, name: author.name.slice(0, 150), avatarUrl: imageUrl(author.avatarUrl)},
       imageUrl: imageUrl(raw.imageUrl), tags, isPaid: raw.isPaid === true, isMember: raw.isMember === true
     };
@@ -63,11 +69,24 @@
       .sort((a, b) => b.count - a.count || a.prefecture.code.localeCompare(b.prefecture.code))
       .slice(0, 3);
   }
-  function filterArticles(articles, state) {
+  function hasMemberPriority(article, now = Date.now()) {
+    const start = Date.parse(collectionTime(article.firstCollectedAt));
+    return article.isMember === true && Number.isFinite(start) && start <= now && now < start + MEMBER_PRIORITY_MS;
+  }
+  function nextPriorityExpiry(articles, now = Date.now()) {
+    let next = null;
+    for (const article of articles) {
+      if (!hasMemberPriority(article, now)) continue;
+      const expires = Date.parse(article.firstCollectedAt) + MEMBER_PRIORITY_MS;
+      if (next === null || expires < next) next = expires;
+    }
+    return next;
+  }
+  function filterArticles(articles, state, now = Date.now()) {
     return articles.filter(article => {
       if (state.prefecture && !article.prefectures.includes(state.prefecture)) return false;
       return true;
-    }).sort((a, b) => Number(b.isMember === true) - Number(a.isMember === true) || Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.key.localeCompare(b.key));
+    }).sort((a, b) => Number(hasMemberPriority(b, now)) - Number(hasMemberPriority(a, now)) || Date.parse(b.publishedAt) - Date.parse(a.publishedAt) || a.key.localeCompare(b.key));
   }
   function parseHistory(data, prefectures) {
     if (!Array.isArray(data.history) || !Number.isFinite(Date.parse(data.generatedAt))) return [];
@@ -82,7 +101,7 @@
     }
     return frames;
   }
-  const model = Object.freeze({TAG, normalizeArticle, parseDocument, summarize, colorLevel, filterArticles, topPrefectures, parseHistory});
+  const model = Object.freeze({TAG, normalizeArticle, parseDocument, summarize, colorLevel, filterArticles, hasMemberPriority, nextPriorityExpiry, topPrefectures, parseHistory});
   if (typeof module !== "undefined" && module.exports) module.exports = model;
   if (typeof document === "undefined") return;
 
@@ -93,6 +112,7 @@
   let prefectures = [], articles = [], stats, registry, mapGroups = new Map(), callouts, tooltip;
   let loaded = false;
   let resultsScrollTimer;
+  let priorityTimer;
   let historyFrames = [], historyFrame = null, historyAnimation = 0;
   const state = {prefecture: "", view: "map", limit: PAGE_SIZE};
   function element(name, className, text) {
@@ -299,7 +319,8 @@
   }
   function renderResults() {
     if (!loaded) return;
-    const pref = currentPrefecture(), list = filterArticles(articles, state);
+    clearTimeout(priorityTimer);
+    const now = Date.now(), pref = currentPrefecture(), list = filterArticles(articles, state, now);
     $("resultsEnglish").textContent = pref?.englishName || "ALL JAPAN";
     $("resultsTitle").textContent = pref?.name || "全国の新着記事";
     $("clearPrefecture").hidden = !pref;
@@ -309,6 +330,9 @@
     $("loadMore").hidden = state.limit >= list.length;
     $("loadMore").textContent = "さらに" + Math.min(6, list.length - state.limit) + "記事を見る";
     $("resultAnnouncement").textContent = (pref?.name || "全国") + "の記事を表示しました。";
+    // Expire the ranking on an open page without waiting for the next collection.
+    const expires = nextPriorityExpiry(list, now);
+    if (!document.hidden && expires !== null) priorityTimer = setTimeout(renderResults, Math.max(1, expires - now));
   }
   function pauseHistory() {
     cancelAnimationFrame(historyAnimation); historyAnimation = 0;
@@ -425,7 +449,12 @@
   });
   $("historyRange").addEventListener("input", () => { pauseHistory(); showHistoryFrame(Number($("historyRange").value)); });
   ["pointerdown", "touchstart", "keydown"].forEach(type => $("historyRange").addEventListener(type, pauseHistory, {passive: true}));
-  document.addEventListener("visibilitychange", () => { if (document.hidden) pauseHistory(); });
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) { pauseHistory(); clearTimeout(priorityTimer); }
+    else renderResults();
+  });
+  window.addEventListener("focus", renderResults);
+  window.addEventListener("pageshow", renderResults);
   $("mapTab").addEventListener("click", () => { cancelResultsScroll(); state.view = "map"; writeHash(); renderView(); });
   $("listTab").addEventListener("click", () => { cancelResultsScroll(); closeHistory(); state.view = "list"; writeHash(); renderView(); });
   bindTabKeys(["mapTab", "listTab"]);

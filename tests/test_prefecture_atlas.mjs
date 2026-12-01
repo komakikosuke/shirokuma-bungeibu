@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {createRequire} from "node:module";
 import {readFileSync} from "node:fs";
+import {runInNewContext} from "node:vm";
 const require = createRequire(import.meta.url);
 const model = require("../prefectures/app.js");
 const {prefectures} = JSON.parse(readFileSync(new URL("../prefectures/map.json", import.meta.url), "utf8"));
@@ -108,12 +109,51 @@ test("production page and runtime have no debug entry or URL switch", () => {
 });
 
 
-test("members sort first, then date, and only boolean true grants the highlight", () => {
-  const older = model.normalizeArticle(sample("n400", "member", ["東京都"], {publishedAt: "2026-11-20T00:00:00Z", isMember: true}), prefectures);
-  const newer = model.normalizeArticle(sample("n401", "member2", ["東京都"], {isMember: true}), prefectures);
-  const regular = model.normalizeArticle(sample("n402", "regular", ["東京都"], {publishedAt: "2026-11-29T00:00:00Z", isMember: "true"}), prefectures);
-  assert.deepEqual(model.filterArticles([regular, older, newer], {prefecture:"13"}).map(a => a.key), ["n401","n400","n402"]);
-  assert.equal(regular.isMember, false);
+const firstCollectedAt = "2026-12-01T12:00:00Z";
+const start = Date.parse(firstCollectedAt), hour = 3600000;
+const priorityArticle = (key, extra = {}) => model.normalizeArticle(sample(key, "writer", ["東京", "京都"], {
+  publishedAt: "2020-01-01T00:00:00Z", firstCollectedAt, isMember: true, ...extra
+}), prefectures);
+
+test("member priority lasts exactly 48 hours from collection, including old publications", () => {
+  const member = priorityArticle("n400"), regular = priorityArticle("n401", {publishedAt: "2026-12-01T20:00:00Z", isMember: false});
+  for (const now of [start + 24 * hour, start + 48 * hour - 60000, start + 48 * hour - 1]) {
+    assert.equal(model.hasMemberPriority(member, now), true);
+    for (const state of [{}, {prefecture:"13"}, {prefecture:"26"}]) {
+      assert.deepEqual(model.filterArticles([regular, member], state, now).map(a => a.key), ["n400", "n401"]);
+    }
+  }
+  for (const now of [start + 48 * hour, start + 49 * hour]) {
+    assert.equal(model.hasMemberPriority(member, now), false);
+    for (const state of [{}, {prefecture:"13"}, {prefecture:"26"}]) {
+      assert.deepEqual(model.filterArticles([regular, member], state, now).map(a => a.key), ["n401", "n400"]);
+    }
+    assert.equal(member.isMember, true);
+  }
+});
+test("unknown, invalid, future timestamps and nonmembers do not get priority", () => {
+  for (const at of [undefined, null, "bad", "2026-02-30T12:00:00Z", "2026-12-01T12:00:00", "2026-12-05T12:00:00Z"]) {
+    assert.equal(model.hasMemberPriority(priorityArticle("n400", {firstCollectedAt: at}), start + hour), false);
+  }
+  for (const isMember of [false, "true", 1]) {
+    const article = priorityArticle("n400", {isMember});
+    assert.equal(article.isMember, false);
+    assert.equal(model.hasMemberPriority(article, start + hour), false);
+  }
+});
+test("each priority group uses publication time then stable article keys", () => {
+  const articles = [priorityArticle("n403"), priorityArticle("n401"), priorityArticle("n402", {publishedAt:"2021-01-01T00:00:00Z"}), priorityArticle("n404", {firstCollectedAt:null, publishedAt:"2026-12-01T12:00:00Z"})];
+  assert.deepEqual(model.filterArticles(articles, {}, start + hour).map(a => a.key), ["n402","n401","n403","n404"]);
+  assert.deepEqual(model.filterArticles([...articles].reverse(), {}, start + 48 * hour).map(a => a.key), ["n404","n402","n401","n403"]);
+  assert.equal(model.nextPriorityExpiry(articles, start + hour), start + 48 * hour);
+  assert.equal(model.nextPriorityExpiry(articles, start + 48 * hour), null);
+});
+test("ranking does not change article, creator, color or history totals", () => {
+  const articles = [priorityArticle("n400"), priorityArticle("n401", {isMember:false})];
+  const before = model.summarize(model.filterArticles(articles, {}, start + hour), prefectures);
+  const after = model.summarize(model.filterArticles(articles, {}, start + 48 * hour), prefectures);
+  assert.deepEqual(after, before);
+  for (const code of ["13", "26"]) assert.equal(model.colorLevel(after.counts.get(code).articles.size), model.colorLevel(before.counts.get(code).articles.size));
 });
 test("member check stays at the end of the full creator name without production preview controls", () => {
   const runtime = readFileSync(new URL("../prefectures/app.js", import.meta.url), "utf8");
@@ -121,4 +161,63 @@ test("member check stays at the end of the full creator name without production 
   assert.equal(runtime.includes('meta[name="atlas-preview-features"]'), false);
   assert.equal(page.includes('name="atlas-preview-features"'), false);
   assert.ok(runtime.indexOf('element("span", "article-author-name", author.name)') < runtime.indexOf('tail.append(document.createTextNode('));
+});
+
+// Exercise the shipped rendering and expiry timer without adding a production debug mode.
+async function renderPage(hash = "") {
+  class Node {
+    constructor(tag = "div", text = "") { this.tag = tag; this.text = text; this.children = []; this.events = {}; this.attrs = {}; this.hidden = false; }
+    set textContent(text) { this.text = text; this.children = []; }
+    get textContent() { return this.text + this.children.map(n => n.textContent).join(""); }
+    append(...nodes) { for (const node of nodes) { if (node.parentNode) node.parentNode.children = node.parentNode.children.filter(n => n !== node); node.parentNode = this; this.children.push(node); } }
+    replaceChildren(...nodes) { this.children = []; this.text = ""; this.append(...nodes); }
+    setAttribute(key, value) { this.attrs[key] = value; if (key === "class") this.className = value; }
+    addEventListener(type, fn) { this.events[type] = fn; }
+    querySelector(selector) { return this.children.find(n => selector.startsWith(".") ? (n.className || "").split(" ").includes(selector.slice(1)) : n.tag === selector) || this.children.map(n => n.querySelector(selector)).find(Boolean); }
+  }
+  const nodes = new Map(), timers = new Map(), events = {}, docEvents = {};
+  let now = start + 48 * hour - 1000, timerId = 0;
+  const document = {
+    hidden: false, getElementById(id) { if (!nodes.has(id)) nodes.set(id, new Node()); return nodes.get(id); },
+    createElement: tag => new Node(tag), createElementNS: (_, tag) => new Node(tag), createTextNode: text => new Node("#text", text),
+    querySelector: () => null, querySelectorAll: () => [], addEventListener: (type, fn) => { docEvents[type] = fn; }
+  };
+  const data = {version:1, tag:model.TAG, articles:[priorityArticle("n400"), priorityArticle("n401", {isMember:false, publishedAt:"2026-12-01T20:00:00Z"})]};
+  runInNewContext(readFileSync(new URL("../prefectures/app.js", import.meta.url), "utf8"), {
+    document, window:{addEventListener:(type, fn) => { events[type] = fn; }},
+    Date:class extends Date { static now() { return now; } }, URL, URLSearchParams, AbortController, Intl,
+    location:{hostname:"test",pathname:"/prefectures/",search:"",hash}, history:{replaceState() {}},
+    matchMedia:() => ({matches:false}), cancelAnimationFrame() {},
+    setTimeout(fn, delay) { timers.set(++timerId, {fn, delay}); return timerId; }, clearTimeout(id) { timers.delete(id); },
+    fetch:async url => ({ok:true,json:async () => url === "./map.json" ? {version:1,viewBox:"0 0 1000 600",prefectures} : data}),
+    console
+  });
+  for (let i = 0; i < 20; i++) await Promise.resolve();
+  return {document,nodes,timers,events,docEvents,setNow:value => { now = value; }};
+}
+for (const hash of ["", "#pref=13", "#pref=26"]) {
+  test("open page expires priority and retains member decorations: " + (hash || "national"), async () => {
+    const page = await renderPage(hash), list = page.nodes.get("resultsList");
+    const titles = () => list.children.map(n => n.querySelector("h3").textContent);
+    const urls = () => list.children.map(n => n.querySelector(".article-body").href);
+    assert.match(urls()[0], /n400$/);
+    const timer = [...page.timers.values()].find(t => t.delay === 1000);
+    assert.ok(timer, "expiry schedules a render at the 48h boundary");
+    page.setNow(start + 48 * hour); timer.fn();
+    assert.match(urls()[0], /n401$/); assert.equal(titles().length, 2);
+    const member = list.children[1];
+    assert.ok(member.className.includes("is-member"));
+    assert.ok(member.querySelector(".member-ribbon")); assert.ok(member.querySelector(".member-check"));
+    assert.equal(page.nodes.get("articleTotal").textContent, "2");
+  });
+}
+test("a backgrounded page rechecks actual time on return and preserves the selected prefecture", async () => {
+  const page = await renderPage("#pref=26");
+  page.document.hidden = true; page.docEvents.visibilitychange();
+  assert.equal(page.timers.size, 0);
+  page.setNow(start + 48 * hour + 5000); page.document.hidden = false; page.docEvents.visibilitychange();
+  assert.match(page.nodes.get("resultsList").children[0].querySelector(".article-body").href, /n401$/);
+  assert.equal(page.nodes.get("resultsTitle").textContent, "京都府");
+  page.events.pageshow(); page.events.focus();
+  assert.equal(page.timers.size, 0);
 });

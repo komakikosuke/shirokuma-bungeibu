@@ -1,4 +1,5 @@
 import copy
+import datetime as dt
 import importlib.util
 import json
 from pathlib import Path
@@ -183,6 +184,72 @@ class RefreshTests(unittest.TestCase):
         client = FakeClient([SEED], {"n111": payload([atlas.TAG, "東京", "沖縄"])})
         document, _ = atlas.sync_atlas(client, previous(self.old), PREFECTURES)
         self.assertEqual(["13", "47"], document["articles"][0]["prefectures"])
+
+
+class FirstCollectionTests(unittest.TestCase):
+    now = dt.datetime(2026, 12, 1, 12, tzinfo=dt.timezone.utc)
+    at = "2026-12-01T12:00:00Z"
+
+    def refresh(self, old, response=None, now=None):
+        client = FakeClient([SEED], {"n111": payload() if response is None else response})
+        return atlas.sync_atlas(client, old, PREFECTURES, now=now or self.now)[0]
+
+    def test_first_collection_is_utc_and_independent_of_publication(self):
+        doc = self.refresh(previous(), payload(publish_at="2015-01-01T12:00:00+09:00"))
+        self.assertEqual(self.at, doc["articles"][0]["firstCollectedAt"])
+        self.assertEqual({"n111": self.at}, doc["firstCollectedAtByKey"])
+
+    def test_regular_refresh_and_prefecture_edits_preserve_original_timestamp(self):
+        first = self.refresh(previous()); before = copy.deepcopy(first)
+        later = self.refresh(first, payload([atlas.TAG, "東京", "東京都", "京都"]), self.now + dt.timedelta(days=3))
+        self.assertEqual(self.at, later["articles"][0]["firstCollectedAt"])
+        self.assertEqual(["13", "26"], later["articles"][0]["prefectures"])
+        self.assertEqual({"n111": self.at}, later["firstCollectedAtByKey"])
+        self.assertEqual(before, first)
+
+    def test_legacy_article_stays_unknown_on_every_refresh(self):
+        old = previous(atlas.parse_article(SEED, payload(), PREFECTURES))
+        for day in range(3):
+            old = self.refresh(old, now=self.now + dt.timedelta(days=day))
+            self.assertIsNone(old["articles"][0]["firstCollectedAt"])
+            self.assertEqual({"n111": None}, old["firstCollectedAtByKey"])
+
+    def test_existing_article_timestamp_is_preserved_without_index(self):
+        article = atlas.parse_article(SEED, payload(), PREFECTURES)
+        article["firstCollectedAt"] = self.at
+        doc = self.refresh(previous(article), now=self.now + dt.timedelta(days=3))
+        self.assertEqual(self.at, doc["articles"][0]["firstCollectedAt"])
+
+    def test_removal_and_return_do_not_restart_priority_including_legacy(self):
+        for first in [self.refresh(previous()), self.refresh(previous(atlas.parse_article(SEED, payload(), PREFECTURES)))]:
+            original = first["articles"][0]["firstCollectedAt"]
+            removed = self.refresh(first, payload([atlas.TAG]), self.now + dt.timedelta(days=1))
+            self.assertEqual([], removed["articles"])
+            self.assertEqual(original, removed["firstCollectedAtByKey"]["n111"])
+            returned = self.refresh(removed, now=self.now + dt.timedelta(days=3))
+            self.assertEqual(original, returned["articles"][0]["firstCollectedAt"])
+
+    def test_index_wins_over_changed_article_timestamp(self):
+        first = self.refresh(previous())
+        first["articles"][0]["firstCollectedAt"] = "2026-12-03T12:00:00Z"
+        self.assertEqual(self.at, self.refresh(first)["articles"][0]["firstCollectedAt"])
+
+    def test_transient_article_error_cannot_extend_priority(self):
+        first = self.refresh(previous())
+        client = FakeClient([SEED, {"key":"n222", "handle":"writer"}], {
+            "n111": urllib.error.URLError("timeout"), "n222":payload(key="n222")})
+        doc, _ = atlas.sync_atlas(client, first, PREFECTURES, now=self.now + dt.timedelta(days=3))
+        by_key = {a["key"]:a for a in doc["articles"]}
+        self.assertEqual(self.at, by_key["n111"]["firstCollectedAt"])
+        self.assertEqual("2026-12-04T12:00:00Z", by_key["n222"]["firstCollectedAt"])
+
+    def test_bad_legacy_time_is_unknown_and_corrupt_index_fails_safely(self):
+        article = atlas.parse_article(SEED, payload(), PREFECTURES)
+        article["firstCollectedAt"] = "2026-12-01T12:00:00"
+        self.assertIsNone(self.refresh(previous(article))["articles"][0]["firstCollectedAt"])
+        for times in [[], {"n111":"bad"}, {"n111":"2026-02-30T12:00:00Z"}]:
+            with self.assertRaises(ValueError):
+                self.refresh({**previous(article), "firstCollectedAtByKey":times})
 
 
 if __name__ == "__main__":
