@@ -7,7 +7,10 @@ on:
       - "scripts/sync_twenty_members.py"
       - "scripts/build_twenty_credits.py"
       - "scripts/twenty_char.py"
+      - "scripts/extract-20char.py"
+      - "scripts/sync-candidates.py"
       - "tests/test_twenty_char.py"
+      - "tests/test_twenty_char_transport.py"
       - ".github/workflows/extract-20char.yml"
       - "twenty-credits/app.js"
       - "tests/test_twenty_playback.mjs"
@@ -23,6 +26,7 @@ on:
       - "scripts/requirements-20char.txt"
       - "scripts/sync-candidates.py"
       - "tests/test_twenty_char.py"
+      - "tests/test_twenty_char_transport.py"
       - "tests/test_endroll_builder.py"
       - "twenty-credits/**"
       - "data/twenty-char-members.json"
@@ -141,7 +145,13 @@ jobs:
             exit 0
           fi
           git commit -m "Update 20字小説 end roll for ${{ steps.window.outputs.event_date }}"
-          git push
+          # Other site collectors can advance main during the paced extraction.
+          # Rebase unrelated changes; a conflict stops without overwriting data.
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+          done
+          exit 1
 
   refresh-published-membership:
     if: github.event_name == 'push'

@@ -30,7 +30,7 @@ NOTE_RUBY = re.compile(r"(?<!\\)[|｜]([^|｜《》\r\n]+)《[^《》\r\n]+》")
 
 def _existing_collector():
     # Import definitions only: the legacy scan() is protected by its __main__ guard.
-    # This reuses its public API requests, timeout/retry policy and URL validation
+    # This reuses its paced public API client and URL validation
     # without changing that collector or invoking its file-writing scan().
     spec = importlib.util.spec_from_file_location(
         "shirokuma_note_collector", ROOT / "scripts/sync-candidates.py"
@@ -311,8 +311,16 @@ def seed_from_row(row):
 
 
 class NoteClient:
+    def __init__(self, *, max_requests=320, budget_seconds=18 * 60, **transport_options):
+        # Weekly extraction can exceed the first-comment collector's 80-request,
+        # four-minute batch. Keep its pacing and access-block protection while
+        # reserving two minutes of the Actions job for classification/publication.
+        self.transport = LEGACY.NoteClient(max_requests=max_requests,
+                                           budget_seconds=budget_seconds,
+                                           **transport_options)
+
     def get(self, path):
-        return LEGACY.get(path)
+        return self.transport.get(path)
 
     def article(self, key):
         return self.get(f"/api/v3/notes/{key}")
@@ -617,6 +625,10 @@ def run_extraction(client, *, tag, output, log_path, max_pages=5, limit=100,
                 seen.add(seed["key"])
                 try:
                     record = extract_article(seed, client.article(seed["key"]), tag)
+                except (LEGACY.AccessPaused, LEGACY.BudgetReached):
+                    # A blocked or incomplete batch must not publish a partial
+                    # end roll, including when this is the last discovery page.
+                    raise
                 except Exception as exc:
                     record = explain(empty_record(seed), ["fetch_failed"], "failed")
                     record["error"] = f"{type(exc).__name__}: {exc}"[:500]
