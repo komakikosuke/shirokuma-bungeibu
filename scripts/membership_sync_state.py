@@ -16,6 +16,12 @@ from pathlib import Path
 JST = timezone(timedelta(hours=9))
 OWNER = "komaki_kousuke"
 IDENTITY = re.compile(r"^[A-Za-z0-9_][A-Za-z0-9_-]{0,99}$")
+FORCE_RETRY_BYPASS_CODES = {
+    "SAFARI_DOCUMENT_LOST",
+    "SAFARI_JAVASCRIPT_PERMISSION_REQUIRED",
+    "SAFARI_AUTOMATION_PERMISSION_REQUIRED",
+    "NOTE_LOGIN_OR_PAGE_REQUIRED",
+}
 
 
 class SyncError(Exception):
@@ -146,7 +152,14 @@ class SyncJob:
             # Never overwrite unreadable journals: they might contain an unverified delivery.
             state = self._read()
             if now_ms < state["retryAt"]:
-                return {"status": "deferred", "retryAt": state["retryAt"]}
+                can_retry_local_setup = (
+                    force and state["pending"] is None
+                    and state.get("lastError") in FORCE_RETRY_BYPASS_CODES
+                )
+                if not can_retry_local_setup:
+                    return {"status": "deferred", "retryAt": state["retryAt"]}
+                state.update(retryAt=0, lastError=None)
+                self._save(state)
             local = datetime.fromtimestamp(now_ms / 1000, JST)
             today = local.date().isoformat()
             if state["pending"] is None and not force:
