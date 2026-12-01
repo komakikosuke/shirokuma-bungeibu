@@ -1,8 +1,187 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-01T12:56:07Z",
+  "generatedAt": "2026-12-01T15:52:51Z",
   "articles": [
+    {
+      "key": "ne5e82b649703",
+      "url": "https://note.com/yawaraka_note/n/ne5e82b649703",
+      "title": "青森駅、りんご逃走中｜記事で塗る日本地図　#はじめてのnote",
+      "publishedAt": "2026-12-02T00:37:35+09:00",
+      "author": {
+        "handle": "yawaraka_note",
+        "name": "やわらかさん",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/314119727/profile_258967893ac810b4edd88a97db73d716.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343473027/rectangle_large_type_2_7728b1320440dc2e2c3ddc17394e9d81.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "りんご",
+        "ショートショート",
+        "自動",
+        "記事で塗る日本地図",
+        "青森県",
+        "青森駅",
+        "駅員"
+      ],
+      "prefectures": [
+        "02"
+      ],
+      "isPaid": false,
+      "isMember": true
+    },
+    {
+      "key": "ndb613951932f",
+      "url": "https://note.com/lucky_briony6904/n/ndb613951932f",
+      "title": "ひきこもりが愛を知る県から、高さを知る県へ移った話/記事で塗る日本地図",
+      "publishedAt": "2026-12-01T22:41:44+09:00",
+      "author": {
+        "handle": "lucky_briony6904",
+        "name": "イオ@高知県認定障害ピアサポーター",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/341365407/profile_1f1c398fb729a1ae7c8573ad6ef3cabf.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "",
+      "tags": [
+        "シロクマ文芸部",
+        "愛知県",
+        "精神障害ピアサポーター",
+        "記事で塗る日本地図",
+        "高知県"
+      ],
+      "prefectures": [
+        "23",
+        "39"
+      ],
+      "isPaid": false,
+      "isMember": false
+    },
+    {
+      "key": "nbee757a016b1",
+      "url": "https://note.com/long_godwit6506/n/nbee757a016b1",
+      "title": "『一日分の雪（静岡）』",
+      "publishedAt": "2026-12-01T22:33:02+09:00",
+      "author": {
+        "handle": "long_godwit6506",
+        "name": "現場と経営のあいだ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/283976920/profile_0f1164cd8d539441f2a0d46b9415db51.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/342891006/rectangle_large_type_2_83ac89b03094d9f068a817f8a1a8307d.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ショートショート",
+        "ショートショートnote",
+        "シロクマ文芸部",
+        "一日分の蘇生",
+        "毎週ショートショートnote",
+        "現場と経営のあいだ",
+        "記事で塗る日本地図",
+        "静岡県"
+      ],
+      "prefectures": [
+        "22"
+      ],
+      "isPaid": false,
+      "isMember": true
+    },
+    {
+      "key": "n6ea900089410",
+      "url": "https://note.com/dear_auklet9463/n/n6ea900089410",
+      "title": "砂の可能性/人生初鳥取旅",
+      "publishedAt": "2026-12-01T22:22:53+09:00",
+      "author": {
+        "handle": "dear_auklet9463",
+        "name": "seen",
+        "avatarUrl": ""
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343403910/rectangle_large_type_2_a1115efab1d18268e16d8830edb49b09.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "わたしの旅行記",
+        "スペイン",
+        "国内旅行",
+        "展示",
+        "感想",
+        "旅行",
+        "旅行記",
+        "日本",
+        "砂の美術館",
+        "砂像",
+        "美術館",
+        "記事で塗る日本地図",
+        "驚き",
+        "鳥取",
+        "鳥取県"
+      ],
+      "prefectures": [
+        "31"
+      ],
+      "isPaid": false,
+      "isMember": false
+    },
+    {
+      "key": "n79665b9f2d03",
+      "url": "https://note.com/kao323/n/n79665b9f2d03",
+      "title": "20字小説（新潟の人）＃記事で塗る日本地図",
+      "publishedAt": "2026-12-01T22:22:47+09:00",
+      "author": {
+        "handle": "kao323",
+        "name": "kao",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/85941548/profile_fd54372d5f0884f3ede2305cfe5bc4bb.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/341849918/rectangle_large_type_2_f267dbe157e92cc11b6d4676a0a64f84.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "20字小説",
+        "みんなのフォトギャラリー",
+        "シロクマ文芸部",
+        "フィギュアスケート",
+        "中井亜美",
+        "大の里",
+        "大相撲",
+        "新潟県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "15"
+      ],
+      "isPaid": false,
+      "isMember": true
+    },
+    {
+      "key": "n10df046d0aea",
+      "url": "https://note.com/ample_takin9152/n/n10df046d0aea",
+      "title": "釣り人を狂わせる魚がいる高知県",
+      "publishedAt": "2026-12-01T22:01:26+09:00",
+      "author": {
+        "handle": "ample_takin9152",
+        "name": "おさかな好き｜人生を楽しむ研究所",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/340340168/profile_83fd2237fa0cf5ec869e0095ca361ae2.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343398991/rectangle_large_type_2_036e6bd7b21520e03a53f237e032b70a.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "06",
+        "noteはじめました",
+        "note初心者",
+        "くいしんぼ如月",
+        "はじめてのnote",
+        "アカメ",
+        "ウツボ",
+        "カツオのたたき",
+        "何度",
+        "四万十川",
+        "怪魚",
+        "旅行",
+        "浦戸湾",
+        "美味",
+        "記事で塗る日本地図",
+        "釣り",
+        "高知",
+        "高知グルメ",
+        "高知県",
+        "魚釣り"
+      ],
+      "prefectures": [
+        "39"
+      ],
+      "isPaid": false,
+      "isMember": false
+    },
     {
       "key": "nf22bdf495ae6",
       "url": "https://note.com/meina3/n/nf22bdf495ae6",
@@ -288,13 +467,104 @@
       ],
       "isPaid": false,
       "isMember": false
+    },
+    {
+      "key": "n37002d35b278",
+      "url": "https://note.com/major_mint194/n/n37002d35b278",
+      "title": "目的の外にも光はある｜札所2番 光明寺（番外編）",
+      "publishedAt": "2026-11-26T12:17:24+09:00",
+      "author": {
+        "handle": "major_mint194",
+        "name": "お雪さんは衝動を飼い慣らす。",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/324925296/profile_82e7e67854d09eb5100615bb7d232781.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/326288150/rectangle_large_type_2_820c4e6a550722f369980b4f4a19afd3.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "お雪さんは衝動を飼い慣らす",
+        "わたしの旅行記",
+        "光明寺",
+        "初志貫徹",
+        "埼玉県",
+        "巡礼",
+        "秩父三十四観音",
+        "秩父札所",
+        "秩父札所34観音霊場",
+        "秩父札所巡り",
+        "衝動",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "11"
+      ],
+      "isPaid": false,
+      "isMember": false
+    },
+    {
+      "key": "n11e827d4637a",
+      "url": "https://note.com/major_mint194/n/n11e827d4637a",
+      "title": "エクストリーム参拝｜札所2番 真福寺",
+      "publishedAt": "2026-11-12T14:24:13+09:00",
+      "author": {
+        "handle": "major_mint194",
+        "name": "お雪さんは衝動を飼い慣らす。",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/324925296/profile_82e7e67854d09eb5100615bb7d232781.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/326022887/rectangle_large_type_2_59696bbd436c5eb237e5e6006020a082.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "お雪さんは衝動を飼い慣らす",
+        "わたしの旅行記",
+        "埼玉県",
+        "巡礼",
+        "真福寺",
+        "秩父三十四観音",
+        "秩父札所",
+        "秩父札所34観音霊場",
+        "秩父札所巡り",
+        "衝動",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "11"
+      ],
+      "isPaid": false,
+      "isMember": false
+    },
+    {
+      "key": "nce7bb21fe53f",
+      "url": "https://note.com/major_mint194/n/nce7bb21fe53f",
+      "title": "モンスターが主人公を突き動かす｜札所1番 四萬部寺",
+      "publishedAt": "2026-11-02T20:22:51+09:00",
+      "author": {
+        "handle": "major_mint194",
+        "name": "お雪さんは衝動を飼い慣らす。",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/324925296/profile_82e7e67854d09eb5100615bb7d232781.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/331282483/rectangle_large_type_2_abe00fa36b4b14c6863ad7cd8ac68921.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "お雪さんは衝動を飼い慣らす",
+        "わたしの旅行記",
+        "四萬部寺",
+        "埼玉県",
+        "巡礼",
+        "秩父三十四観音",
+        "秩父札所",
+        "秩父札所34観音霊場",
+        "秩父札所巡り",
+        "衝動",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "11"
+      ],
+      "isPaid": false,
+      "isMember": false
     }
   ],
   "sync": {
     "status": "ok",
     "scannedPages": 1,
-    "discoveredArticles": 12,
-    "checkedArticles": 12,
+    "discoveredArticles": 21,
+    "checkedArticles": 21,
     "failedArticles": 0
   },
   "history": [
@@ -765,11 +1035,63 @@
         "46": 0,
         "47": 0
       }
+    },
+    {
+      "at": "2026-12-01T15:52:51Z",
+      "counts": {
+        "01": 2,
+        "02": 1,
+        "03": 0,
+        "04": 1,
+        "05": 1,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 0,
+        "10": 0,
+        "11": 3,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 1,
+        "16": 0,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 1,
+        "23": 2,
+        "24": 0,
+        "25": 0,
+        "26": 1,
+        "27": 0,
+        "28": 0,
+        "29": 1,
+        "30": 0,
+        "31": 1,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 2,
+        "40": 0,
+        "41": 0,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 0,
+        "47": 0
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-01T12:56:08.214Z",
+    "checkedAt": "2026-12-01T15:52:52.238Z",
     "source": {
       "snapshotId": "20239e84-90d1-489d-abe8-865b2b400847",
       "capturedAt": 1796115268206
