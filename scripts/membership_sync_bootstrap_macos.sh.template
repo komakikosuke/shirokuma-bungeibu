@@ -1,0 +1,19 @@
+#!/bin/zsh
+set -euo pipefail
+
+SYNC_TOKEN='__ROOM_MEMBERSHIP_SYNC_TOKEN__'
+TEMP_DIR=$(/usr/bin/mktemp -d -t shirokuma-membership-sync)
+cleanup() {
+  unset SYNC_TOKEN
+  /bin/rm -rf "$TEMP_DIR"
+  /bin/rm -f -- "$0"
+}
+trap cleanup EXIT
+
+BASE_URL="https://raw.githubusercontent.com/komakikosuke/shirokuma-bungeibu/main/scripts"
+for file in install_membership_sync_macos.sh membership_sync_macos.py membership_sync_state.py note_membership_roster.js; do
+  /usr/bin/curl --fail --silent --show-error --location \
+    "$BASE_URL/$file" --output "$TEMP_DIR/$file"
+done
+chmod 700 "$TEMP_DIR/install_membership_sync_macos.sh"
+printf '%s\n' "$SYNC_TOKEN" | /bin/zsh "$TEMP_DIR/install_membership_sync_macos.sh"
