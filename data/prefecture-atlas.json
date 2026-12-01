@@ -1,8 +1,59 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-01T03:48:34Z",
+  "generatedAt": "2026-12-01T06:52:38Z",
   "articles": [
+    {
+      "key": "n47276144e41a",
+      "url": "https://note.com/riyuh_8848/n/n47276144e41a",
+      "title": "【山形旅行記（3）】ゆらゆら漂い、最後は虹色",
+      "publishedAt": "2026-12-01T15:30:21+09:00",
+      "author": {
+        "handle": "riyuh_8848",
+        "name": "りゆう⌇不運だけど不幸じゃない",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/324274509/profile_edf6280beff90c1781dd33bdcc954e4a.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343117970/rectangle_large_type_2_d53f5a5c46003054854a964a22804552.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "わたしの旅行記",
+        "トトロの木",
+        "加茂水族館",
+        "友だち",
+        "山形",
+        "旅行記",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "isMember": false
+    },
+    {
+      "key": "n8184dddd0968",
+      "url": "https://note.com/riyuh_8848/n/n8184dddd0968",
+      "title": "【山形旅行記（2）】雪あらば、ダイブするさ",
+      "publishedAt": "2026-12-01T13:30:04+09:00",
+      "author": {
+        "handle": "riyuh_8848",
+        "name": "りゆう⌇不運だけど不幸じゃない",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/324274509/profile_edf6280beff90c1781dd33bdcc954e4a.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343117739/rectangle_large_type_2_25fdcdc813f3f0f34b6fb7cc1eb8d735.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "わたしの旅行記",
+        "友だち",
+        "山形",
+        "旅行記",
+        "記事で塗る日本地図",
+        "銀山温泉"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "isMember": false
+    },
     {
       "key": "nbd16200d955f",
       "url": "https://note.com/riyuh_8848/n/nbd16200d955f",
@@ -32,8 +83,8 @@
   "sync": {
     "status": "ok",
     "scannedPages": 1,
-    "discoveredArticles": 1,
-    "checkedArticles": 1,
+    "discoveredArticles": 3,
+    "checkedArticles": 3,
     "failedArticles": 0
   },
   "history": [
@@ -348,11 +399,63 @@
         "46": 0,
         "47": 0
       }
+    },
+    {
+      "at": "2026-12-01T06:52:38Z",
+      "counts": {
+        "01": 0,
+        "02": 0,
+        "03": 0,
+        "04": 0,
+        "05": 0,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 0,
+        "23": 0,
+        "24": 0,
+        "25": 0,
+        "26": 0,
+        "27": 0,
+        "28": 0,
+        "29": 0,
+        "30": 0,
+        "31": 0,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0,
+        "40": 0,
+        "41": 0,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 0,
+        "47": 0
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-01T03:48:35.038Z",
+    "checkedAt": "2026-12-01T06:52:39.735Z",
     "source": {
       "snapshotId": "a5292364-7d2a-4af0-a7ea-6f01877ff0c3",
       "capturedAt": 1795495972832
