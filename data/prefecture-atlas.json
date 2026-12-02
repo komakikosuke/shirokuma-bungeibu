@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-02T12:48:41Z",
+  "generatedAt": "2026-12-02T15:51:34Z",
   "articles": [
     {
       "key": "n4b86df94a017",
@@ -1034,6 +1034,60 @@
       "isMember": false
     },
     {
+      "key": "n52e5ce81eaa6",
+      "url": "https://note.com/d900/n/n52e5ce81eaa6",
+      "title": "島原・天草一揆はキリスト教を接着剤に民衆の不満が爆発したらしい",
+      "publishedAt": "2026-10-22T20:44:59+09:00",
+      "author": {
+        "handle": "d900",
+        "name": "泥旧百",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343866261/profile_e9dfd0ea3b3e3e447bcf8e4b69f2f96d.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/327263201/rectangle_large_type_2_075b41bf8ad27027e48f4fb8763c94fb.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "キリスト教",
+        "島原の乱",
+        "島原天草一揆",
+        "弾圧",
+        "歴史",
+        "記事で塗る日本地図",
+        "長崎県"
+      ],
+      "prefectures": [
+        "42"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-02T15:51:34Z",
+      "isMember": false
+    },
+    {
+      "key": "n7c678f363758",
+      "url": "https://note.com/d900/n/n7c678f363758",
+      "title": "長崎は日本と世界の境界に立ち続けた街らしい",
+      "publishedAt": "2026-10-22T19:40:05+09:00",
+      "author": {
+        "handle": "d900",
+        "name": "泥旧百",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343866261/profile_e9dfd0ea3b3e3e447bcf8e4b69f2f96d.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/327240510/rectangle_large_type_2_eed0bdb01d1706f4433fba7de1d5db20.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "地域",
+        "旅行",
+        "旅行記",
+        "歴史",
+        "記事で塗る日本地図",
+        "長崎",
+        "長崎県"
+      ],
+      "prefectures": [
+        "42"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-02T15:51:34Z",
+      "isMember": false
+    },
+    {
       "key": "n93109bc79702",
       "url": "https://note.com/starseed_sophia/n/n93109bc79702",
       "title": "【目覚め】光を惜しまず、満たし満たされて輝きましょう。",
@@ -1105,13 +1159,15 @@
     "nc3c005a14f96": "2026-12-02T12:48:41Z",
     "nef0c968ac816": "2026-12-02T12:48:41Z",
     "n395bb9709f7c": "2026-12-02T12:48:41Z",
-    "n93109bc79702": "2026-12-02T12:48:41Z"
+    "n93109bc79702": "2026-12-02T12:48:41Z",
+    "n52e5ce81eaa6": "2026-12-02T15:51:34Z",
+    "n7c678f363758": "2026-12-02T15:51:34Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 1,
-    "discoveredArticles": 38,
-    "checkedArticles": 38,
+    "discoveredArticles": 40,
+    "checkedArticles": 40,
     "failedArticles": 0
   },
   "history": [
@@ -2154,11 +2210,63 @@
         "46": 1,
         "47": 0
       }
+    },
+    {
+      "at": "2026-12-02T15:51:34Z",
+      "counts": {
+        "01": 5,
+        "02": 1,
+        "03": 1,
+        "04": 1,
+        "05": 1,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 0,
+        "10": 0,
+        "11": 3,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 1,
+        "16": 0,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 3,
+        "23": 3,
+        "24": 1,
+        "25": 0,
+        "26": 3,
+        "27": 2,
+        "28": 1,
+        "29": 2,
+        "30": 0,
+        "31": 1,
+        "32": 1,
+        "33": 0,
+        "34": 3,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 2,
+        "40": 0,
+        "41": 0,
+        "42": 2,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 1,
+        "47": 0
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-02T12:48:42.333Z",
+    "checkedAt": "2026-12-02T15:51:35.991Z",
     "source": {
       "snapshotId": "8073dae9-48c0-477f-b090-877a8b1ef3c2",
       "capturedAt": 1796162118944
