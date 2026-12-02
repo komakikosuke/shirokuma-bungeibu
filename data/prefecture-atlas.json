@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-02T00:51:49Z",
+  "generatedAt": "2026-12-02T03:47:41Z",
   "articles": [
     {
       "key": "n0e61c7ff77e3",
@@ -650,6 +650,32 @@
       "isMember": false
     },
     {
+      "key": "n62592a7f3f97",
+      "url": "https://note.com/brainy_elk1055/n/n62592a7f3f97",
+      "title": "【旅行記】神戸",
+      "publishedAt": "2026-11-08T12:50:39+09:00",
+      "author": {
+        "handle": "brainy_elk1055",
+        "name": "❁ Ordeal ❁",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/328842274/profile_6127a3622845bbf41af7d868793e9353.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/333600901/rectangle_large_type_2_ab0d9257e62f23af26a61b85e01ed715.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "わたしの旅行記",
+        "兵庫県",
+        "国内旅行記",
+        "旅行記",
+        "神戸",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-02T03:47:41Z",
+      "isMember": false
+    },
+    {
       "key": "nce7bb21fe53f",
       "url": "https://note.com/major_mint194/n/nce7bb21fe53f",
       "title": "モンスターが主人公を突き動かす｜札所1番 四萬部寺",
@@ -705,13 +731,14 @@
     "n11e827d4637a": "2026-12-01T15:52:51Z",
     "nce7bb21fe53f": "2026-12-01T15:52:51Z",
     "n0e61c7ff77e3": "2026-12-01T21:53:39Z",
-    "nb49a42d1a630": "2026-12-01T21:53:39Z"
+    "nb49a42d1a630": "2026-12-01T21:53:39Z",
+    "n62592a7f3f97": "2026-12-02T03:47:41Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 1,
-    "discoveredArticles": 25,
-    "checkedArticles": 25,
+    "discoveredArticles": 26,
+    "checkedArticles": 26,
     "failedArticles": 0
   },
   "history": [
@@ -1546,11 +1573,63 @@
         "46": 0,
         "47": 0
       }
+    },
+    {
+      "at": "2026-12-02T03:47:41Z",
+      "counts": {
+        "01": 4,
+        "02": 1,
+        "03": 0,
+        "04": 1,
+        "05": 1,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 0,
+        "10": 0,
+        "11": 3,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 1,
+        "16": 0,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 1,
+        "23": 2,
+        "24": 1,
+        "25": 0,
+        "26": 1,
+        "27": 1,
+        "28": 1,
+        "29": 1,
+        "30": 0,
+        "31": 1,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 2,
+        "40": 0,
+        "41": 0,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 0,
+        "47": 0
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-02T00:51:50.637Z",
+    "checkedAt": "2026-12-02T03:47:42.791Z",
     "source": {
       "snapshotId": "8073dae9-48c0-477f-b090-877a8b1ef3c2",
       "capturedAt": 1796162118944
