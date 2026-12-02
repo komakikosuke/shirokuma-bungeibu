@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-02T06:46:24Z",
+  "generatedAt": "2026-12-02T09:48:16Z",
   "articles": [
     {
       "key": "n3349a15ac1cc",
@@ -24,6 +24,33 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-02T06:46:24Z",
+      "isMember": false
+    },
+    {
+      "key": "ne69201f818a5",
+      "url": "https://note.com/kaoruhiko01kyoto/n/ne69201f818a5",
+      "title": "【大阪梅田・1201】　梅田茶屋町のラグジュアリー、ホテルクリスマス、",
+      "publishedAt": "2026-12-02T13:24:33+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343629729/rectangle_large_type_2_a210e84783503f77c9c1dbaa35bd1a3d.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "京都人の休日",
+        "大阪府",
+        "梅田",
+        "茶屋町",
+        "記事で塗る日本地図",
+        "阪急インターナショナル"
+      ],
+      "prefectures": [
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-02T09:48:16Z",
       "isMember": false
     },
     {
@@ -335,6 +362,33 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-01T12:56:07Z",
+      "isMember": false
+    },
+    {
+      "key": "n1ff3136d03d8",
+      "url": "https://note.com/kaoruhiko01kyoto/n/n1ff3136d03d8",
+      "title": "【下鴨便り・1130】　冬のおきまりは、あんかけさん、けつねそば、",
+      "publishedAt": "2026-12-01T21:39:40+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/340920264/rectangle_large_type_2_7637d9a5680664806e6c6cfac44e0126.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "kyoto1000diary",
+        "そば・うどん処",
+        "シロクマ文芸部",
+        "ファン京都",
+        "京都のおいしいお店",
+        "京都府",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-02T09:48:16Z",
       "isMember": false
     },
     {
@@ -756,13 +810,15 @@
     "n0e61c7ff77e3": "2026-12-01T21:53:39Z",
     "nb49a42d1a630": "2026-12-01T21:53:39Z",
     "n62592a7f3f97": "2026-12-02T03:47:41Z",
-    "n3349a15ac1cc": "2026-12-02T06:46:24Z"
+    "n3349a15ac1cc": "2026-12-02T06:46:24Z",
+    "ne69201f818a5": "2026-12-02T09:48:16Z",
+    "n1ff3136d03d8": "2026-12-02T09:48:16Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 1,
-    "discoveredArticles": 27,
-    "checkedArticles": 27,
+    "discoveredArticles": 29,
+    "checkedArticles": 29,
     "failedArticles": 0
   },
   "history": [
@@ -1701,11 +1757,63 @@
         "46": 0,
         "47": 0
       }
+    },
+    {
+      "at": "2026-12-02T09:48:16Z",
+      "counts": {
+        "01": 4,
+        "02": 1,
+        "03": 0,
+        "04": 1,
+        "05": 1,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 0,
+        "10": 0,
+        "11": 3,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 1,
+        "16": 0,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 2,
+        "23": 2,
+        "24": 1,
+        "25": 0,
+        "26": 2,
+        "27": 2,
+        "28": 1,
+        "29": 1,
+        "30": 0,
+        "31": 1,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 2,
+        "40": 0,
+        "41": 0,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 0,
+        "47": 0
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-02T06:46:25.204Z",
+    "checkedAt": "2026-12-02T09:48:17.854Z",
     "source": {
       "snapshotId": "8073dae9-48c0-477f-b090-877a8b1ef3c2",
       "capturedAt": 1796162118944
