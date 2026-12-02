@@ -1,8 +1,36 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-02T19:07:06Z",
+  "generatedAt": "2026-12-02T21:47:43Z",
   "articles": [
+    {
+      "key": "nc05819768dcd",
+      "url": "https://note.com/serene_tiger5389/n/nc05819768dcd",
+      "title": "大阪女子vs.神戸女子【記事で塗る日本地図】",
+      "publishedAt": "2026-12-03T05:45:21+09:00",
+      "author": {
+        "handle": "serene_tiger5389",
+        "name": "urutorabonjin",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/204848745/profile_4187a38b73013c143e4b02a60e5faa58.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/341710037/rectangle_large_type_2_88c629a4cbe28959fa04e0001119fe82.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "ブランド",
+        "兵庫県",
+        "大阪女子",
+        "大阪府",
+        "神戸女子",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "27",
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-02T21:47:43Z",
+      "isMember": false
+    },
     {
       "key": "n7dbe5e4d99f7",
       "url": "https://note.com/ganiwara/n/n7dbe5e4d99f7",
@@ -1010,6 +1038,46 @@
       "isMember": false
     },
     {
+      "key": "n8e4a0100d083",
+      "url": "https://note.com/nokori49/n/n8e4a0100d083",
+      "title": "娘のいる町から",
+      "publishedAt": "2026-11-22T19:06:34+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/339309787/rectangle_large_type_2_1bbb1c56160cea21707f9a4af4ff44d0.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "りんご",
+        "エッセイ",
+        "二毛猫",
+        "名月",
+        "娘との暮らし",
+        "季節の移ろい",
+        "家族",
+        "幻想文学",
+        "日常の物語",
+        "月",
+        "月夜野",
+        "母娘",
+        "短編小説",
+        "秋",
+        "群馬",
+        "群馬県",
+        "親子",
+        "記事で塗る日本地図",
+        "赤城",
+        "陽光"
+      ],
+      "prefectures": [
+        "10"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-02T21:47:43Z",
+      "isMember": false
+    },
+    {
       "key": "n3be64d19dcc7",
       "url": "https://note.com/nokori49/n/n3be64d19dcc7",
       "title": "皇国晴の水",
@@ -1533,13 +1601,15 @@
     "n7aadf26d67bd": "2026-12-02T19:05:27Z",
     "nbb330287eead": "2026-12-02T19:05:27Z",
     "neff659164c0b": "2026-12-02T19:05:27Z",
-    "na35b98e0c723": "2026-12-02T19:05:27Z"
+    "na35b98e0c723": "2026-12-02T19:05:27Z",
+    "nc05819768dcd": "2026-12-02T21:47:43Z",
+    "n8e4a0100d083": "2026-12-02T21:47:43Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 2,
-    "discoveredArticles": 51,
-    "checkedArticles": 51,
+    "discoveredArticles": 53,
+    "checkedArticles": 53,
     "failedArticles": 0
   },
   "history": [
@@ -2738,11 +2808,63 @@
         "46": 1,
         "47": 0
       }
+    },
+    {
+      "at": "2026-12-02T21:47:43Z",
+      "counts": {
+        "01": 5,
+        "02": 1,
+        "03": 3,
+        "04": 1,
+        "05": 1,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 0,
+        "10": 1,
+        "11": 3,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 4,
+        "16": 5,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 3,
+        "23": 3,
+        "24": 1,
+        "25": 0,
+        "26": 3,
+        "27": 3,
+        "28": 2,
+        "29": 2,
+        "30": 0,
+        "31": 1,
+        "32": 1,
+        "33": 0,
+        "34": 3,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 2,
+        "40": 0,
+        "41": 0,
+        "42": 2,
+        "43": 0,
+        "44": 1,
+        "45": 0,
+        "46": 1,
+        "47": 0
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-02T19:07:07.920Z",
+    "checkedAt": "2026-12-02T21:47:44.834Z",
     "source": {
       "snapshotId": "8073dae9-48c0-477f-b090-877a8b1ef3c2",
       "capturedAt": 1796162118944
