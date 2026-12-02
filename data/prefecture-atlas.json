@@ -1,8 +1,31 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-02T03:47:41Z",
+  "generatedAt": "2026-12-02T06:46:24Z",
   "articles": [
+    {
+      "key": "n3349a15ac1cc",
+      "url": "https://note.com/fancy_snake333/n/n3349a15ac1cc",
+      "title": "材木屋さんと市場があった町｜記事で塗る日本地図",
+      "publishedAt": "2026-12-02T14:58:57+09:00",
+      "author": {
+        "handle": "fancy_snake333",
+        "name": "ヘクター｜60代でAIと小説を書く",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/335470721/profile_502f11c902e03344588768ce5a78d942.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343685283/rectangle_large_type_2_731c24f4a0cfb06d92095f8b86f5e554.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "記事で塗る日本地図",
+        "静岡県"
+      ],
+      "prefectures": [
+        "22"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-02T06:46:24Z",
+      "isMember": false
+    },
     {
       "key": "n0e61c7ff77e3",
       "url": "https://note.com/serene_tiger5389/n/n0e61c7ff77e3",
@@ -732,13 +755,14 @@
     "nce7bb21fe53f": "2026-12-01T15:52:51Z",
     "n0e61c7ff77e3": "2026-12-01T21:53:39Z",
     "nb49a42d1a630": "2026-12-01T21:53:39Z",
-    "n62592a7f3f97": "2026-12-02T03:47:41Z"
+    "n62592a7f3f97": "2026-12-02T03:47:41Z",
+    "n3349a15ac1cc": "2026-12-02T06:46:24Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 1,
-    "discoveredArticles": 26,
-    "checkedArticles": 26,
+    "discoveredArticles": 27,
+    "checkedArticles": 27,
     "failedArticles": 0
   },
   "history": [
@@ -1625,11 +1649,63 @@
         "46": 0,
         "47": 0
       }
+    },
+    {
+      "at": "2026-12-02T06:46:24Z",
+      "counts": {
+        "01": 4,
+        "02": 1,
+        "03": 0,
+        "04": 1,
+        "05": 1,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 0,
+        "10": 0,
+        "11": 3,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 1,
+        "16": 0,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 2,
+        "23": 2,
+        "24": 1,
+        "25": 0,
+        "26": 1,
+        "27": 1,
+        "28": 1,
+        "29": 1,
+        "30": 0,
+        "31": 1,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 2,
+        "40": 0,
+        "41": 0,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 0,
+        "47": 0
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-02T03:47:42.791Z",
+    "checkedAt": "2026-12-02T06:46:25.204Z",
     "source": {
       "snapshotId": "8073dae9-48c0-477f-b090-877a8b1ef3c2",
       "capturedAt": 1796162118944
