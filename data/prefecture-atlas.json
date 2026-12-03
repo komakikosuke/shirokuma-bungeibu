@@ -1,8 +1,86 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-03T06:47:49Z",
+  "generatedAt": "2026-12-03T09:53:20Z",
   "articles": [
+    {
+      "key": "n0f3deb66d84a",
+      "url": "https://note.com/yawaraka_note/n/n0f3deb66d84a",
+      "title": "記事で塗る日本地図　秋田のいきもの図鑑、父だけ十二枚　　#はじめてのnote",
+      "publishedAt": "2026-12-03T18:02:12+09:00",
+      "author": {
+        "handle": "yawaraka_note",
+        "name": "やわらかさん",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/314119727/profile_258967893ac810b4edd88a97db73d716.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344200746/rectangle_large_type_2_2282eca7935fa34bfbb6b47371867ec8.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "カメラ",
+        "キリン",
+        "シロクマ文芸部",
+        "五枚目",
+        "大森山動物園",
+        "掌編小説",
+        "男鹿水族館GAO",
+        "秋田県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "05"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-03T09:53:20Z",
+      "isMember": true
+    },
+    {
+      "key": "na2320e6ccbec",
+      "url": "https://note.com/mimipo/n/na2320e6ccbec",
+      "title": "合宿免許in出雲　第5位 レストランのシェフの好意が…",
+      "publishedAt": "2026-12-03T17:37:41+09:00",
+      "author": {
+        "handle": "mimipo",
+        "name": "Mimipo",
+        "avatarUrl": "https://assets.st-note.com/poc-image/manual/preset_user_image/production/i1bbf72cee783.jpg"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344191411/rectangle_large_type_2_6f552ed660a47af93936bc2066107a47.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シェフ",
+        "レストラン",
+        "出雲",
+        "合宿免許",
+        "島根県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-03T09:53:20Z",
+      "isMember": false
+    },
+    {
+      "key": "n50ad53da624d",
+      "url": "https://note.com/kaoruhiko01kyoto/n/n50ad53da624d",
+      "title": "【神戸紀行・1129】 ② 夜の顔と昼の顔、神戸の街は異国の街、",
+      "publishedAt": "2026-12-03T15:50:26+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/341983136/rectangle_large_type_2_5c5866491607c9ffec805b05f2d57ae8.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "兵庫県",
+        "神戸居留地",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-03T09:53:20Z",
+      "isMember": false
+    },
     {
       "key": "nae65c5d0b439",
       "url": "https://note.com/kaoruhiko01kyoto/n/nae65c5d0b439",
@@ -360,7 +438,7 @@
     {
       "key": "n395bb9709f7c",
       "url": "https://note.com/almond_clean/n/n395bb9709f7c",
-      "title": "2メートルのうちわで埃を払う — 京都・東本願寺のお煤払い",
+      "title": "東本願寺のお煤払い｜2メートルのうちわで埃を払う",
       "publishedAt": "2026-12-02T18:52:59+09:00",
       "author": {
         "handle": "almond_clean",
@@ -1714,13 +1792,16 @@
     "n5352e817a578": "2026-12-03T00:53:30Z",
     "n484d979bc541": "2026-12-03T00:53:30Z",
     "n7c9bee20d382": "2026-12-03T03:54:26Z",
-    "nae65c5d0b439": "2026-12-03T06:47:49Z"
+    "nae65c5d0b439": "2026-12-03T06:47:49Z",
+    "n0f3deb66d84a": "2026-12-03T09:53:20Z",
+    "na2320e6ccbec": "2026-12-03T09:53:20Z",
+    "n50ad53da624d": "2026-12-03T09:53:20Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 2,
-    "discoveredArticles": 57,
-    "checkedArticles": 57,
+    "discoveredArticles": 60,
+    "checkedArticles": 60,
     "failedArticles": 0
   },
   "history": [
@@ -3127,11 +3208,63 @@
         "46": 1,
         "47": 1
       }
+    },
+    {
+      "at": "2026-12-03T09:53:20Z",
+      "counts": {
+        "01": 5,
+        "02": 1,
+        "03": 3,
+        "04": 1,
+        "05": 2,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 1,
+        "10": 1,
+        "11": 4,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 4,
+        "16": 5,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 3,
+        "23": 3,
+        "24": 1,
+        "25": 0,
+        "26": 3,
+        "27": 3,
+        "28": 4,
+        "29": 2,
+        "30": 0,
+        "31": 1,
+        "32": 2,
+        "33": 0,
+        "34": 4,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 2,
+        "40": 0,
+        "41": 0,
+        "42": 3,
+        "43": 0,
+        "44": 1,
+        "45": 0,
+        "46": 1,
+        "47": 1
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-03T06:47:50.425Z",
+    "checkedAt": "2026-12-03T09:53:21.639Z",
     "source": {
       "snapshotId": "96b5cd7d-72a3-434b-9456-130f68c0d1f1",
       "capturedAt": 1796248592744
