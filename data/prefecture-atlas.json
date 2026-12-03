@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-03T09:53:20Z",
+  "generatedAt": "2026-12-03T12:54:34Z",
   "articles": [
     {
       "key": "n0f3deb66d84a",
@@ -1639,6 +1639,34 @@
       "isMember": false
     },
     {
+      "key": "n37eb61a48db0",
+      "url": "https://note.com/right_dill8950/n/n37eb61a48db0",
+      "title": "初めての体験。たまには1人の休日を",
+      "publishedAt": "2026-10-16T21:43:40+09:00",
+      "author": {
+        "handle": "right_dill8950",
+        "name": "フラたろのパパ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/252589940/profile_a9ee698a22c3be85eb24db33c446fa82.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/324702861/rectangle_large_type_2_be407291375a32330c1480580a4b457f.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "初体験",
+        "和菓子",
+        "夫婦",
+        "散歩",
+        "日常",
+        "東京都",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-03T12:54:34Z",
+      "isMember": false
+    },
+    {
       "key": "n93109bc79702",
       "url": "https://note.com/starseed_sophia/n/n93109bc79702",
       "title": "【目覚め】光を惜しまず、満たし満たされて輝きましょう。",
@@ -1795,13 +1823,14 @@
     "nae65c5d0b439": "2026-12-03T06:47:49Z",
     "n0f3deb66d84a": "2026-12-03T09:53:20Z",
     "na2320e6ccbec": "2026-12-03T09:53:20Z",
-    "n50ad53da624d": "2026-12-03T09:53:20Z"
+    "n50ad53da624d": "2026-12-03T09:53:20Z",
+    "n37eb61a48db0": "2026-12-03T12:54:34Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 2,
-    "discoveredArticles": 60,
-    "checkedArticles": 60,
+    "discoveredArticles": 61,
+    "checkedArticles": 61,
     "failedArticles": 0
   },
   "history": [
@@ -3260,11 +3289,63 @@
         "46": 1,
         "47": 1
       }
+    },
+    {
+      "at": "2026-12-03T12:54:34Z",
+      "counts": {
+        "01": 5,
+        "02": 1,
+        "03": 3,
+        "04": 1,
+        "05": 2,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 1,
+        "10": 1,
+        "11": 4,
+        "12": 0,
+        "13": 1,
+        "14": 0,
+        "15": 4,
+        "16": 5,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 3,
+        "23": 3,
+        "24": 1,
+        "25": 0,
+        "26": 3,
+        "27": 3,
+        "28": 4,
+        "29": 2,
+        "30": 0,
+        "31": 1,
+        "32": 2,
+        "33": 0,
+        "34": 4,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 2,
+        "40": 0,
+        "41": 0,
+        "42": 3,
+        "43": 0,
+        "44": 1,
+        "45": 0,
+        "46": 1,
+        "47": 1
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-03T09:53:21.639Z",
+    "checkedAt": "2026-12-03T12:54:35.734Z",
     "source": {
       "snapshotId": "96b5cd7d-72a3-434b-9456-130f68c0d1f1",
       "capturedAt": 1796248592744
