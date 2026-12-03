@@ -1,8 +1,62 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-02T21:47:43Z",
+  "generatedAt": "2026-12-03T00:53:30Z",
   "articles": [
+    {
+      "key": "n5352e817a578",
+      "url": "https://note.com/papahakase/n/n5352e817a578",
+      "title": "【超掌編小説】 おあずけ",
+      "publishedAt": "2026-12-03T07:38:35+09:00",
+      "author": {
+        "handle": "papahakase",
+        "name": "ねこのて | 60オーバーサンデーベイカー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/183700221/profile_04f9c8a15fa77bd78b791646e64fe272.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343838853/rectangle_large_type_2_1472c57a0cbfe1c16ff2efc6206569ef.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "クロワッサン",
+        "シロクマ文芸部",
+        "パン作り",
+        "掌編小説",
+        "沖縄県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "47"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-03T00:53:30Z",
+      "isMember": false
+    },
+    {
+      "key": "n484d979bc541",
+      "url": "https://note.com/makototoku/n/n484d979bc541",
+      "title": "#埼玉県から#栃木県の旅は長かった",
+      "publishedAt": "2026-12-03T07:07:29+09:00",
+      "author": {
+        "handle": "makototoku",
+        "name": "Makoto Toku",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/328085046/profile_49ae82489b73bcddca6b3394c0ce25ed.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343975410/rectangle_large_type_2_4f0b19a3c795e559d21956af84c99f05.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "12月",
+        "エッセイ",
+        "シロクマ文芸部",
+        "埼玉県",
+        "栃木県",
+        "記事で塗る日本地図",
+        "車内"
+      ],
+      "prefectures": [
+        "09",
+        "11"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-03T00:53:30Z",
+      "isMember": false
+    },
     {
       "key": "nc05819768dcd",
       "url": "https://note.com/serene_tiger5389/n/nc05819768dcd",
@@ -1603,13 +1657,15 @@
     "neff659164c0b": "2026-12-02T19:05:27Z",
     "na35b98e0c723": "2026-12-02T19:05:27Z",
     "nc05819768dcd": "2026-12-02T21:47:43Z",
-    "n8e4a0100d083": "2026-12-02T21:47:43Z"
+    "n8e4a0100d083": "2026-12-02T21:47:43Z",
+    "n5352e817a578": "2026-12-03T00:53:30Z",
+    "n484d979bc541": "2026-12-03T00:53:30Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 2,
-    "discoveredArticles": 53,
-    "checkedArticles": 53,
+    "discoveredArticles": 55,
+    "checkedArticles": 55,
     "failedArticles": 0
   },
   "history": [
@@ -2860,14 +2916,66 @@
         "46": 1,
         "47": 0
       }
+    },
+    {
+      "at": "2026-12-03T00:53:30Z",
+      "counts": {
+        "01": 5,
+        "02": 1,
+        "03": 3,
+        "04": 1,
+        "05": 1,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 1,
+        "10": 1,
+        "11": 4,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 4,
+        "16": 5,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 3,
+        "23": 3,
+        "24": 1,
+        "25": 0,
+        "26": 3,
+        "27": 3,
+        "28": 2,
+        "29": 2,
+        "30": 0,
+        "31": 1,
+        "32": 1,
+        "33": 0,
+        "34": 3,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 2,
+        "40": 0,
+        "41": 0,
+        "42": 2,
+        "43": 0,
+        "44": 1,
+        "45": 0,
+        "46": 1,
+        "47": 1
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-02T21:47:44.834Z",
+    "checkedAt": "2026-12-03T00:53:31.118Z",
     "source": {
-      "snapshotId": "8073dae9-48c0-477f-b090-877a8b1ef3c2",
-      "capturedAt": 1796162118944
+      "snapshotId": "96b5cd7d-72a3-434b-9456-130f68c0d1f1",
+      "capturedAt": 1796248592744
     }
   }
 }
