@@ -1,8 +1,31 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-03T03:54:26Z",
+  "generatedAt": "2026-12-03T06:47:49Z",
   "articles": [
+    {
+      "key": "nae65c5d0b439",
+      "url": "https://note.com/kaoruhiko01kyoto/n/nae65c5d0b439",
+      "title": "【神戸紀行・1129】 ① 神戸は美味しい、西村珈琲本店の憧れのホットケーキ、",
+      "publishedAt": "2026-12-03T15:15:33+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/341983782/rectangle_large_type_2_8408c201cdf4b5d72a10c39283392d8f.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "兵庫県",
+        "神戸にしむら珈琲店",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-03T06:47:49Z",
+      "isMember": false
+    },
     {
       "key": "n5352e817a578",
       "url": "https://note.com/papahakase/n/n5352e817a578",
@@ -88,7 +111,7 @@
     {
       "key": "n7dbe5e4d99f7",
       "url": "https://note.com/ganiwara/n/n7dbe5e4d99f7",
-      "title": "別府温泉から由布院の坪街道",
+      "title": "別府温泉から由布院の湯の坪街道",
       "publishedAt": "2026-12-03T01:01:52+09:00",
       "author": {
         "handle": "ganiwara",
@@ -1690,13 +1713,14 @@
     "n8e4a0100d083": "2026-12-02T21:47:43Z",
     "n5352e817a578": "2026-12-03T00:53:30Z",
     "n484d979bc541": "2026-12-03T00:53:30Z",
-    "n7c9bee20d382": "2026-12-03T03:54:26Z"
+    "n7c9bee20d382": "2026-12-03T03:54:26Z",
+    "nae65c5d0b439": "2026-12-03T06:47:49Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 2,
-    "discoveredArticles": 56,
-    "checkedArticles": 56,
+    "discoveredArticles": 57,
+    "checkedArticles": 57,
     "failedArticles": 0
   },
   "history": [
@@ -3051,11 +3075,63 @@
         "46": 1,
         "47": 1
       }
+    },
+    {
+      "at": "2026-12-03T06:47:49Z",
+      "counts": {
+        "01": 5,
+        "02": 1,
+        "03": 3,
+        "04": 1,
+        "05": 1,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 1,
+        "10": 1,
+        "11": 4,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 4,
+        "16": 5,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 3,
+        "23": 3,
+        "24": 1,
+        "25": 0,
+        "26": 3,
+        "27": 3,
+        "28": 3,
+        "29": 2,
+        "30": 0,
+        "31": 1,
+        "32": 1,
+        "33": 0,
+        "34": 4,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 2,
+        "40": 0,
+        "41": 0,
+        "42": 3,
+        "43": 0,
+        "44": 1,
+        "45": 0,
+        "46": 1,
+        "47": 1
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-03T03:54:27.784Z",
+    "checkedAt": "2026-12-03T06:47:50.425Z",
     "source": {
       "snapshotId": "96b5cd7d-72a3-434b-9456-130f68c0d1f1",
       "capturedAt": 1796248592744
