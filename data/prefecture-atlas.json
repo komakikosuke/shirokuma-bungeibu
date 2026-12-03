@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-03T00:53:30Z",
+  "generatedAt": "2026-12-03T03:54:26Z",
   "articles": [
     {
       "key": "n5352e817a578",
@@ -1454,6 +1454,36 @@
       "isMember": false
     },
     {
+      "key": "n7c9bee20d382",
+      "url": "https://note.com/d900/n/n7c9bee20d382",
+      "title": "原爆は広島と長崎に合理的な目的で理不尽に落とされたから許せねえ",
+      "publishedAt": "2026-10-23T19:25:40+09:00",
+      "author": {
+        "handle": "d900",
+        "name": "泥旧百",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343866261/profile_e9dfd0ea3b3e3e447bcf8e4b69f2f96d.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/327582191/rectangle_large_type_2_570842bfeccb5ba20cae4901dcc4c40a.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "原爆",
+        "広島",
+        "広島県",
+        "戦争",
+        "歴史",
+        "泥旧百",
+        "記事で塗る日本地図",
+        "長崎",
+        "長崎県"
+      ],
+      "prefectures": [
+        "34",
+        "42"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-03T03:54:26Z",
+      "isMember": false
+    },
+    {
       "key": "n52e5ce81eaa6",
       "url": "https://note.com/d900/n/n52e5ce81eaa6",
       "title": "島原・天草一揆はキリスト教を接着剤に民衆の不満が爆発したらしい",
@@ -1659,13 +1689,14 @@
     "nc05819768dcd": "2026-12-02T21:47:43Z",
     "n8e4a0100d083": "2026-12-02T21:47:43Z",
     "n5352e817a578": "2026-12-03T00:53:30Z",
-    "n484d979bc541": "2026-12-03T00:53:30Z"
+    "n484d979bc541": "2026-12-03T00:53:30Z",
+    "n7c9bee20d382": "2026-12-03T03:54:26Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 2,
-    "discoveredArticles": 55,
-    "checkedArticles": 55,
+    "discoveredArticles": 56,
+    "checkedArticles": 56,
     "failedArticles": 0
   },
   "history": [
@@ -2968,11 +2999,63 @@
         "46": 1,
         "47": 1
       }
+    },
+    {
+      "at": "2026-12-03T03:54:26Z",
+      "counts": {
+        "01": 5,
+        "02": 1,
+        "03": 3,
+        "04": 1,
+        "05": 1,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 1,
+        "10": 1,
+        "11": 4,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 4,
+        "16": 5,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 3,
+        "23": 3,
+        "24": 1,
+        "25": 0,
+        "26": 3,
+        "27": 3,
+        "28": 2,
+        "29": 2,
+        "30": 0,
+        "31": 1,
+        "32": 1,
+        "33": 0,
+        "34": 4,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 2,
+        "40": 0,
+        "41": 0,
+        "42": 3,
+        "43": 0,
+        "44": 1,
+        "45": 0,
+        "46": 1,
+        "47": 1
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-03T00:53:31.118Z",
+    "checkedAt": "2026-12-03T03:54:27.784Z",
     "source": {
       "snapshotId": "96b5cd7d-72a3-434b-9456-130f68c0d1f1",
       "capturedAt": 1796248592744
