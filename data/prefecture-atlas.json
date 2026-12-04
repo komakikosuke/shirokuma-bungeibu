@@ -1,8 +1,33 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-04T18:55:40Z",
+  "generatedAt": "2026-12-04T21:48:06Z",
   "articles": [
+    {
+      "key": "n9cba25cdc963",
+      "url": "https://note.com/harunaga_mutsuki/n/n9cba25cdc963",
+      "title": "霜月からの返信【地図で塗る日本地図（シロクマ文芸部）",
+      "publishedAt": "2026-12-05T05:17:48+09:00",
+      "author": {
+        "handle": "harunaga_mutsuki",
+        "name": "春永睦月",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/315195928/profile_f83aaeed40f2f8d3831b2283774a27f1.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344847344/rectangle_large_type_2_98b518355283eb49074bd8e945f9abf7.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "和風月名",
+        "絵からストーリー",
+        "記事で塗る日本地図",
+        "香川県"
+      ],
+      "prefectures": [
+        "37"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T21:48:06Z",
+      "isMember": true
+    },
     {
       "key": "nf13ede302745",
       "url": "https://note.com/nokori49/n/nf13ede302745",
@@ -3121,13 +3146,14 @@
     "n786e3f582ee3": "2026-12-04T18:55:40Z",
     "n1e0dc87838f1": "2026-12-04T18:55:40Z",
     "n811076e3f311": "2026-12-04T18:55:40Z",
-    "n5ac8d244df28": "2026-12-04T18:55:40Z"
+    "n5ac8d244df28": "2026-12-04T18:55:40Z",
+    "n9cba25cdc963": "2026-12-04T21:48:06Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 3,
-    "discoveredArticles": 105,
-    "checkedArticles": 105,
+    "discoveredArticles": 106,
+    "checkedArticles": 106,
     "failedArticles": 0
   },
   "history": [
@@ -5210,11 +5236,63 @@
         "46": 2,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-04T21:48:06Z",
+      "counts": {
+        "01": 10,
+        "02": 1,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 3,
+        "10": 1,
+        "11": 6,
+        "12": 0,
+        "13": 6,
+        "14": 1,
+        "15": 7,
+        "16": 8,
+        "17": 0,
+        "18": 1,
+        "19": 3,
+        "20": 0,
+        "21": 0,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 4,
+        "27": 4,
+        "28": 5,
+        "29": 4,
+        "30": 0,
+        "31": 1,
+        "32": 3,
+        "33": 1,
+        "34": 6,
+        "35": 1,
+        "36": 0,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 1,
+        "41": 0,
+        "42": 3,
+        "43": 3,
+        "44": 2,
+        "45": 1,
+        "46": 2,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-04T18:55:41.803Z",
+    "checkedAt": "2026-12-04T21:48:07.044Z",
     "source": {
       "snapshotId": "68a946f9-51ad-4db6-b18c-a2721f7209b0",
       "capturedAt": 1796335321305
