@@ -1,8 +1,58 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-04T03:52:32Z",
+  "generatedAt": "2026-12-04T06:54:00Z",
   "articles": [
+    {
+      "key": "n9f2dfd12da12",
+      "url": "https://note.com/yawaraka_note/n/n9f2dfd12da12",
+      "title": "天童で、母は馬を二頭買う┃記事で塗る日本地図　#はじめてのnote",
+      "publishedAt": "2026-12-04T15:53:10+09:00",
+      "author": {
+        "handle": "yawaraka_note",
+        "name": "やわらかさん",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/314119727/profile_258967893ac810b4edd88a97db73d716.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344369570/rectangle_large_type_2_aa0a8d6b28cb4179cfb64a82a5d47118.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "商売繁盛",
+        "天童",
+        "将棋駒",
+        "山形県",
+        "左馬",
+        "掌編小説",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T06:54:00Z",
+      "isMember": true
+    },
+    {
+      "key": "n7c18af27ffbd",
+      "url": "https://note.com/human_pony8959/n/n7c18af27ffbd",
+      "title": "猫になった私、大阪に行く",
+      "publishedAt": "2026-12-04T12:54:42+09:00",
+      "author": {
+        "handle": "human_pony8959",
+        "name": "ゆみとも",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/339654503/profile_3d0e5b7952d82fb6e2fc66f598ab35d7.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344538566/rectangle_large_type_2_4ade2f06f3c447780ef5b1a5287dc79c.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "大阪府",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T06:54:00Z",
+      "isMember": false
+    },
     {
       "key": "n82a3c4aa46f1",
       "url": "https://note.com/yukihiran/n/n82a3c4aa46f1",
@@ -2358,13 +2408,15 @@
     "n0a22e242d167": "2026-12-04T03:52:32Z",
     "nfe75f9db5bdc": "2026-12-04T03:52:32Z",
     "ne08b981d6a79": "2026-12-04T03:52:32Z",
-    "n99667bb52eb8": "2026-12-04T03:52:32Z"
+    "n99667bb52eb8": "2026-12-04T03:52:32Z",
+    "n9f2dfd12da12": "2026-12-04T06:54:00Z",
+    "n7c18af27ffbd": "2026-12-04T06:54:00Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 2,
-    "discoveredArticles": 81,
-    "checkedArticles": 81,
+    "discoveredArticles": 83,
+    "checkedArticles": 83,
     "failedArticles": 0
   },
   "history": [
@@ -4187,11 +4239,63 @@
         "46": 1,
         "47": 1
       }
+    },
+    {
+      "at": "2026-12-04T06:54:00Z",
+      "counts": {
+        "01": 8,
+        "02": 1,
+        "03": 3,
+        "04": 2,
+        "05": 2,
+        "06": 5,
+        "07": 0,
+        "08": 0,
+        "09": 2,
+        "10": 1,
+        "11": 5,
+        "12": 0,
+        "13": 2,
+        "14": 0,
+        "15": 4,
+        "16": 5,
+        "17": 0,
+        "18": 1,
+        "19": 2,
+        "20": 0,
+        "21": 0,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 4,
+        "27": 4,
+        "28": 4,
+        "29": 3,
+        "30": 0,
+        "31": 1,
+        "32": 2,
+        "33": 1,
+        "34": 5,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 3,
+        "40": 0,
+        "41": 0,
+        "42": 3,
+        "43": 3,
+        "44": 2,
+        "45": 0,
+        "46": 1,
+        "47": 1
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-04T03:52:33.089Z",
+    "checkedAt": "2026-12-04T06:54:00.965Z",
     "source": {
       "snapshotId": "68a946f9-51ad-4db6-b18c-a2721f7209b0",
       "capturedAt": 1796335321305
