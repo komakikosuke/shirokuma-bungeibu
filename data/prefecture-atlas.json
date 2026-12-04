@@ -1,8 +1,82 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-03T21:55:31Z",
+  "generatedAt": "2026-12-04T00:54:10Z",
   "articles": [
+    {
+      "key": "n5cf6bc1f13fc",
+      "url": "https://note.com/kaoruhiko01kyoto/n/n5cf6bc1f13fc",
+      "title": "【下鴨便り・1203】　ふるさと下鴨の味、浅井食堂のハンバーグ、",
+      "publishedAt": "2026-12-04T08:53:45+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344235700/rectangle_large_type_2_b14ae2a89b9bb30800fe021d80797578.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "kyoto1000diary",
+        "ファン京都",
+        "京都のおいしいお店",
+        "京都府",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T00:54:10Z",
+      "isMember": false
+    },
+    {
+      "key": "n84e4f1b7f57c",
+      "url": "https://note.com/tsuyoshiisd/n/n84e4f1b7f57c",
+      "title": "仁淀ブルーと、青だけの塗装屋",
+      "publishedAt": "2026-12-04T08:03:39+09:00",
+      "author": {
+        "handle": "tsuyoshiisd",
+        "name": "PBG",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344437529/rectangle_large_type_2_462eedccb09214013393b5e4c9d2473d.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "記事で塗る日本地図",
+        "高知県"
+      ],
+      "prefectures": [
+        "39"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T00:54:10Z",
+      "isMember": false
+    },
+    {
+      "key": "n9e3b416c91bb",
+      "url": "https://note.com/tuyoc/n/n9e3b416c91bb",
+      "title": "肉じゃがは、だしパックで作る。",
+      "publishedAt": "2026-12-04T07:38:38+09:00",
+      "author": {
+        "handle": "tuyoc",
+        "name": "tuyoc",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/9960411/profile_57e12dee24f30403348354cafb1e1ac8.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343543423/rectangle_large_type_2_3553db6a681ef24e4ee4a6148c5b2cb0.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "おうちごはん",
+        "だしパック",
+        "つくる暮らしの13題",
+        "熊本県",
+        "肉じゃが",
+        "茅乃舎",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "43"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T00:54:10Z",
+      "isMember": false
+    },
     {
       "key": "n1ce42655d71a",
       "url": "https://note.com/yawaraka_note/n/n1ce42655d71a",
@@ -1936,13 +2010,16 @@
     "n1ce42655d71a": "2026-12-03T15:47:00Z",
     "nddf0fe0de315": "2026-12-03T15:47:00Z",
     "n607a77f34820": "2026-12-03T15:47:00Z",
-    "nbec9d0348fbb": "2026-12-03T15:47:00Z"
+    "nbec9d0348fbb": "2026-12-03T15:47:00Z",
+    "n5cf6bc1f13fc": "2026-12-04T00:54:10Z",
+    "n84e4f1b7f57c": "2026-12-04T00:54:10Z",
+    "n9e3b416c91bb": "2026-12-04T00:54:10Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 2,
-    "discoveredArticles": 65,
-    "checkedArticles": 65,
+    "discoveredArticles": 68,
+    "checkedArticles": 68,
     "failedArticles": 0
   },
   "history": [
@@ -3609,14 +3686,66 @@
         "46": 1,
         "47": 1
       }
+    },
+    {
+      "at": "2026-12-04T00:54:10Z",
+      "counts": {
+        "01": 5,
+        "02": 1,
+        "03": 3,
+        "04": 2,
+        "05": 2,
+        "06": 3,
+        "07": 0,
+        "08": 0,
+        "09": 1,
+        "10": 1,
+        "11": 4,
+        "12": 0,
+        "13": 2,
+        "14": 0,
+        "15": 4,
+        "16": 5,
+        "17": 0,
+        "18": 1,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 3,
+        "23": 3,
+        "24": 1,
+        "25": 0,
+        "26": 4,
+        "27": 3,
+        "28": 4,
+        "29": 3,
+        "30": 0,
+        "31": 1,
+        "32": 2,
+        "33": 1,
+        "34": 5,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 3,
+        "40": 0,
+        "41": 0,
+        "42": 3,
+        "43": 1,
+        "44": 1,
+        "45": 0,
+        "46": 1,
+        "47": 1
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-03T21:55:32.746Z",
+    "checkedAt": "2026-12-04T00:54:11.284Z",
     "source": {
-      "snapshotId": "96b5cd7d-72a3-434b-9456-130f68c0d1f1",
-      "capturedAt": 1796248592744
+      "snapshotId": "68a946f9-51ad-4db6-b18c-a2721f7209b0",
+      "capturedAt": 1796335321305
     }
   }
 }
