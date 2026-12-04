@@ -1,8 +1,35 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-04T00:58:54Z",
+  "generatedAt": "2026-12-04T03:52:32Z",
   "articles": [
+    {
+      "key": "n82a3c4aa46f1",
+      "url": "https://note.com/yukihiran/n/n82a3c4aa46f1",
+      "title": "「うさぎ狩り」という謎の行事｜記事で塗る日本地図─熊本県",
+      "publishedAt": "2026-12-04T12:26:14+09:00",
+      "author": {
+        "handle": "yukihiran",
+        "name": "雪花*",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/314880705/profile_c44e129aa0c8ba8c49674f2a4726e6f0.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/342310362/rectangle_large_type_2_7cf2369fd1c7577d824b9ed1623cef12.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "うさぎ狩り",
+        "エッセイ",
+        "小学校の思い出",
+        "恒例行事",
+        "昭和時代",
+        "熊本県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "43"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
     {
       "key": "n5cf6bc1f13fc",
       "url": "https://note.com/kaoruhiko01kyoto/n/n5cf6bc1f13fc",
@@ -1821,6 +1848,33 @@
       "isMember": false
     },
     {
+      "key": "n18be85fafc80",
+      "url": "https://note.com/kagulog/n/n18be85fafc80",
+      "title": "家族3人で47都道府県｜大分県編｜墓参りからの墓参り",
+      "publishedAt": "2026-10-17T07:26:50+09:00",
+      "author": {
+        "handle": "kagulog",
+        "name": "カグー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/300344107/profile_42ef3fd3d05951014f0367270524660c.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/322407852/rectangle_large_type_2_52e7efb104b338dc205ff4cec112a420.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "わたしの旅行記",
+        "エッセイ",
+        "大分",
+        "子連れ旅行",
+        "家族旅行",
+        "田舎",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "44"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
       "key": "n37eb61a48db0",
       "url": "https://note.com/right_dill8950/n/n37eb61a48db0",
       "title": "初めての体験。たまには1人の休日を",
@@ -1846,6 +1900,285 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-03T12:54:34Z",
+      "isMember": false
+    },
+    {
+      "key": "n0575260a0ddb",
+      "url": "https://note.com/kagulog/n/n0575260a0ddb",
+      "title": "家族3人で47都道府県｜熊本県編｜はじめまして、そしてただいま。",
+      "publishedAt": "2026-09-29T22:45:40+09:00",
+      "author": {
+        "handle": "kagulog",
+        "name": "カグー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/300344107/profile_42ef3fd3d05951014f0367270524660c.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/315175462/rectangle_large_type_2_4b06b004a70a1acdbb03d34288b9092a.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "47都道府県",
+        "かぐろぐ",
+        "わたしの旅行記",
+        "子連れ旅行",
+        "家族旅行",
+        "熊本県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "43"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "n516d11509bdb",
+      "url": "https://note.com/kagulog/n/n516d11509bdb",
+      "title": "家族3人で47都道府県｜山梨県編②｜山梨県は鬼門県なのか！？",
+      "publishedAt": "2026-09-17T06:53:45+09:00",
+      "author": {
+        "handle": "kagulog",
+        "name": "カグー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/300344107/profile_42ef3fd3d05951014f0367270524660c.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/313677058/rectangle_large_type_2_7f3b6c62d12b98468d55f0deebee4581.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "47都道府県",
+        "かぐろぐ",
+        "わたしの旅行記",
+        "オオスズメバチ",
+        "キャンプ場",
+        "家族",
+        "山梨県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "19"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "nfff1909447d3",
+      "url": "https://note.com/kagulog/n/nfff1909447d3",
+      "title": "家族3人で47都道府県｜山梨県編①｜山梨県は鬼門県なのか！？",
+      "publishedAt": "2026-09-15T06:46:53+09:00",
+      "author": {
+        "handle": "kagulog",
+        "name": "カグー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/300344107/profile_42ef3fd3d05951014f0367270524660c.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/313217389/rectangle_large_type_2_ced54607732f2d28214eef01ddbad40d.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "47都道府県",
+        "かぐろぐ",
+        "わたしの旅行記",
+        "エッセイ",
+        "家族",
+        "山梨県",
+        "成長",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "19"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "ne6a6e85e0738",
+      "url": "https://note.com/kagulog/n/ne6a6e85e0738",
+      "title": "家族3人で47都道府県｜北海道③｜小樽からの〜",
+      "publishedAt": "2026-09-12T09:10:19+09:00",
+      "author": {
+        "handle": "kagulog",
+        "name": "カグー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/300344107/profile_42ef3fd3d05951014f0367270524660c.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/311941025/rectangle_large_type_2_511a41f6143023947dd710d9397d251e.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "47都道府県",
+        "かぐろぐ",
+        "わたしの旅行記",
+        "インフルエンザ",
+        "北海道",
+        "家族",
+        "息子",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "n06c3387bc8a7",
+      "url": "https://note.com/kagulog/n/n06c3387bc8a7",
+      "title": "家族3人で47都道府県｜北海道②｜スノーブーツと、ヒールと、雪上野球",
+      "publishedAt": "2026-09-09T15:45:04+09:00",
+      "author": {
+        "handle": "kagulog",
+        "name": "カグー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/300344107/profile_42ef3fd3d05951014f0367270524660c.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/310215502/rectangle_large_type_2_268ba406a9a3ab71218e41d236411328.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "かぐろぐ",
+        "わたしの旅行記",
+        "エッセイ",
+        "動物",
+        "北海道",
+        "子どもの成長記録",
+        "家族",
+        "息子",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "n561b72ffd935",
+      "url": "https://note.com/kagulog/n/n561b72ffd935",
+      "title": "家族3人で47都道府県｜北海道①｜初飛行機と、朝焼けと、ジンギスカン",
+      "publishedAt": "2026-09-04T17:40:57+09:00",
+      "author": {
+        "handle": "kagulog",
+        "name": "カグー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/300344107/profile_42ef3fd3d05951014f0367270524660c.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/307804068/rectangle_large_type_2_48f578d5b17c912ecfa96eaa09c096b6.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "47都道府県",
+        "かぐろぐ",
+        "わたしの旅行記",
+        "エッセイ",
+        "北海道",
+        "家族",
+        "記事で塗る日本地図",
+        "雪",
+        "飛行機"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "n0a22e242d167",
+      "url": "https://note.com/kagulog/n/n0a22e242d167",
+      "title": "家族3人で47都道府県｜愛知県編①｜帰る場所パート2",
+      "publishedAt": "2026-08-30T11:27:01+09:00",
+      "author": {
+        "handle": "kagulog",
+        "name": "カグー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/300344107/profile_42ef3fd3d05951014f0367270524660c.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/305430989/rectangle_large_type_2_caa8bcdee270f55df0515cc41f75746e.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "47都道府県",
+        "かぐろぐ",
+        "わたしの旅行記",
+        "夫婦",
+        "家族",
+        "愛知県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "23"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "nfe75f9db5bdc",
+      "url": "https://note.com/kagulog/n/nfe75f9db5bdc",
+      "title": "家族3人で47都道府県｜埼玉県｜でたっ！延泊マジック。今宵のお宿は川越で",
+      "publishedAt": "2026-08-26T06:48:19+09:00",
+      "author": {
+        "handle": "kagulog",
+        "name": "カグー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/300344107/profile_42ef3fd3d05951014f0367270524660c.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/304529046/rectangle_large_type_2_551893eb3d8232e6c6596e87e1170de3.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "かぐろぐ",
+        "わたしの旅行記",
+        "エッセイ",
+        "埼玉県",
+        "家族",
+        "川越",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "11"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "ne08b981d6a79",
+      "url": "https://note.com/kagulog/n/ne08b981d6a79",
+      "title": "家族3人で47都道府県｜栃木・宇都宮編｜駐屯地だけに訓練になった日",
+      "publishedAt": "2026-08-18T06:52:53+09:00",
+      "author": {
+        "handle": "kagulog",
+        "name": "カグー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/300344107/profile_42ef3fd3d05951014f0367270524660c.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/303542232/rectangle_large_type_2_41edd717d654171a0b30bb9fce0a0d3c.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "かぐろぐ",
+        "わたしの旅行記",
+        "エッセイ",
+        "大谷資料館",
+        "家族",
+        "栃木県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "09"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "n99667bb52eb8",
+      "url": "https://note.com/kagulog/n/n99667bb52eb8",
+      "title": "家族3人で47都道府県｜山形編①｜山形、まだ着いてません",
+      "publishedAt": "2026-08-15T06:50:38+09:00",
+      "author": {
+        "handle": "kagulog",
+        "name": "カグー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/300344107/profile_42ef3fd3d05951014f0367270524660c.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/303135056/rectangle_large_type_2_850d55d5cfff7e3a4db98d48014ae0fc.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "47都道府県",
+        "かぐろぐ",
+        "国内旅行",
+        "夏の旅行記",
+        "子供の成長",
+        "家族",
+        "山形県",
+        "花笠",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-04T03:52:32Z",
       "isMember": false
     },
     {
@@ -2013,13 +2346,25 @@
     "nbec9d0348fbb": "2026-12-03T15:47:00Z",
     "n5cf6bc1f13fc": "2026-12-04T00:54:10Z",
     "n84e4f1b7f57c": "2026-12-04T00:54:10Z",
-    "n9e3b416c91bb": "2026-12-04T00:54:10Z"
+    "n9e3b416c91bb": "2026-12-04T00:54:10Z",
+    "n82a3c4aa46f1": "2026-12-04T03:52:32Z",
+    "n18be85fafc80": "2026-12-04T03:52:32Z",
+    "n0575260a0ddb": "2026-12-04T03:52:32Z",
+    "n516d11509bdb": "2026-12-04T03:52:32Z",
+    "nfff1909447d3": "2026-12-04T03:52:32Z",
+    "ne6a6e85e0738": "2026-12-04T03:52:32Z",
+    "n06c3387bc8a7": "2026-12-04T03:52:32Z",
+    "n561b72ffd935": "2026-12-04T03:52:32Z",
+    "n0a22e242d167": "2026-12-04T03:52:32Z",
+    "nfe75f9db5bdc": "2026-12-04T03:52:32Z",
+    "ne08b981d6a79": "2026-12-04T03:52:32Z",
+    "n99667bb52eb8": "2026-12-04T03:52:32Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 2,
-    "discoveredArticles": 68,
-    "checkedArticles": 68,
+    "discoveredArticles": 81,
+    "checkedArticles": 81,
     "failedArticles": 0
   },
   "history": [
@@ -3790,11 +4135,63 @@
         "46": 1,
         "47": 1
       }
+    },
+    {
+      "at": "2026-12-04T03:52:32Z",
+      "counts": {
+        "01": 8,
+        "02": 1,
+        "03": 3,
+        "04": 2,
+        "05": 2,
+        "06": 4,
+        "07": 0,
+        "08": 0,
+        "09": 2,
+        "10": 1,
+        "11": 5,
+        "12": 0,
+        "13": 2,
+        "14": 0,
+        "15": 4,
+        "16": 5,
+        "17": 0,
+        "18": 1,
+        "19": 2,
+        "20": 0,
+        "21": 0,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 4,
+        "27": 3,
+        "28": 4,
+        "29": 3,
+        "30": 0,
+        "31": 1,
+        "32": 2,
+        "33": 1,
+        "34": 5,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 3,
+        "40": 0,
+        "41": 0,
+        "42": 3,
+        "43": 3,
+        "44": 2,
+        "45": 0,
+        "46": 1,
+        "47": 1
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-04T00:58:55.868Z",
+    "checkedAt": "2026-12-04T03:52:33.089Z",
     "source": {
       "snapshotId": "68a946f9-51ad-4db6-b18c-a2721f7209b0",
       "capturedAt": 1796335321305
