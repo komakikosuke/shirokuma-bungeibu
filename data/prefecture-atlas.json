@@ -1,8 +1,42 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-05T00:55:27Z",
+  "generatedAt": "2026-12-05T03:56:03Z",
   "articles": [
+    {
+      "key": "n875249a3e422",
+      "url": "https://note.com/nokori49/n/n875249a3e422",
+      "title": "息を継ぐ場所",
+      "publishedAt": "2026-12-05T11:49:07+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344971157/rectangle_large_type_2_853850ffb92249c1e3c1b443b1682305.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "二毛猫",
+        "冬",
+        "声",
+        "家族",
+        "日常の風景",
+        "東京都",
+        "母と娘",
+        "白い息",
+        "継承",
+        "親子",
+        "記事で塗る日本地図",
+        "記憶",
+        "風まかせ文芸部"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T03:56:03Z",
+      "isMember": false
+    },
     {
       "key": "n49f4772088fa",
       "url": "https://note.com/meina3/n/n49f4772088fa",
@@ -15,6 +49,7 @@
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/344925159/rectangle_large_type_2_c62aab501d81395f9a2c29c15e5c9a4c.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
+        "privace",
         "おさるのジョージ",
         "おさるのジョージトレン号",
         "エッセイ",
@@ -84,6 +119,34 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-05T00:55:27Z",
+      "isMember": false
+    },
+    {
+      "key": "n5403f639211d",
+      "url": "https://note.com/lucky_murre513/n/n5403f639211d",
+      "title": "灰色の地図【短編小説】　シロクマ文芸部｜古い地図｜記事で塗る日本地図",
+      "publishedAt": "2026-12-05T07:10:29+09:00",
+      "author": {
+        "handle": "lucky_murre513",
+        "name": "月白のえ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/232987431/profile_ab05f4c6062a25ddb497e4780b9e89cf.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344576893/rectangle_large_type_2_ff998aa383b4450aa54c02256ff994b8.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "オリジナル小説",
+        "シロクマ文芸部",
+        "古い地図",
+        "小説",
+        "短編小説",
+        "竜飛岬",
+        "記事で塗る日本地図",
+        "青森県"
+      ],
+      "prefectures": [
+        "02"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T03:56:03Z",
       "isMember": false
     },
     {
@@ -252,6 +315,7 @@
       "tags": [
         "1日目",
         "47都道府県庁めぐり",
+        "はじめてのnote",
         "めぐの地図旅",
         "ストリートビュー",
         "地図旅",
@@ -1340,7 +1404,7 @@
       "author": {
         "handle": "almond_clean",
         "name": "almond & eye",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343315762/profile_13189918a2d0b1c826ff99309002e3a1.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/344933308/profile_9b99cdbb26bab803352743422812d7c1.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "",
       "tags": [
@@ -2231,6 +2295,36 @@
       "isMember": false
     },
     {
+      "key": "n22da2f2376cf",
+      "url": "https://note.com/nokori49/n/n22da2f2376cf",
+      "title": "ヒグラシに聞いてみたい",
+      "publishedAt": "2026-11-14T18:57:03+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/336044557/rectangle_large_type_2_890ccefa6ae8a449ab14925476a8f78f.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "ヒグラシ",
+        "二毛猫",
+        "夏",
+        "多磨霊園",
+        "季節",
+        "日常の風景",
+        "東京都",
+        "生と死",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T03:56:03Z",
+      "isMember": false
+    },
+    {
       "key": "n11e827d4637a",
       "url": "https://note.com/major_mint194/n/n11e827d4637a",
       "title": "エクストリーム参拝｜札所2番 真福寺",
@@ -2318,6 +2412,40 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-02T03:47:41Z",
+      "isMember": false
+    },
+    {
+      "key": "n6943317745fb",
+      "url": "https://note.com/nokori49/n/n6943317745fb",
+      "title": "いつもの店",
+      "publishedAt": "2026-11-08T03:52:17+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/333262548/rectangle_large_type_2_14ace7eb4582f5a49b845351d9457cff.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "gion",
+        "エッセイ",
+        "セピア色",
+        "ナポリタン",
+        "ノスタルジー",
+        "二毛猫",
+        "午後",
+        "喫茶店",
+        "日常",
+        "東京都",
+        "短編小説",
+        "純喫茶",
+        "記事で塗る日本地図",
+        "記憶"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T03:56:03Z",
       "isMember": false
     },
     {
@@ -2657,6 +2785,37 @@
       "isMember": false
     },
     {
+      "key": "n1bb8d8f6685a",
+      "url": "https://note.com/nokori49/n/n1bb8d8f6685a",
+      "title": "ブランコの下は拭かない",
+      "publishedAt": "2026-10-13T20:19:20+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/324008859/rectangle_large_type_2_529b145c5ed3c597065ac865669bc174.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "gion",
+        "ブランコ",
+        "ホラー",
+        "不思議な話",
+        "二毛猫",
+        "創作",
+        "喫茶店",
+        "東京都",
+        "短編小説",
+        "記事で塗る日本地図",
+        "阿佐ヶ谷"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T03:56:03Z",
+      "isMember": false
+    },
+    {
       "key": "n1e0dc87838f1",
       "url": "https://note.com/nokori49/n/n1e0dc87838f1",
       "title": "笠のあと",
@@ -2711,6 +2870,37 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "n244a433f89ec",
+      "url": "https://note.com/nokori49/n/n244a433f89ec",
+      "title": "山手線を2周してから会社へ行っていた",
+      "publishedAt": "2026-09-18T00:34:15+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/314722094/rectangle_large_type_2_a4ba2e16045e80c250e8a39c853d5db4.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "人生",
+        "会社員",
+        "働くということ",
+        "山手線",
+        "心のこと",
+        "東京",
+        "東京都",
+        "生きづらさ",
+        "自分を責めない",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T03:56:03Z",
       "isMember": false
     },
     {
@@ -2795,6 +2985,37 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "ncff911034507",
+      "url": "https://note.com/nokori49/n/ncff911034507",
+      "title": "平岡公威",
+      "publishedAt": "2026-09-10T20:14:51+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/312265221/rectangle_large_type_2_9256164eef4037fbc58fe1dba9e02915.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "三島由紀夫",
+        "二毛猫",
+        "多磨霊園",
+        "平岡公威",
+        "文学",
+        "東京都",
+        "祖母",
+        "記事で塗る日本地図",
+        "記憶",
+        "読書"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T03:56:03Z",
       "isMember": false
     },
     {
@@ -2885,6 +3106,41 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "n8fe1204b1e75",
+      "url": "https://note.com/nokori49/n/n8fe1204b1e75",
+      "title": "昭和は、袋に入っていた",
+      "publishedAt": "2026-09-01T20:58:03+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/333427339/rectangle_large_type_2_9ba361c3215f31e3285ffc18a01bdff1.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "おせんべい",
+        "エッセイ",
+        "ノスタルジー",
+        "二毛猫",
+        "商店街",
+        "府中",
+        "懐かしい味",
+        "日常",
+        "昭和レトロ",
+        "時間",
+        "東京都",
+        "武藏屋",
+        "記事で塗る日本地図",
+        "記憶",
+        "食べ物"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T03:56:03Z",
       "isMember": false
     },
     {
@@ -3032,6 +3288,71 @@
       "isMember": false
     },
     {
+      "key": "neca840f6bc4c",
+      "url": "https://note.com/nokori49/n/neca840f6bc4c",
+      "title": "駅とは反対のほうへ",
+      "publishedAt": "2026-08-09T13:30:59+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/333458884/rectangle_large_type_2_cbf91a2c755f4400188123843eafe181.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "JBL",
+        "KindOfBlue",
+        "mcintosh",
+        "オーディオ",
+        "カインド・オブ・ブルー",
+        "ジャズ",
+        "マイルス・デイヴィス",
+        "二毛猫",
+        "喫茶店",
+        "日常",
+        "東京都",
+        "短編",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T03:56:03Z",
+      "isMember": false
+    },
+    {
+      "key": "n60044541d273",
+      "url": "https://note.com/nokori49/n/n60044541d273",
+      "title": "府中駅で、知らない笑顔を見た",
+      "publishedAt": "2026-08-09T12:49:07+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/333462131/rectangle_large_type_2_555f65f5043edb847e13e02b4362cd17.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ひとり時間",
+        "エッセイ",
+        "余韻",
+        "府中駅",
+        "日常",
+        "東京都",
+        "短文",
+        "私の何気ない幸せ",
+        "笑顔",
+        "記事で塗る日本地図",
+        "鉄道",
+        "風景"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T03:56:03Z",
+      "isMember": false
+    },
+    {
       "key": "neff659164c0b",
       "url": "https://note.com/nokori49/n/neff659164c0b",
       "title": "最後のひと切れが、いちばん富山に近い",
@@ -3095,6 +3416,38 @@
       "isMember": false
     },
     {
+      "key": "n02034be1490d",
+      "url": "https://note.com/nokori49/n/n02034be1490d",
+      "title": "静かな未遂",
+      "publishedAt": "2026-07-28T02:28:40+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/297943584/rectangle_large_type_2_9a3f729d23c7a3c3d0a5952cfad26de7.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ものづくり",
+        "エッセイ",
+        "デザイン",
+        "ホンダ",
+        "二毛猫",
+        "仕事",
+        "働き方",
+        "意味不明なフレーズ",
+        "東京都",
+        "言葉",
+        "記事で塗る日本地図",
+        "設計"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T03:56:03Z",
+      "isMember": false
+    },
+    {
       "key": "n5ac8d244df28",
       "url": "https://note.com/nokori49/n/n5ac8d244df28",
       "title": "バラは、そこにいる",
@@ -3123,6 +3476,41 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-04T18:55:40Z",
+      "isMember": false
+    },
+    {
+      "key": "nb214b6378b97",
+      "url": "https://note.com/nokori49/n/nb214b6378b97",
+      "title": "原付で八王子から富山まで15時間走った日",
+      "publishedAt": "2026-06-19T20:59:57+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/326830243/rectangle_large_type_2_0efdc34218b4042bc4355b4f03428af1.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "バイク",
+        "人生",
+        "八王子",
+        "夏の思い出",
+        "富山",
+        "富山県",
+        "旅",
+        "東京都",
+        "記事で塗る日本地図",
+        "記憶",
+        "長野県",
+        "青春"
+      ],
+      "prefectures": [
+        "13",
+        "16",
+        "20"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T03:56:03Z",
       "isMember": false
     }
   ],
@@ -3233,13 +3621,25 @@
     "n9cba25cdc963": "2026-12-04T21:48:06Z",
     "n49f4772088fa": "2026-12-05T00:55:27Z",
     "ndfc8e6b85725": "2026-12-05T00:55:27Z",
-    "na88d71d8a97c": "2026-12-05T00:55:27Z"
+    "na88d71d8a97c": "2026-12-05T00:55:27Z",
+    "n875249a3e422": "2026-12-05T03:56:03Z",
+    "n5403f639211d": "2026-12-05T03:56:03Z",
+    "n22da2f2376cf": "2026-12-05T03:56:03Z",
+    "n6943317745fb": "2026-12-05T03:56:03Z",
+    "n1bb8d8f6685a": "2026-12-05T03:56:03Z",
+    "n244a433f89ec": "2026-12-05T03:56:03Z",
+    "ncff911034507": "2026-12-05T03:56:03Z",
+    "n8fe1204b1e75": "2026-12-05T03:56:03Z",
+    "neca840f6bc4c": "2026-12-05T03:56:03Z",
+    "n60044541d273": "2026-12-05T03:56:03Z",
+    "n02034be1490d": "2026-12-05T03:56:03Z",
+    "nb214b6378b97": "2026-12-05T03:56:03Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 3,
-    "discoveredArticles": 109,
-    "checkedArticles": 109,
+    "discoveredArticles": 121,
+    "checkedArticles": 121,
     "failedArticles": 0
   },
   "history": [
@@ -5426,11 +5826,63 @@
         "46": 3,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-05T03:56:03Z",
+      "counts": {
+        "01": 10,
+        "02": 2,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 3,
+        "10": 1,
+        "11": 6,
+        "12": 0,
+        "13": 17,
+        "14": 1,
+        "15": 7,
+        "16": 9,
+        "17": 0,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 0,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 5,
+        "27": 5,
+        "28": 5,
+        "29": 5,
+        "30": 0,
+        "31": 1,
+        "32": 3,
+        "33": 1,
+        "34": 6,
+        "35": 1,
+        "36": 0,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 1,
+        "41": 0,
+        "42": 3,
+        "43": 3,
+        "44": 2,
+        "45": 1,
+        "46": 3,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-05T00:55:28.606Z",
+    "checkedAt": "2026-12-05T03:56:05.027Z",
     "source": {
       "snapshotId": "dd91942e-7750-4950-a969-4bafb672f54f",
       "capturedAt": 1796421777379
