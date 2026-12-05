@@ -1,8 +1,65 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-05T18:53:30Z",
+  "generatedAt": "2026-12-05T21:52:02Z",
   "articles": [
+    {
+      "key": "n82766c70788f",
+      "url": "https://note.com/serene_tiger5389/n/n82766c70788f",
+      "title": "京都･嵯峨野のトロッコ列車 | 記事で塗る日本地図",
+      "publishedAt": "2026-12-06T06:42:02+09:00",
+      "author": {
+        "handle": "serene_tiger5389",
+        "name": "urutorabonjin",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/204848745/profile_4187a38b73013c143e4b02a60e5faa58.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345334656/rectangle_large_type_2_13c6f565a64c05bfbb934f7dafc4821f.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "トロッコ列車",
+        "京都府",
+        "嵯峨野",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T21:52:02Z",
+      "isMember": false
+    },
+    {
+      "key": "ne7ed0f2a06ad",
+      "url": "https://note.com/nokori49/n/ne7ed0f2a06ad",
+      "title": "六日町藤原村の黄金世界",
+      "publishedAt": "2026-12-06T04:42:24+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345331919/rectangle_large_type_2_305b77585028e78963d2e6959973c8f5.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "コピー",
+        "六日町",
+        "南魚沼",
+        "故郷",
+        "新潟の風景",
+        "新潟県",
+        "暮らしの記憶",
+        "田園風景",
+        "秋の記憶",
+        "稲刈り",
+        "藤原村",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "15"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T21:52:02Z",
+      "isMember": false
+    },
     {
       "key": "n5addd57dbfbb",
       "url": "https://note.com/tsuyoshiisd/n/n5addd57dbfbb",
@@ -360,6 +417,7 @@
         "冬",
         "声",
         "家族",
+        "府中",
         "日常の風景",
         "東京都",
         "母と娘",
@@ -3706,6 +3764,7 @@
         "ひとり時間",
         "エッセイ",
         "余韻",
+        "府中",
         "府中駅",
         "日常",
         "東京都",
@@ -4017,13 +4076,15 @@
     "n34d998487dc8": "2026-12-05T15:50:04Z",
     "n6f7368a3222a": "2026-12-05T15:50:04Z",
     "n0299277b5cb8": "2026-12-05T15:50:04Z",
-    "n5addd57dbfbb": "2026-12-05T18:53:30Z"
+    "n5addd57dbfbb": "2026-12-05T18:53:30Z",
+    "n82766c70788f": "2026-12-05T21:52:02Z",
+    "ne7ed0f2a06ad": "2026-12-05T21:52:02Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 3,
-    "discoveredArticles": 135,
-    "checkedArticles": 135,
+    "discoveredArticles": 137,
+    "checkedArticles": 137,
     "failedArticles": 0
   },
   "history": [
@@ -6522,11 +6583,63 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-05T21:52:02Z",
+      "counts": {
+        "01": 11,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 6,
+        "12": 0,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 8,
+        "27": 6,
+        "28": 6,
+        "29": 5,
+        "30": 0,
+        "31": 1,
+        "32": 4,
+        "33": 1,
+        "34": 6,
+        "35": 1,
+        "36": 0,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 0,
+        "42": 3,
+        "43": 4,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-05T18:53:31.515Z",
+    "checkedAt": "2026-12-05T21:52:03.814Z",
     "source": {
       "snapshotId": "dd91942e-7750-4950-a969-4bafb672f54f",
       "capturedAt": 1796421777379
