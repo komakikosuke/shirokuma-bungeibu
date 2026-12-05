@@ -1,8 +1,116 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-05T12:54:12Z",
+  "generatedAt": "2026-12-05T15:50:04Z",
   "articles": [
+    {
+      "key": "n681ad08d2257",
+      "url": "https://note.com/yawaraka_note/n/n681ad08d2257",
+      "title": "群馬サファリで、父の人気は一袋分｜記事で塗る日本地図　#はじめてのnote",
+      "publishedAt": "2026-12-06T00:45:20+09:00",
+      "author": {
+        "handle": "yawaraka_note",
+        "name": "やわらかさん",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/314119727/profile_258967893ac810b4edd88a97db73d716.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345293816/rectangle_large_type_2_def969948c2d9a8620fd9ea4406b6366.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "はじめてのnote",
+        "サファリパーク",
+        "ショートショート",
+        "シロクマ文芸部",
+        "創作小説",
+        "動物",
+        "掌編小説",
+        "群馬",
+        "群馬サファリパーク",
+        "群馬県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "10"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T15:50:04Z",
+      "isMember": true
+    },
+    {
+      "key": "n34d998487dc8",
+      "url": "https://note.com/hachi_natsu8/n/n34d998487dc8",
+      "title": "え、日帰りですか？",
+      "publishedAt": "2026-12-06T00:38:56+09:00",
+      "author": {
+        "handle": "hachi_natsu8",
+        "name": "八月なつ/思てたんと違う人生を",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343113273/profile_0a641fd3845cb280ff90370d4ca72a47.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345268618/rectangle_large_type_2_49c48f1bf13a976db945fc7b96cea3dd.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "わたしの旅行記",
+        "北海道",
+        "日帰り",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T15:50:04Z",
+      "isMember": false
+    },
+    {
+      "key": "n6f7368a3222a",
+      "url": "https://note.com/kaoruhiko01kyoto/n/n6f7368a3222a",
+      "title": "【下鴨便り・1204】　ロームシアター京都にて、京響『ブリテン春の交響曲』、",
+      "publishedAt": "2026-12-05T23:15:10+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344996226/rectangle_large_type_2_b7410a8d830201d0b58971f45e10c804.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "kyoto1000diary",
+        "ファン京都",
+        "京都市交響楽団",
+        "京都府",
+        "小林沙羅",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T15:50:04Z",
+      "isMember": false
+    },
+    {
+      "key": "n0299277b5cb8",
+      "url": "https://note.com/mimipo/n/n0299277b5cb8",
+      "title": "合宿免許in出雲　第3位 暴風雨の夜、見知らぬ町で",
+      "publishedAt": "2026-12-05T22:25:11+09:00",
+      "author": {
+        "handle": "mimipo",
+        "name": "Mimipo",
+        "avatarUrl": "https://assets.st-note.com/poc-image/manual/preset_user_image/production/i1bbf72cee783.jpg"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345238797/rectangle_large_type_2_916c4c21d7b903b57623fb3c0ec088f5.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ミッション",
+        "仮免",
+        "出雲",
+        "合宿免許",
+        "島根県",
+        "教官",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T15:50:04Z",
+      "isMember": false
+    },
     {
       "key": "n32619d516442",
       "url": "https://note.com/nikonikowahaha7/n/n32619d516442",
@@ -583,7 +691,7 @@
     {
       "key": "n66d0076b92d5",
       "url": "https://note.com/nifty_oxalis5748/n/n66d0076b92d5",
-      "title": "高円寺の餃子｜記事で塗る日本地図｜",
+      "title": "高円寺の餃子｜記事で塗る日本地図｜シロクマ文芸部",
       "publishedAt": "2026-12-04T23:14:22+09:00",
       "author": {
         "handle": "nifty_oxalis5748",
@@ -3877,13 +3985,17 @@
     "n0a4959e95eb9": "2026-12-05T09:53:31Z",
     "n32619d516442": "2026-12-05T12:54:12Z",
     "nc3faae942a1e": "2026-12-05T12:54:12Z",
-    "na2bf41ba3c8c": "2026-12-05T12:54:12Z"
+    "na2bf41ba3c8c": "2026-12-05T12:54:12Z",
+    "n681ad08d2257": "2026-12-05T15:50:04Z",
+    "n34d998487dc8": "2026-12-05T15:50:04Z",
+    "n6f7368a3222a": "2026-12-05T15:50:04Z",
+    "n0299277b5cb8": "2026-12-05T15:50:04Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 3,
-    "discoveredArticles": 129,
-    "checkedArticles": 129,
+    "discoveredArticles": 134,
+    "checkedArticles": 134,
     "failedArticles": 0
   },
   "history": [
@@ -6278,11 +6390,63 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-05T15:50:04Z",
+      "counts": {
+        "01": 11,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 6,
+        "12": 0,
+        "13": 17,
+        "14": 1,
+        "15": 7,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 6,
+        "27": 6,
+        "28": 6,
+        "29": 5,
+        "30": 0,
+        "31": 1,
+        "32": 4,
+        "33": 1,
+        "34": 6,
+        "35": 1,
+        "36": 0,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 0,
+        "42": 3,
+        "43": 4,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-05T12:54:13.812Z",
+    "checkedAt": "2026-12-05T15:50:05.346Z",
     "source": {
       "snapshotId": "dd91942e-7750-4950-a969-4bafb672f54f",
       "capturedAt": 1796421777379
