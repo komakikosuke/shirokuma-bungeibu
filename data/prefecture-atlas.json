@@ -1,8 +1,91 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-04T21:48:06Z",
+  "generatedAt": "2026-12-05T00:55:27Z",
   "articles": [
+    {
+      "key": "n49f4772088fa",
+      "url": "https://note.com/meina3/n/n49f4772088fa",
+      "title": "京都ー大阪　阪急電車で移動する場合　#記事で塗る日本地図　#シロクマ文芸部",
+      "publishedAt": "2026-12-05T09:46:17+09:00",
+      "author": {
+        "handle": "meina3",
+        "name": "meina",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/271275833/profile_29f05b0f3d23d55ee0c6cf13393feca8.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344925159/rectangle_large_type_2_c62aab501d81395f9a2c29c15e5c9a4c.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "おさるのジョージ",
+        "おさるのジョージトレン号",
+        "エッセイ",
+        "シロクマ文芸部",
+        "京とれいん雅洛",
+        "京都府",
+        "大阪府",
+        "記事で塗る日本地図",
+        "阪急電車"
+      ],
+      "prefectures": [
+        "26",
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T00:55:27Z",
+      "isMember": false
+    },
+    {
+      "key": "ndfc8e6b85725",
+      "url": "https://note.com/okehazama1560/n/ndfc8e6b85725",
+      "title": "【お礼】シロクマ文芸部 記事で塗る日本地図という地域愛な企画【奈良県】",
+      "publishedAt": "2026-12-05T08:50:01+09:00",
+      "author": {
+        "handle": "okehazama1560",
+        "name": "いま | 本と音楽も映画と/楽天NISA毒舌日記",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/341787498/profile_dadd73cea6f283e288437856571b4725.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344899989/rectangle_large_type_2_645d8ed8280f7f23421cf985a8c96f5b.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "お礼",
+        "シロクマ文芸部",
+        "企画",
+        "奈良",
+        "奈良県",
+        "感想",
+        "葛城山",
+        "記事",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "29"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T00:55:27Z",
+      "isMember": false
+    },
+    {
+      "key": "na88d71d8a97c",
+      "url": "https://note.com/serene_tiger5389/n/na88d71d8a97c",
+      "title": "屋久島の子たち | 記事で塗る日本地図",
+      "publishedAt": "2026-12-05T07:20:24+09:00",
+      "author": {
+        "handle": "serene_tiger5389",
+        "name": "urutorabonjin",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/204848745/profile_4187a38b73013c143e4b02a60e5faa58.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343040761/rectangle_large_type_2_38a1e2e5af42547f3628e8722cf07435.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "屋久島",
+        "記事で塗る日本地図",
+        "鹿児島県"
+      ],
+      "prefectures": [
+        "46"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T00:55:27Z",
+      "isMember": false
+    },
     {
       "key": "n9cba25cdc963",
       "url": "https://note.com/harunaga_mutsuki/n/n9cba25cdc963",
@@ -165,7 +248,7 @@
         "name": "廻めぐ〔めぐる めぐ〕",
         "avatarUrl": "https://assets.st-note.com/production/uploads/images/344350946/profile_1d95cb6e4301b9c0a8f1f4bcf02c2ec4.jpg?fit=bounds&format=jpeg&quality=85&width=330"
       },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/344814291/rectangle_large_type_2_91707e7d4323c6aa77062b8edc148159.png?fit=bounds&quality=85&width=1280",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344908883/rectangle_large_type_2_43532c1252579fc738d42d1c52a815b9.jpg?fit=bounds&quality=85&width=1280",
       "tags": [
         "1日目",
         "47都道府県庁めぐり",
@@ -1055,7 +1138,7 @@
     {
       "key": "ndf48cec844ac",
       "url": "https://note.com/asahikobako/n/ndf48cec844ac",
-      "title": "ハンバーグ談義のある風景｜記事で塗る日本地図｜シロクマ文芸部",
+      "title": "ハンバーグ談義に耳をすませば｜記事で塗る日本地図｜シロクマ文芸部",
       "publishedAt": "2026-12-02T20:33:00+09:00",
       "author": {
         "handle": "asahikobako",
@@ -3147,13 +3230,16 @@
     "n1e0dc87838f1": "2026-12-04T18:55:40Z",
     "n811076e3f311": "2026-12-04T18:55:40Z",
     "n5ac8d244df28": "2026-12-04T18:55:40Z",
-    "n9cba25cdc963": "2026-12-04T21:48:06Z"
+    "n9cba25cdc963": "2026-12-04T21:48:06Z",
+    "n49f4772088fa": "2026-12-05T00:55:27Z",
+    "ndfc8e6b85725": "2026-12-05T00:55:27Z",
+    "na88d71d8a97c": "2026-12-05T00:55:27Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 3,
-    "discoveredArticles": 106,
-    "checkedArticles": 106,
+    "discoveredArticles": 109,
+    "checkedArticles": 109,
     "failedArticles": 0
   },
   "history": [
@@ -5288,14 +5374,66 @@
         "46": 2,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-05T00:55:27Z",
+      "counts": {
+        "01": 10,
+        "02": 1,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 3,
+        "10": 1,
+        "11": 6,
+        "12": 0,
+        "13": 6,
+        "14": 1,
+        "15": 7,
+        "16": 8,
+        "17": 0,
+        "18": 1,
+        "19": 3,
+        "20": 0,
+        "21": 0,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 5,
+        "27": 5,
+        "28": 5,
+        "29": 5,
+        "30": 0,
+        "31": 1,
+        "32": 3,
+        "33": 1,
+        "34": 6,
+        "35": 1,
+        "36": 0,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 1,
+        "41": 0,
+        "42": 3,
+        "43": 3,
+        "44": 2,
+        "45": 1,
+        "46": 3,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-04T21:48:07.044Z",
+    "checkedAt": "2026-12-05T00:55:28.606Z",
     "source": {
-      "snapshotId": "68a946f9-51ad-4db6-b18c-a2721f7209b0",
-      "capturedAt": 1796335321305
+      "snapshotId": "dd91942e-7750-4950-a969-4bafb672f54f",
+      "capturedAt": 1796421777379
     }
   }
 }
