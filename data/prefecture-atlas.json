@@ -1,8 +1,64 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-05T06:55:15Z",
+  "generatedAt": "2026-12-05T09:53:31Z",
   "articles": [
+    {
+      "key": "nb72b3b5d4f0b",
+      "url": "https://note.com/blackcat0803/n/nb72b3b5d4f0b",
+      "title": "漬物ステーキ　【飛騨高山の文化】",
+      "publishedAt": "2026-12-05T18:05:00+09:00",
+      "author": {
+        "handle": "blackcat0803",
+        "name": "くろねこ",
+        "avatarUrl": ""
+      },
+      "imageUrl": "",
+      "tags": [
+        "七輪",
+        "地域文化",
+        "家族の思い出",
+        "岐阜県",
+        "漬物ステーキ",
+        "記事で塗る日本地図",
+        "飛騨牛",
+        "飛騨高山"
+      ],
+      "prefectures": [
+        "21"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T09:53:31Z",
+      "isMember": false
+    },
+    {
+      "key": "n0a4959e95eb9",
+      "url": "https://note.com/darkseiko/n/n0a4959e95eb9",
+      "title": "赤い丸の外",
+      "publishedAt": "2026-12-05T16:28:32+09:00",
+      "author": {
+        "handle": "darkseiko",
+        "name": "せいこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/298778749/profile_1a75e52824314ccd0c5c1362cc4e38a5.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344529223/rectangle_large_type_2_4a706d3873d8192ac6a4f99bdf451e35.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "RID",
+        "RestInDarkness",
+        "シロクマ文芸部",
+        "ミステリー小説",
+        "兵庫県",
+        "探偵小説",
+        "短編小説",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T09:53:31Z",
+      "isMember": false
+    },
     {
       "key": "n542056dfc3a5",
       "url": "https://note.com/yuyuchiyomaru/n/n542056dfc3a5",
@@ -3721,13 +3777,15 @@
     "nb214b6378b97": "2026-12-05T03:56:03Z",
     "n542056dfc3a5": "2026-12-05T06:55:15Z",
     "n79e23d38cb5a": "2026-12-05T06:55:15Z",
-    "n83bae722866b": "2026-12-05T06:55:15Z"
+    "n83bae722866b": "2026-12-05T06:55:15Z",
+    "nb72b3b5d4f0b": "2026-12-05T09:53:31Z",
+    "n0a4959e95eb9": "2026-12-05T09:53:31Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 3,
-    "discoveredArticles": 124,
-    "checkedArticles": 124,
+    "discoveredArticles": 126,
+    "checkedArticles": 126,
     "failedArticles": 0
   },
   "history": [
@@ -6018,11 +6076,63 @@
         "46": 3,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-05T09:53:31Z",
+      "counts": {
+        "01": 10,
+        "02": 2,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 1,
+        "11": 6,
+        "12": 0,
+        "13": 17,
+        "14": 1,
+        "15": 7,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 5,
+        "27": 6,
+        "28": 6,
+        "29": 5,
+        "30": 0,
+        "31": 1,
+        "32": 3,
+        "33": 1,
+        "34": 6,
+        "35": 1,
+        "36": 0,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 1,
+        "41": 0,
+        "42": 3,
+        "43": 3,
+        "44": 2,
+        "45": 1,
+        "46": 3,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-05T06:55:17.092Z",
+    "checkedAt": "2026-12-05T09:53:32.136Z",
     "source": {
       "snapshotId": "dd91942e-7750-4950-a969-4bafb672f54f",
       "capturedAt": 1796421777379
