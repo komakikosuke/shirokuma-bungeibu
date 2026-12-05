@@ -1,8 +1,35 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-05T15:50:04Z",
+  "generatedAt": "2026-12-05T18:53:30Z",
   "articles": [
+    {
+      "key": "n5addd57dbfbb",
+      "url": "https://note.com/tsuyoshiisd/n/n5addd57dbfbb",
+      "title": "青龍と、青だけの塗装屋",
+      "publishedAt": "2026-12-06T03:22:59+09:00",
+      "author": {
+        "handle": "tsuyoshiisd",
+        "name": "PBG",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345323232/rectangle_large_type_2_b930e7022b1af1861958486476ecf2b7.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "京都府",
+        "創作",
+        "小説",
+        "旅",
+        "短編小説",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T18:53:30Z",
+      "isMember": false
+    },
     {
       "key": "n681ad08d2257",
       "url": "https://note.com/yawaraka_note/n/n681ad08d2257",
@@ -3989,13 +4016,14 @@
     "n681ad08d2257": "2026-12-05T15:50:04Z",
     "n34d998487dc8": "2026-12-05T15:50:04Z",
     "n6f7368a3222a": "2026-12-05T15:50:04Z",
-    "n0299277b5cb8": "2026-12-05T15:50:04Z"
+    "n0299277b5cb8": "2026-12-05T15:50:04Z",
+    "n5addd57dbfbb": "2026-12-05T18:53:30Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 3,
-    "discoveredArticles": 134,
-    "checkedArticles": 134,
+    "discoveredArticles": 135,
+    "checkedArticles": 135,
     "failedArticles": 0
   },
   "history": [
@@ -6442,11 +6470,63 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-05T18:53:30Z",
+      "counts": {
+        "01": 11,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 6,
+        "12": 0,
+        "13": 17,
+        "14": 1,
+        "15": 7,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 7,
+        "27": 6,
+        "28": 6,
+        "29": 5,
+        "30": 0,
+        "31": 1,
+        "32": 4,
+        "33": 1,
+        "34": 6,
+        "35": 1,
+        "36": 0,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 0,
+        "42": 3,
+        "43": 4,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-05T15:50:05.346Z",
+    "checkedAt": "2026-12-05T18:53:31.515Z",
     "source": {
       "snapshotId": "dd91942e-7750-4950-a969-4bafb672f54f",
       "capturedAt": 1796421777379
