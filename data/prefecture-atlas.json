@@ -1,8 +1,102 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-05T09:53:31Z",
+  "generatedAt": "2026-12-05T12:54:12Z",
   "articles": [
+    {
+      "key": "n32619d516442",
+      "url": "https://note.com/nikonikowahaha7/n/n32619d516442",
+      "title": "「それどこのご飯？」と聞かれた九州うまかもんランキングTOP3【お取り寄せ可！】",
+      "publishedAt": "2026-12-05T20:14:46+09:00",
+      "author": {
+        "handle": "nikonikowahaha7",
+        "name": "妻🔰｜主婦になった元教師",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/344306615/profile_d71f2a86e59519424c7af95856ed9ba7.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/342301683/rectangle_large_type_2_d80a5e33985bbcf77d92f63a733bac2c.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "30代",
+        "Amazon",
+        "QOLあげてみた",
+        "もつ鍋",
+        "エッセイ",
+        "オススメ",
+        "グルメ",
+        "ケーキ",
+        "ラーメン",
+        "九州",
+        "夫婦",
+        "専業主婦",
+        "旅行",
+        "熊本",
+        "福岡",
+        "結婚",
+        "記事で塗る日本地図",
+        "鹿児島"
+      ],
+      "prefectures": [
+        "40",
+        "43",
+        "46"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T12:54:12Z",
+      "isMember": false
+    },
+    {
+      "key": "nc3faae942a1e",
+      "url": "https://note.com/tsuyoshiisd/n/nc3faae942a1e",
+      "title": "福岡と、青だけの塗装屋",
+      "publishedAt": "2026-12-05T20:09:17+09:00",
+      "author": {
+        "handle": "tsuyoshiisd",
+        "name": "PBG",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345166381/rectangle_large_type_2_7d25dcd4e6f28efbd9603b5f32da481d.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "創作",
+        "小説",
+        "旅",
+        "短編小説",
+        "福岡県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "40"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T12:54:12Z",
+      "isMember": false
+    },
+    {
+      "key": "na2bf41ba3c8c",
+      "url": "https://note.com/tsuyoshiisd/n/na2bf41ba3c8c",
+      "title": "青森と、青だけの塗装屋",
+      "publishedAt": "2026-12-05T18:55:34+09:00",
+      "author": {
+        "handle": "tsuyoshiisd",
+        "name": "PBG",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345138817/rectangle_large_type_2_37e11411b0c900c1e329ea328a486502.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "創作",
+        "小説",
+        "旅",
+        "短編小説",
+        "記事で塗る日本地図",
+        "青森県"
+      ],
+      "prefectures": [
+        "02"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-05T12:54:12Z",
+      "isMember": false
+    },
     {
       "key": "nb72b3b5d4f0b",
       "url": "https://note.com/blackcat0803/n/nb72b3b5d4f0b",
@@ -15,6 +109,7 @@
       },
       "imageUrl": "",
       "tags": [
+        "シロクマ文芸部",
         "七輪",
         "地域文化",
         "家族の思い出",
@@ -3779,13 +3874,16 @@
     "n79e23d38cb5a": "2026-12-05T06:55:15Z",
     "n83bae722866b": "2026-12-05T06:55:15Z",
     "nb72b3b5d4f0b": "2026-12-05T09:53:31Z",
-    "n0a4959e95eb9": "2026-12-05T09:53:31Z"
+    "n0a4959e95eb9": "2026-12-05T09:53:31Z",
+    "n32619d516442": "2026-12-05T12:54:12Z",
+    "nc3faae942a1e": "2026-12-05T12:54:12Z",
+    "na2bf41ba3c8c": "2026-12-05T12:54:12Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 3,
-    "discoveredArticles": 126,
-    "checkedArticles": 126,
+    "discoveredArticles": 129,
+    "checkedArticles": 129,
     "failedArticles": 0
   },
   "history": [
@@ -6128,11 +6226,63 @@
         "46": 3,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-05T12:54:12Z",
+      "counts": {
+        "01": 10,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 1,
+        "11": 6,
+        "12": 0,
+        "13": 17,
+        "14": 1,
+        "15": 7,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 5,
+        "27": 6,
+        "28": 6,
+        "29": 5,
+        "30": 0,
+        "31": 1,
+        "32": 3,
+        "33": 1,
+        "34": 6,
+        "35": 1,
+        "36": 0,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 0,
+        "42": 3,
+        "43": 4,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-05T09:53:32.136Z",
+    "checkedAt": "2026-12-05T12:54:13.812Z",
     "source": {
       "snapshotId": "dd91942e-7750-4950-a969-4bafb672f54f",
       "capturedAt": 1796421777379
