@@ -1,8 +1,60 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-06T00:47:48Z",
+  "generatedAt": "2026-12-06T03:54:31Z",
   "articles": [
+    {
+      "key": "n7f55aca04018",
+      "url": "https://note.com/nice_nerine137/n/n7f55aca04018",
+      "title": "松江で過ごした7年間、四季の思い出│記事で塗る日本地図・島根県",
+      "publishedAt": "2026-12-06T12:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345395808/rectangle_large_type_2_8c3fc154da821712eed0b1de7444bbf6.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ばけばけ",
+        "写真",
+        "島根県",
+        "日本の四季",
+        "松江市",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T03:54:31Z",
+      "isMember": false
+    },
+    {
+      "key": "ndd9636bc04e7",
+      "url": "https://note.com/hiroshi_jiromaru/n/ndd9636bc04e7",
+      "title": "最期の夢くらい最後まで見たい #シロクマ文芸部",
+      "publishedAt": "2026-12-06T10:29:26+09:00",
+      "author": {
+        "handle": "hiroshi_jiromaru",
+        "name": "二郎丸　大",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/264088179/profile_1663bf32676f4de02de0a1481e459269.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345421027/rectangle_large_type_2_c85ea60190c5472ea2a2360048a74b32.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ちょぼ焼き",
+        "シロクマ文芸部",
+        "古い地図",
+        "熊本県",
+        "記事で塗る日本地図",
+        "走馬灯"
+      ],
+      "prefectures": [
+        "43"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T03:54:31Z",
+      "isMember": true
+    },
     {
       "key": "n82766c70788f",
       "url": "https://note.com/serene_tiger5389/n/n82766c70788f",
@@ -1153,12 +1205,12 @@
         "name": "雪花*",
         "avatarUrl": "https://assets.st-note.com/production/uploads/images/314880705/profile_c44e129aa0c8ba8c49674f2a4726e6f0.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/342310362/rectangle_large_type_2_7cf2369fd1c7577d824b9ed1623cef12.png?fit=bounds&quality=85&width=1280",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345413059/rectangle_large_type_2_0dda774dc88277dfd06827488fdaff19.png?fit=bounds&quality=85&width=1280",
       "tags": [
         "うさぎ狩り",
         "エッセイ",
+        "学校行事",
         "小学校の思い出",
-        "恒例行事",
         "昭和時代",
         "熊本県",
         "記事で塗る日本地図"
@@ -3214,6 +3266,59 @@
       "isMember": false
     },
     {
+      "key": "nc984f5fca32f",
+      "url": "https://note.com/nice_nerine137/n/nc984f5fca32f",
+      "title": "神さまがいたバスターミナル│岡山でバス練習2回目",
+      "publishedAt": "2026-10-16T20:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/292513851/rectangle_large_type_2_6464c9b5d997fd87424b964a2a31256e.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "とむとむの内省日記",
+        "エッセイ",
+        "バス",
+        "岡山市",
+        "岡山県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "33"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T03:54:31Z",
+      "isMember": false
+    },
+    {
+      "key": "n6e8ff1f5536b",
+      "url": "https://note.com/nice_nerine137/n/n6e8ff1f5536b",
+      "title": "ラーメンを食べに行くだけなのに│岡山でバス練習１回目",
+      "publishedAt": "2026-10-15T20:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/278032080/rectangle_large_type_2_e5afa9d378e7c600c8f6bfcfc760c204.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "とむとむの内省日記",
+        "エッセイ",
+        "バス",
+        "バスに乗る",
+        "岡山県",
+        "岡山駅",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "33"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T03:54:31Z",
+      "isMember": false
+    },
+    {
       "key": "n1bb8d8f6685a",
       "url": "https://note.com/nokori49/n/n1bb8d8f6685a",
       "title": "ブランコの下は拭かない",
@@ -3600,6 +3705,33 @@
       "isMember": false
     },
     {
+      "key": "ne71ae7f4726f",
+      "url": "https://note.com/nice_nerine137/n/ne71ae7f4726f",
+      "title": "会える気がしてた人と、本当に会った日│出雲大社",
+      "publishedAt": "2026-08-29T20:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/270623344/rectangle_large_type_2_187fc12a0248ea15ae0dc9ef65609f75.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ちょっとスピリチュアル",
+        "ちょっと不思議な話",
+        "とむとむの内省日記",
+        "エッセイ",
+        "出雲大社",
+        "島根県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T03:54:31Z",
+      "isMember": false
+    },
+    {
       "key": "nfe75f9db5bdc",
       "url": "https://note.com/kagulog/n/nfe75f9db5bdc",
       "title": "家族3人で47都道府県｜埼玉県｜でたっ！延泊マジック。今宵のお宿は川越で",
@@ -3624,6 +3756,84 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "n6947d430c404",
+      "url": "https://note.com/nice_nerine137/n/n6947d430c404",
+      "title": "呼ばれたように、たどり着いた場所│岡山県・石上布都魂神社",
+      "publishedAt": "2026-08-23T20:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/269977120/rectangle_large_type_2_97e0cb4068244ddc25ff2c1fe65ca216.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ちょっと不思議な話",
+        "とむとむの内省日記",
+        "スサノオノミコト",
+        "岡山県",
+        "石上布都魂神社",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "33"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T03:54:31Z",
+      "isMember": false
+    },
+    {
+      "key": "n5e7504545b9c",
+      "url": "https://note.com/nice_nerine137/n/n5e7504545b9c",
+      "title": "視線に見つかった日│広島県・神勝寺",
+      "publishedAt": "2026-08-22T20:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/269964929/rectangle_large_type_2_5f119317b03cfb54835ea75d1462486e.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ちょっと不思議な話",
+        "ちょっと怖い話",
+        "とむとむの内省日記",
+        "広島県",
+        "神勝寺",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "34"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T03:54:31Z",
+      "isMember": false
+    },
+    {
+      "key": "nec61de279bef",
+      "url": "https://note.com/nice_nerine137/n/nec61de279bef",
+      "title": "同じ日に壊れたお守り│岡山県・最上稲荷",
+      "publishedAt": "2026-08-21T20:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/269819539/rectangle_large_type_2_9cab051ddaec31158d59b0cc5b7353e2.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "お守り",
+        "ちょっと不思議な話",
+        "とむとむの内省日記",
+        "岡山県",
+        "最上稲荷",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "33"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T03:54:31Z",
       "isMember": false
     },
     {
@@ -4108,13 +4318,21 @@
     "n5addd57dbfbb": "2026-12-05T18:53:30Z",
     "n82766c70788f": "2026-12-05T21:52:02Z",
     "ne7ed0f2a06ad": "2026-12-05T21:52:02Z",
-    "n13c4f54d19e4": "2026-12-06T00:47:48Z"
+    "n13c4f54d19e4": "2026-12-06T00:47:48Z",
+    "n7f55aca04018": "2026-12-06T03:54:31Z",
+    "ndd9636bc04e7": "2026-12-06T03:54:31Z",
+    "nc984f5fca32f": "2026-12-06T03:54:31Z",
+    "n6e8ff1f5536b": "2026-12-06T03:54:31Z",
+    "ne71ae7f4726f": "2026-12-06T03:54:31Z",
+    "n6947d430c404": "2026-12-06T03:54:31Z",
+    "n5e7504545b9c": "2026-12-06T03:54:31Z",
+    "nec61de279bef": "2026-12-06T03:54:31Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 3,
-    "discoveredArticles": 138,
-    "checkedArticles": 138,
+    "discoveredArticles": 146,
+    "checkedArticles": 146,
     "failedArticles": 0
   },
   "history": [
@@ -6717,11 +6935,63 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-06T03:54:31Z",
+      "counts": {
+        "01": 11,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 6,
+        "12": 0,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 8,
+        "27": 6,
+        "28": 6,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 6,
+        "33": 5,
+        "34": 7,
+        "35": 1,
+        "36": 0,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 0,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-06T00:47:49.527Z",
+    "checkedAt": "2026-12-06T03:54:32.665Z",
     "source": {
       "snapshotId": "f7690c5b-32b2-4db5-a32c-ff0d86fd0f1e",
       "capturedAt": 1796508227621
