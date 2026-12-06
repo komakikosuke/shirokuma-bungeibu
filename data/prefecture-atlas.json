@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-05T21:52:02Z",
+  "generatedAt": "2026-12-06T00:47:48Z",
   "articles": [
     {
       "key": "n82766c70788f",
@@ -3717,6 +3717,35 @@
       "isMember": false
     },
     {
+      "key": "n13c4f54d19e4",
+      "url": "https://note.com/chiiisuperwoman/n/n13c4f54d19e4",
+      "title": "わかやま謎解きロンリネス",
+      "publishedAt": "2026-08-13T14:45:41+09:00",
+      "author": {
+        "handle": "chiiisuperwoman",
+        "name": "望久 - nock -",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/332612948/profile_175f47f249554e6e5d789391e5ebfb0d.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/303070736/rectangle_large_type_2_7b9699746eaaba99acddfcccd51d3f9c.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "わたしの旅行記",
+        "ウェルビーイングってなんだろう",
+        "エッセイ",
+        "シロクマ文芸部",
+        "和歌山県",
+        "図書館",
+        "夏の旅行記",
+        "絵本",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "30"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T00:47:48Z",
+      "isMember": true
+    },
+    {
       "key": "neca840f6bc4c",
       "url": "https://note.com/nokori49/n/neca840f6bc4c",
       "title": "駅とは反対のほうへ",
@@ -4078,13 +4107,14 @@
     "n0299277b5cb8": "2026-12-05T15:50:04Z",
     "n5addd57dbfbb": "2026-12-05T18:53:30Z",
     "n82766c70788f": "2026-12-05T21:52:02Z",
-    "ne7ed0f2a06ad": "2026-12-05T21:52:02Z"
+    "ne7ed0f2a06ad": "2026-12-05T21:52:02Z",
+    "n13c4f54d19e4": "2026-12-06T00:47:48Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 3,
-    "discoveredArticles": 137,
-    "checkedArticles": 137,
+    "discoveredArticles": 138,
+    "checkedArticles": 138,
     "failedArticles": 0
   },
   "history": [
@@ -6635,14 +6665,66 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-06T00:47:48Z",
+      "counts": {
+        "01": 11,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 6,
+        "12": 0,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 8,
+        "27": 6,
+        "28": 6,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 4,
+        "33": 1,
+        "34": 6,
+        "35": 1,
+        "36": 0,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 0,
+        "42": 3,
+        "43": 4,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-05T21:52:03.814Z",
+    "checkedAt": "2026-12-06T00:47:49.527Z",
     "source": {
-      "snapshotId": "dd91942e-7750-4950-a969-4bafb672f54f",
-      "capturedAt": 1796421777379
+      "snapshotId": "f7690c5b-32b2-4db5-a32c-ff0d86fd0f1e",
+      "capturedAt": 1796508227621
     }
   }
 }
