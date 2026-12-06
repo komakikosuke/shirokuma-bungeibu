@@ -1,8 +1,36 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-06T09:48:37Z",
+  "generatedAt": "2026-12-06T12:50:51Z",
   "articles": [
+    {
+      "key": "ne19ac8dab903",
+      "url": "https://note.com/mimipo/n/ne19ac8dab903",
+      "title": "合宿免許in出雲　第2位 多分、ドライビングスクール史上初",
+      "publishedAt": "2026-12-06T19:39:17+09:00",
+      "author": {
+        "handle": "mimipo",
+        "name": "Mimipo",
+        "avatarUrl": "https://assets.st-note.com/poc-image/manual/preset_user_image/production/i1bbf72cee783.jpg"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345666370/rectangle_large_type_2_c088347ccc2090ff73efdd6c513e24e9.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "出雲",
+        "合宿免許",
+        "島根県",
+        "教官",
+        "教習所",
+        "教習車",
+        "記事で塗る日本地図",
+        "路上教習"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T12:50:51Z",
+      "isMember": false
+    },
     {
       "key": "n4ff4eb54e5fd",
       "url": "https://note.com/tonari0606/n/n4ff4eb54e5fd",
@@ -1745,6 +1773,7 @@
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/343255825/rectangle_large_type_2_ea87fb016223571812e6d20b778dcbd5.png?fit=bounds&quality=85&width=1280",
       "tags": [
+        "ご当地グルメ",
         "さわやか",
         "びっくりドンキー",
         "シロクマ文芸部",
@@ -4381,13 +4410,14 @@
     "n5e7504545b9c": "2026-12-06T03:54:31Z",
     "nec61de279bef": "2026-12-06T03:54:31Z",
     "n4ff4eb54e5fd": "2026-12-06T09:48:37Z",
-    "na495352757a5": "2026-12-06T09:48:37Z"
+    "na495352757a5": "2026-12-06T09:48:37Z",
+    "ne19ac8dab903": "2026-12-06T12:50:51Z"
   },
   "sync": {
     "status": "ok",
-    "scannedPages": 3,
-    "discoveredArticles": 148,
-    "checkedArticles": 148,
+    "scannedPages": 4,
+    "discoveredArticles": 149,
+    "checkedArticles": 149,
     "failedArticles": 0
   },
   "history": [
@@ -7146,11 +7176,63 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-06T12:50:51Z",
+      "counts": {
+        "01": 11,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 0,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 8,
+        "27": 6,
+        "28": 6,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 7,
+        "33": 5,
+        "34": 7,
+        "35": 1,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 0,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-06T09:48:38.231Z",
+    "checkedAt": "2026-12-06T12:50:52.604Z",
     "source": {
       "snapshotId": "f7690c5b-32b2-4db5-a32c-ff0d86fd0f1e",
       "capturedAt": 1796508227621
