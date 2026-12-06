@@ -1,8 +1,61 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-06T06:49:29Z",
+  "generatedAt": "2026-12-06T09:48:37Z",
   "articles": [
+    {
+      "key": "n4ff4eb54e5fd",
+      "url": "https://note.com/tonari0606/n/n4ff4eb54e5fd",
+      "title": "《#記事で塗る日本地図》巡る渦潮",
+      "publishedAt": "2026-12-06T18:36:48+09:00",
+      "author": {
+        "handle": "tonari0606",
+        "name": "遠鳴",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/344109939/profile_16bd84dad61a2da104750203d636a178.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345073013/rectangle_large_type_2_75055b40b571819483b80807f46cf50a.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "創作",
+        "小説",
+        "徳島県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "36"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T09:48:37Z",
+      "isMember": false
+    },
+    {
+      "key": "na495352757a5",
+      "url": "https://note.com/yawaraka_note/n/na495352757a5",
+      "title": "草加で、膝がおかわりした│記事で塗る日本地図　#はじめてのnote",
+      "publishedAt": "2026-12-06T16:29:00+09:00",
+      "author": {
+        "handle": "yawaraka_note",
+        "name": "やわらかさん",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/314119727/profile_258967893ac810b4edd88a97db73d716.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345581078/rectangle_large_type_2_da999f5353e2f42fdc26f508b1660e3b.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "はじめてのnote",
+        "コメディ",
+        "ショートショート",
+        "シロクマ文芸部",
+        "埼玉県",
+        "掌編小説",
+        "草加せんべい",
+        "草加市",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "11"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T09:48:37Z",
+      "isMember": true
+    },
     {
       "key": "n7f55aca04018",
       "url": "https://note.com/nice_nerine137/n/n7f55aca04018",
@@ -4326,13 +4379,15 @@
     "ne71ae7f4726f": "2026-12-06T03:54:31Z",
     "n6947d430c404": "2026-12-06T03:54:31Z",
     "n5e7504545b9c": "2026-12-06T03:54:31Z",
-    "nec61de279bef": "2026-12-06T03:54:31Z"
+    "nec61de279bef": "2026-12-06T03:54:31Z",
+    "n4ff4eb54e5fd": "2026-12-06T09:48:37Z",
+    "na495352757a5": "2026-12-06T09:48:37Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 3,
-    "discoveredArticles": 146,
-    "checkedArticles": 146,
+    "discoveredArticles": 148,
+    "checkedArticles": 148,
     "failedArticles": 0
   },
   "history": [
@@ -7039,11 +7094,63 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-06T09:48:37Z",
+      "counts": {
+        "01": 11,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 0,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 8,
+        "27": 6,
+        "28": 6,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 6,
+        "33": 5,
+        "34": 7,
+        "35": 1,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 0,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-06T06:49:30.699Z",
+    "checkedAt": "2026-12-06T09:48:38.231Z",
     "source": {
       "snapshotId": "f7690c5b-32b2-4db5-a32c-ff0d86fd0f1e",
       "capturedAt": 1796508227621
