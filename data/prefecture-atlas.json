@@ -1,8 +1,34 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-06T18:49:29Z",
+  "generatedAt": "2026-12-06T21:51:47Z",
   "articles": [
+    {
+      "key": "n4d887d0fef82",
+      "url": "https://note.com/serene_tiger5389/n/n4d887d0fef82",
+      "title": "大内人形 | 記事で塗る日本地図",
+      "publishedAt": "2026-12-07T06:12:36+09:00",
+      "author": {
+        "handle": "serene_tiger5389",
+        "name": "urutorabonjin",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/204848745/profile_4187a38b73013c143e4b02a60e5faa58.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/342160035/rectangle_large_type_2_cee2c7f07d6e4cf2a291fd0ae79c903f.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "大内人形",
+        "大内氏",
+        "夫婦円満",
+        "山口県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "35"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T21:51:47Z",
+      "isMember": false
+    },
     {
       "key": "na16841c91f84",
       "url": "https://note.com/kagulog/n/na16841c91f84",
@@ -4467,13 +4493,14 @@
     "na495352757a5": "2026-12-06T09:48:37Z",
     "ne19ac8dab903": "2026-12-06T12:50:51Z",
     "na16841c91f84": "2026-12-06T15:53:53Z",
-    "n91f080a38d4b": "2026-12-06T15:53:53Z"
+    "n91f080a38d4b": "2026-12-06T15:53:53Z",
+    "n4d887d0fef82": "2026-12-06T21:51:47Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 151,
-    "checkedArticles": 151,
+    "discoveredArticles": 152,
+    "checkedArticles": 152,
     "failedArticles": 0
   },
   "history": [
@@ -7388,11 +7415,63 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-06T21:51:47Z",
+      "counts": {
+        "01": 12,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 0,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 8,
+        "27": 6,
+        "28": 6,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 7,
+        "33": 5,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 0,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-06T18:49:30.453Z",
+    "checkedAt": "2026-12-06T21:51:48.686Z",
     "source": {
       "snapshotId": "f7690c5b-32b2-4db5-a32c-ff0d86fd0f1e",
       "capturedAt": 1796508227621
