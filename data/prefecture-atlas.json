@@ -1,8 +1,62 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-06T12:50:51Z",
+  "generatedAt": "2026-12-06T15:53:53Z",
   "articles": [
+    {
+      "key": "na16841c91f84",
+      "url": "https://note.com/kagulog/n/na16841c91f84",
+      "title": "家族3人で47都道府県｜広島県編②｜坂があってよかったよ",
+      "publishedAt": "2026-12-06T22:45:16+09:00",
+      "author": {
+        "handle": "kagulog",
+        "name": "カグー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/300344107/profile_42ef3fd3d05951014f0367270524660c.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345285851/rectangle_large_type_2_448e1de02c5cbb8d5ec69f229d72c806.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "これからの家族のかたち",
+        "わたしの旅行記",
+        "スーパーボール",
+        "バス",
+        "原爆ドーム",
+        "家族旅行",
+        "広島県",
+        "息子",
+        "親子喧嘩",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "34"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T15:53:53Z",
+      "isMember": false
+    },
+    {
+      "key": "n91f080a38d4b",
+      "url": "https://note.com/proper_hyena2422/n/n91f080a38d4b",
+      "title": "部長のカツラを追いかけて",
+      "publishedAt": "2026-12-06T21:56:36+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345738911/rectangle_large_type_2_c26f6b998881f84794d503735ec88d48.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "コメディ",
+        "北海道",
+        "短編小説",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-06T15:53:53Z",
+      "isMember": false
+    },
     {
       "key": "ne19ac8dab903",
       "url": "https://note.com/mimipo/n/ne19ac8dab903",
@@ -34,7 +88,7 @@
     {
       "key": "n4ff4eb54e5fd",
       "url": "https://note.com/tonari0606/n/n4ff4eb54e5fd",
-      "title": "《#記事で塗る日本地図》巡る渦潮",
+      "title": "巡る渦潮【シロクマ文芸部】#記事で塗る日本地図",
       "publishedAt": "2026-12-06T18:36:48+09:00",
       "author": {
         "handle": "tonari0606",
@@ -1424,6 +1478,7 @@
       "imageUrl": "https://assets.st-note.com/production/uploads/images/344347505/rectangle_large_type_2_c67f992b646155ccc8f7e4d0f389d9f3.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
         "これからの家族のかたち",
+        "わたしの旅行記",
         "シロクマ文芸部",
         "ユーモア",
         "家族旅行",
@@ -4411,13 +4466,15 @@
     "nec61de279bef": "2026-12-06T03:54:31Z",
     "n4ff4eb54e5fd": "2026-12-06T09:48:37Z",
     "na495352757a5": "2026-12-06T09:48:37Z",
-    "ne19ac8dab903": "2026-12-06T12:50:51Z"
+    "ne19ac8dab903": "2026-12-06T12:50:51Z",
+    "na16841c91f84": "2026-12-06T15:53:53Z",
+    "n91f080a38d4b": "2026-12-06T15:53:53Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 149,
-    "checkedArticles": 149,
+    "discoveredArticles": 151,
+    "checkedArticles": 151,
     "failedArticles": 0
   },
   "history": [
@@ -7228,11 +7285,63 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-06T15:53:53Z",
+      "counts": {
+        "01": 12,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 0,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 8,
+        "27": 6,
+        "28": 6,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 7,
+        "33": 5,
+        "34": 8,
+        "35": 1,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 0,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-06T12:50:52.604Z",
+    "checkedAt": "2026-12-06T15:53:54.200Z",
     "source": {
       "snapshotId": "f7690c5b-32b2-4db5-a32c-ff0d86fd0f1e",
       "capturedAt": 1796508227621
