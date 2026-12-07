@@ -1,8 +1,66 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-07T09:47:44Z",
+  "generatedAt": "2026-12-07T12:56:24Z",
   "articles": [
+    {
+      "key": "nc7737340d90a",
+      "url": "https://note.com/mimipo/n/nc7737340d90a",
+      "title": "合宿免許in出雲　第1位 刑事ドラマばりのミステリー？①",
+      "publishedAt": "2026-12-07T21:44:14+09:00",
+      "author": {
+        "handle": "mimipo",
+        "name": "Mimipo",
+        "avatarUrl": "https://assets.st-note.com/poc-image/manual/preset_user_image/production/i1bbf72cee783.jpg"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346228362/rectangle_large_type_2_d7914313ffa4df3282438413e4be4e22.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "出雲",
+        "刑事",
+        "合宿免許",
+        "島根県",
+        "教習所",
+        "盗難",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-07T12:56:24Z",
+      "isMember": false
+    },
+    {
+      "key": "necf362ef52b0",
+      "url": "https://note.com/soratuki_japan/n/necf362ef52b0",
+      "title": "木花咲耶姫(コノハナサクヤヒメ)とは？ニニギが選ばなかった姉と、火の中の出産",
+      "publishedAt": "2026-12-07T20:00:00+09:00",
+      "author": {
+        "handle": "soratuki_japan",
+        "name": "そらつき|Japanese Myths, Yokai & Traditions",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/318811347/profile_e2e526d4840b8b201a955793c9c2933f.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346153665/rectangle_large_type_2_78cf81b7f003194af2c21960e6353dd1.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "イワナガヒメ",
+        "コノハナサクヤヒメ",
+        "ニニギ",
+        "古事記",
+        "天孫降臨",
+        "宮崎県",
+        "日本神話",
+        "神話",
+        "記事で塗る日本地図",
+        "鹿児島県"
+      ],
+      "prefectures": [
+        "45",
+        "46"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-07T12:56:24Z",
+      "isMember": false
+    },
     {
       "key": "n6b34cdd023c9",
       "url": "https://note.com/hachi_natsu8/n/n6b34cdd023c9",
@@ -13,7 +71,7 @@
         "name": "八月なつ | 思てたんと違う人生を",
         "avatarUrl": "https://assets.st-note.com/production/uploads/images/343113273/profile_0a641fd3845cb280ff90370d4ca72a47.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
       },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/344651281/rectangle_large_type_2_a49fef7bbe0b0b6bbce25d267e7e2d45.jpg?fit=bounds&quality=85&width=1280",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346230244/rectangle_large_type_2_dd3a909489d57b2f949809b09d8bd496.png?fit=bounds&quality=85&width=1280",
       "tags": [
         "わたしの旅行記",
         "一度は行きたいあの場所",
@@ -615,6 +673,34 @@
       "isMember": false
     },
     {
+      "key": "n530ec7524950",
+      "url": "https://note.com/calm_ferret207/n/n530ec7524950",
+      "title": "#シロクマ文芸部【＃記事で塗る日本地図】　#佐賀県へ",
+      "publishedAt": "2026-12-05T21:59:36+09:00",
+      "author": {
+        "handle": "calm_ferret207",
+        "name": "クリスタル純子",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/248982915/profile_d1b79492a741104134c2e82d28771e3e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345138421/rectangle_large_type_2_a40e52b0f3ecac3b4d7f7866eafa3d21.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "佐賀県",
+        "佐賀県唐津市",
+        "博多駅",
+        "福岡県",
+        "福岡県糸島市",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "40",
+        "41"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-07T12:56:24Z",
+      "isMember": true
+    },
+    {
       "key": "n32619d516442",
       "url": "https://note.com/nikonikowahaha7/n/n32619d516442",
       "title": "「それどこのご飯？」と聞かれた九州うまかもんランキングTOP3【お取り寄せ可！】",
@@ -1005,6 +1091,7 @@
       "tags": [
         "エッセイ",
         "二毛猫",
+        "六日町",
         "冬の記憶",
         "原風景",
         "子供時代",
@@ -1035,6 +1122,7 @@
       "imageUrl": "https://assets.st-note.com/production/uploads/images/344828193/rectangle_large_type_2_479ed1d239e01a50b9ad1a2734ba5253.png?fit=bounds&quality=85&width=1280",
       "tags": [
         "二毛猫",
+        "六日町",
         "創作童話",
         "南魚沼市",
         "名水",
@@ -1068,6 +1156,7 @@
       "tags": [
         "三国川",
         "二毛猫",
+        "六日町",
         "創作童話",
         "新潟",
         "新潟県",
@@ -4707,13 +4796,16 @@
     "n815d9f3f7e03": "2026-12-07T06:49:36Z",
     "n6b34cdd023c9": "2026-12-07T09:47:44Z",
     "n3c55f4581e7b": "2026-12-07T09:47:44Z",
-    "nb3d776143ac6": "2026-12-07T09:47:44Z"
+    "nb3d776143ac6": "2026-12-07T09:47:44Z",
+    "nc7737340d90a": "2026-12-07T12:56:24Z",
+    "necf362ef52b0": "2026-12-07T12:56:24Z",
+    "n530ec7524950": "2026-12-07T12:56:24Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 159,
-    "checkedArticles": 159,
+    "discoveredArticles": 161,
+    "checkedArticles": 161,
     "failedArticles": 0
   },
   "history": [
@@ -7888,11 +7980,63 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-07T12:56:24Z",
+      "counts": {
+        "01": 13,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 1,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 2,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 1,
+        "26": 8,
+        "27": 6,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 9,
+        "33": 5,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 4,
+        "41": 2,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 2,
+        "46": 5,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-07T09:47:45.116Z",
+    "checkedAt": "2026-12-07T12:56:25.444Z",
     "source": {
       "snapshotId": "a613f754-f8f6-4d2f-886a-c6db3b507932",
       "capturedAt": 1796594686817
