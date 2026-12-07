@@ -1,12 +1,47 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-07T03:49:14Z",
+  "generatedAt": "2026-12-07T06:49:36Z",
   "articles": [
+    {
+      "key": "n815d9f3f7e03",
+      "url": "https://note.com/mashacocco/n/n815d9f3f7e03",
+      "title": "短歌で兵庫県！｜#記事で塗る日本地図",
+      "publishedAt": "2026-12-07T14:20:34+09:00",
+      "author": {
+        "handle": "mashacocco",
+        "name": "春野ことは",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/285106101/profile_e69dc1930f2b0724ff8b0ef728febd08.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346032953/rectangle_large_type_2_497594555bb3cc2d5db0b38435d025d6.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "いかなごのくぎ煮",
+        "シロクマ文芸部",
+        "今川焼",
+        "兵庫県",
+        "北野異人館",
+        "大判焼",
+        "姫路市",
+        "小牧幸助さん",
+        "御座候",
+        "明石市",
+        "異人館",
+        "神戸市",
+        "記事で塗る日本地図",
+        "風見鶏",
+        "魚の棚"
+      ],
+      "prefectures": [
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-07T06:49:36Z",
+      "isMember": false
+    },
     {
       "key": "n99044fdf87c2",
       "url": "https://note.com/nice_nerine137/n/n99044fdf87c2",
-      "title": "家族6人の思い出が詰まった場所│島根県・美又温泉",
+      "title": "家族6人の思い出が詰まった場所│記事で塗る日本地図・島根県・美又温泉",
       "publishedAt": "2026-12-07T12:00:00+09:00",
       "author": {
         "handle": "nice_nerine137",
@@ -4578,13 +4613,14 @@
     "n4d887d0fef82": "2026-12-06T21:51:47Z",
     "n926510b50efd": "2026-12-07T00:52:21Z",
     "n99044fdf87c2": "2026-12-07T03:49:14Z",
-    "n8b0a4a349dc8": "2026-12-07T03:49:14Z"
+    "n8b0a4a349dc8": "2026-12-07T03:49:14Z",
+    "n815d9f3f7e03": "2026-12-07T06:49:36Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 155,
-    "checkedArticles": 155,
+    "discoveredArticles": 156,
+    "checkedArticles": 156,
     "failedArticles": 0
   },
   "history": [
@@ -7655,11 +7691,63 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-07T06:49:36Z",
+      "counts": {
+        "01": 12,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 1,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 8,
+        "27": 6,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 8,
+        "33": 5,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 1,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-07T03:49:15.432Z",
+    "checkedAt": "2026-12-07T06:49:37.462Z",
     "source": {
       "snapshotId": "a613f754-f8f6-4d2f-886a-c6db3b507932",
       "capturedAt": 1796594686817
