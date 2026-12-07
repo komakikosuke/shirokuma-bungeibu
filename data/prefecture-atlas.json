@@ -1,8 +1,97 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-07T06:49:36Z",
+  "generatedAt": "2026-12-07T09:47:44Z",
   "articles": [
+    {
+      "key": "n6b34cdd023c9",
+      "url": "https://note.com/hachi_natsu8/n/n6b34cdd023c9",
+      "title": "想定外の冬、そして誰もいなくなった",
+      "publishedAt": "2026-12-07T18:15:19+09:00",
+      "author": {
+        "handle": "hachi_natsu8",
+        "name": "八月なつ | 思てたんと違う人生を",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343113273/profile_0a641fd3845cb280ff90370d4ca72a47.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344651281/rectangle_large_type_2_a49fef7bbe0b0b6bbce25d267e7e2d45.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "わたしの旅行記",
+        "一度は行きたいあの場所",
+        "北海道",
+        "記事で塗る日本地図",
+        "雪道"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-07T09:47:44Z",
+      "isMember": false
+    },
+    {
+      "key": "n3c55f4581e7b",
+      "url": "https://note.com/unorthodox_monk/n/n3c55f4581e7b",
+      "title": "【のら話】今はもう食べれない味／滋賀編【シロクマ文芸部】",
+      "publishedAt": "2026-12-07T18:00:00+09:00",
+      "author": {
+        "handle": "unorthodox_monk",
+        "name": "のらぼうず",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/321874379/profile_21b1d574dc0b73d308b46dccefbf9d84.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345822018/rectangle_large_type_2_5c54707ae7eedf7491d173fe55101fbd.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "のらぼうず",
+        "のら話",
+        "エッセイ",
+        "グルメ",
+        "メンマ",
+        "ラーメン",
+        "今はもう食べれない味",
+        "仏教",
+        "南草津",
+        "味の名門",
+        "唐揚げ",
+        "思い出",
+        "懐かしい味",
+        "滋賀県",
+        "草津市",
+        "記事で塗る日本地図",
+        "閉店"
+      ],
+      "prefectures": [
+        "25"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-07T09:47:44Z",
+      "isMember": false
+    },
+    {
+      "key": "nb3d776143ac6",
+      "url": "https://note.com/tsuyoshiisd/n/nb3d776143ac6",
+      "title": "青紙の青と、青だけの塗装屋 by PAINT BLUE GANG",
+      "publishedAt": "2026-12-07T17:59:02+09:00",
+      "author": {
+        "handle": "tsuyoshiisd",
+        "name": "PBG",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346105569/rectangle_large_type_2_c3eb684c6c87a44bca29f3250185b828.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "創作",
+        "小説",
+        "旅",
+        "短編小説",
+        "福井県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "18"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-07T09:47:44Z",
+      "isMember": false
+    },
     {
       "key": "n815d9f3f7e03",
       "url": "https://note.com/mashacocco/n/n815d9f3f7e03",
@@ -50,6 +139,7 @@
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/345885713/rectangle_large_type_2_f5b45c303ae709983a338d30621a08a0.png?fit=bounds&quality=85&width=1280",
       "tags": [
+        "とむとむの内省日記",
         "島根県",
         "浜田市",
         "温泉総選挙",
@@ -454,7 +544,7 @@
       "publishedAt": "2026-12-06T00:38:56+09:00",
       "author": {
         "handle": "hachi_natsu8",
-        "name": "八月なつ/思てたんと違う人生を",
+        "name": "八月なつ | 思てたんと違う人生を",
         "avatarUrl": "https://assets.st-note.com/production/uploads/images/343113273/profile_0a641fd3845cb280ff90370d4ca72a47.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/345268618/rectangle_large_type_2_49c48f1bf13a976db945fc7b96cea3dd.jpg?fit=bounds&quality=85&width=1280",
@@ -2110,7 +2200,7 @@
       "publishedAt": "2026-12-02T19:19:49+09:00",
       "author": {
         "handle": "hachi_natsu8",
-        "name": "八月なつ/思てたんと違う人生を",
+        "name": "八月なつ | 思てたんと違う人生を",
         "avatarUrl": "https://assets.st-note.com/production/uploads/images/343113273/profile_0a641fd3845cb280ff90370d4ca72a47.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/343770736/rectangle_large_type_2_0bae2cc71b614ee8ec768b7b148f02a6.jpg?fit=bounds&quality=85&width=1280",
@@ -4614,13 +4704,16 @@
     "n926510b50efd": "2026-12-07T00:52:21Z",
     "n99044fdf87c2": "2026-12-07T03:49:14Z",
     "n8b0a4a349dc8": "2026-12-07T03:49:14Z",
-    "n815d9f3f7e03": "2026-12-07T06:49:36Z"
+    "n815d9f3f7e03": "2026-12-07T06:49:36Z",
+    "n6b34cdd023c9": "2026-12-07T09:47:44Z",
+    "n3c55f4581e7b": "2026-12-07T09:47:44Z",
+    "nb3d776143ac6": "2026-12-07T09:47:44Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 156,
-    "checkedArticles": 156,
+    "discoveredArticles": 159,
+    "checkedArticles": 159,
     "failedArticles": 0
   },
   "history": [
@@ -7743,11 +7836,63 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-07T09:47:44Z",
+      "counts": {
+        "01": 13,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 1,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 2,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 1,
+        "26": 8,
+        "27": 6,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 8,
+        "33": 5,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 1,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-07T06:49:37.462Z",
+    "checkedAt": "2026-12-07T09:47:45.116Z",
     "source": {
       "snapshotId": "a613f754-f8f6-4d2f-886a-c6db3b507932",
       "capturedAt": 1796594686817
