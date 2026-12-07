@@ -1,8 +1,35 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-06T21:51:47Z",
+  "generatedAt": "2026-12-07T00:52:21Z",
   "articles": [
+    {
+      "key": "n926510b50efd",
+      "url": "https://note.com/tsuyoshiisd/n/n926510b50efd",
+      "title": "有田の青と、青だけの塗装屋 by PAINT BLUE GANG",
+      "publishedAt": "2026-12-07T07:40:04+09:00",
+      "author": {
+        "handle": "tsuyoshiisd",
+        "name": "PBG",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345883903/rectangle_large_type_2_3667ca34a723e9620fb2d71bff990ac8.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "佐賀県",
+        "創作",
+        "小説",
+        "旅",
+        "短編小説",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "41"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-07T00:52:21Z",
+      "isMember": false
+    },
     {
       "key": "n4d887d0fef82",
       "url": "https://note.com/serene_tiger5389/n/n4d887d0fef82",
@@ -276,7 +303,7 @@
     {
       "key": "n5addd57dbfbb",
       "url": "https://note.com/tsuyoshiisd/n/n5addd57dbfbb",
-      "title": "青龍と、青だけの塗装屋",
+      "title": "青龍と、青だけの塗装屋 by PAINT BLUE GANG",
       "publishedAt": "2026-12-06T03:22:59+09:00",
       "author": {
         "handle": "tsuyoshiisd",
@@ -451,7 +478,7 @@
     {
       "key": "nc3faae942a1e",
       "url": "https://note.com/tsuyoshiisd/n/nc3faae942a1e",
-      "title": "福岡と、青だけの塗装屋",
+      "title": "福岡と、青だけの塗装屋 by PAINT BLUE GANG",
       "publishedAt": "2026-12-05T20:09:17+09:00",
       "author": {
         "handle": "tsuyoshiisd",
@@ -478,7 +505,7 @@
     {
       "key": "na2bf41ba3c8c",
       "url": "https://note.com/tsuyoshiisd/n/na2bf41ba3c8c",
-      "title": "青森と、青だけの塗装屋",
+      "title": "青森と、青だけの塗装屋 by PAINT BLUE GANG",
       "publishedAt": "2026-12-05T18:55:34+09:00",
       "author": {
         "handle": "tsuyoshiisd",
@@ -1143,7 +1170,7 @@
     {
       "key": "nc3f0135adea2",
       "url": "https://note.com/tsuyoshiisd/n/nc3f0135adea2",
-      "title": "青い池と、青だけの塗装屋",
+      "title": "青い池と、青だけの塗装屋 by PAINT BLUE GANG",
       "publishedAt": "2026-12-04T20:40:02+09:00",
       "author": {
         "handle": "tsuyoshiisd",
@@ -1282,7 +1309,7 @@
     {
       "key": "n0b3236d15f3d",
       "url": "https://note.com/tsuyoshiisd/n/n0b3236d15f3d",
-      "title": "琉球藍と、青だけの塗装屋",
+      "title": "琉球藍と、青だけの塗装屋 by PAINT BLUE GANG",
       "publishedAt": "2026-12-04T19:20:28+09:00",
       "author": {
         "handle": "tsuyoshiisd",
@@ -1411,7 +1438,7 @@
     {
       "key": "n84e4f1b7f57c",
       "url": "https://note.com/tsuyoshiisd/n/n84e4f1b7f57c",
-      "title": "仁淀ブルーと、青だけの塗装屋",
+      "title": "仁淀ブルーと、青だけの塗装屋 by PAINT BLUE GANG",
       "publishedAt": "2026-12-04T08:03:39+09:00",
       "author": {
         "handle": "tsuyoshiisd",
@@ -1552,7 +1579,7 @@
     {
       "key": "nbec9d0348fbb",
       "url": "https://note.com/tsuyoshiisd/n/nbec9d0348fbb",
-      "title": "児島のジーンズと、青だけの塗装屋",
+      "title": "児島のジーンズと、青だけの塗装屋 by PAINT BLUE GANG",
       "publishedAt": "2026-12-03T23:41:36+09:00",
       "author": {
         "handle": "tsuyoshiisd",
@@ -4494,13 +4521,14 @@
     "ne19ac8dab903": "2026-12-06T12:50:51Z",
     "na16841c91f84": "2026-12-06T15:53:53Z",
     "n91f080a38d4b": "2026-12-06T15:53:53Z",
-    "n4d887d0fef82": "2026-12-06T21:51:47Z"
+    "n4d887d0fef82": "2026-12-06T21:51:47Z",
+    "n926510b50efd": "2026-12-07T00:52:21Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 152,
-    "checkedArticles": 152,
+    "discoveredArticles": 153,
+    "checkedArticles": 153,
     "failedArticles": 0
   },
   "history": [
@@ -7467,14 +7495,66 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-07T00:52:21Z",
+      "counts": {
+        "01": 12,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 0,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 8,
+        "27": 6,
+        "28": 6,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 7,
+        "33": 5,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 1,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-06T21:51:48.686Z",
+    "checkedAt": "2026-12-07T00:52:22.693Z",
     "source": {
-      "snapshotId": "f7690c5b-32b2-4db5-a32c-ff0d86fd0f1e",
-      "capturedAt": 1796508227621
+      "snapshotId": "a613f754-f8f6-4d2f-886a-c6db3b507932",
+      "capturedAt": 1796594686817
     }
   }
 }
