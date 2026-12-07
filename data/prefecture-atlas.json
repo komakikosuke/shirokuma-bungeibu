@@ -1,8 +1,62 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-07T00:52:21Z",
+  "generatedAt": "2026-12-07T03:49:14Z",
   "articles": [
+    {
+      "key": "n99044fdf87c2",
+      "url": "https://note.com/nice_nerine137/n/n99044fdf87c2",
+      "title": "家族6人の思い出が詰まった場所│島根県・美又温泉",
+      "publishedAt": "2026-12-07T12:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345885713/rectangle_large_type_2_f5b45c303ae709983a338d30621a08a0.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "島根県",
+        "浜田市",
+        "温泉総選挙",
+        "美又温泉",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-07T03:49:14Z",
+      "isMember": false
+    },
+    {
+      "key": "n8b0a4a349dc8",
+      "url": "https://note.com/yawaraka_note/n/n8b0a4a349dc8",
+      "title": "舞浜で、父に耳が生えた｜記事で塗る日本地図　#はじめてのnote",
+      "publishedAt": "2026-12-07T10:00:00+09:00",
+      "author": {
+        "handle": "yawaraka_note",
+        "name": "やわらかさん",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/314119727/profile_258967893ac810b4edd88a97db73d716.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345609306/rectangle_large_type_2_6a7f4548620c0bcb48a44e384c513b85.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "コメディ",
+        "ショートショート",
+        "シロクマ文芸部",
+        "千葉県",
+        "掌編小説",
+        "東京ディズニーランド",
+        "浦安市",
+        "舞浜",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "12"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-07T03:49:14Z",
+      "isMember": true
+    },
     {
       "key": "n926510b50efd",
       "url": "https://note.com/tsuyoshiisd/n/n926510b50efd",
@@ -4522,13 +4576,15 @@
     "na16841c91f84": "2026-12-06T15:53:53Z",
     "n91f080a38d4b": "2026-12-06T15:53:53Z",
     "n4d887d0fef82": "2026-12-06T21:51:47Z",
-    "n926510b50efd": "2026-12-07T00:52:21Z"
+    "n926510b50efd": "2026-12-07T00:52:21Z",
+    "n99044fdf87c2": "2026-12-07T03:49:14Z",
+    "n8b0a4a349dc8": "2026-12-07T03:49:14Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 153,
-    "checkedArticles": 153,
+    "discoveredArticles": 155,
+    "checkedArticles": 155,
     "failedArticles": 0
   },
   "history": [
@@ -7547,11 +7603,63 @@
         "46": 4,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-07T03:49:14Z",
+      "counts": {
+        "01": 12,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 1,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 1,
+        "19": 3,
+        "20": 1,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 0,
+        "26": 8,
+        "27": 6,
+        "28": 6,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 8,
+        "33": 5,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 3,
+        "41": 1,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 1,
+        "46": 4,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-07T00:52:22.693Z",
+    "checkedAt": "2026-12-07T03:49:15.432Z",
     "source": {
       "snapshotId": "a613f754-f8f6-4d2f-886a-c6db3b507932",
       "capturedAt": 1796594686817
