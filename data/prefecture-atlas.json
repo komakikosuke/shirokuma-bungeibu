@@ -1,8 +1,33 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-07T12:56:24Z",
+  "generatedAt": "2026-12-07T15:49:14Z",
   "articles": [
+    {
+      "key": "n6514393aadec",
+      "url": "https://note.com/proper_hyena2422/n/n6514393aadec",
+      "title": "古い地図にない二〇三号室",
+      "publishedAt": "2026-12-07T22:16:04+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346242893/rectangle_large_type_2_b43f32c66c47c9d9313f64fd943208d7.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "ホラー",
+        "短編小説",
+        "記事で塗る日本地図",
+        "長野県"
+      ],
+      "prefectures": [
+        "20"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-07T15:49:14Z",
+      "isMember": false
+    },
     {
       "key": "nc7737340d90a",
       "url": "https://note.com/mimipo/n/nc7737340d90a",
@@ -4799,13 +4824,14 @@
     "nb3d776143ac6": "2026-12-07T09:47:44Z",
     "nc7737340d90a": "2026-12-07T12:56:24Z",
     "necf362ef52b0": "2026-12-07T12:56:24Z",
-    "n530ec7524950": "2026-12-07T12:56:24Z"
+    "n530ec7524950": "2026-12-07T12:56:24Z",
+    "n6514393aadec": "2026-12-07T15:49:14Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 161,
-    "checkedArticles": 161,
+    "discoveredArticles": 162,
+    "checkedArticles": 162,
     "failedArticles": 0
   },
   "history": [
@@ -8032,11 +8058,63 @@
         "46": 5,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-07T15:49:14Z",
+      "counts": {
+        "01": 13,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 1,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 2,
+        "19": 3,
+        "20": 2,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 1,
+        "26": 8,
+        "27": 6,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 9,
+        "33": 5,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 4,
+        "41": 2,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 2,
+        "46": 5,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-07T12:56:25.444Z",
+    "checkedAt": "2026-12-07T15:49:16.235Z",
     "source": {
       "snapshotId": "a613f754-f8f6-4d2f-886a-c6db3b507932",
       "capturedAt": 1796594686817
