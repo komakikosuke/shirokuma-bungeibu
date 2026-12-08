@@ -1,8 +1,70 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-08T06:56:14Z",
+  "generatedAt": "2026-12-08T09:54:00Z",
   "articles": [
+    {
+      "key": "n495711950546",
+      "url": "https://note.com/lovely_bonobo147/n/n495711950546",
+      "title": "マニラ",
+      "publishedAt": "2026-12-08T18:47:25+09:00",
+      "author": {
+        "handle": "lovely_bonobo147",
+        "name": "Toru",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/306713090/profile_fd79baa5c267063f0f3a8f2ea82c8823.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346542677/rectangle_large_type_2_f988e32ea0b6fa728a4e34ea84c48970.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "岡山",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "33"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-08T09:54:00Z",
+      "isMember": false
+    },
+    {
+      "key": "nea0ddec19ff4",
+      "url": "https://note.com/okehazama1560/n/nea0ddec19ff4",
+      "title": "【後日談】あの肝試しの記事の画像をAIに作らせたら、少し不気味なことが起きた",
+      "publishedAt": "2026-12-08T17:25:55+09:00",
+      "author": {
+        "handle": "okehazama1560",
+        "name": "いま | 本と音楽も映画と/楽天NISA毒舌日記",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/341787498/profile_dadd73cea6f283e288437856571b4725.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346423546/rectangle_large_type_2_554716d3064092a60920bc55735515bc.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "AI",
+        "Gemini",
+        "あとがき",
+        "やってみた",
+        "シロクマ文芸部",
+        "トンネル",
+        "ホラー",
+        "モキュメンタリー",
+        "モキュメンタリーホラー",
+        "事実",
+        "後日談",
+        "後書き",
+        "生成",
+        "生成AI",
+        "画像",
+        "福井",
+        "福井県",
+        "記事",
+        "記事で塗る日本地図",
+        "髪型"
+      ],
+      "prefectures": [
+        "18"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-08T09:54:00Z",
+      "isMember": false
+    },
     {
       "key": "nc0a4e2516aee",
       "url": "https://note.com/foodgroovejapan/n/nc0a4e2516aee",
@@ -78,7 +140,10 @@
         "シロクマ文芸部",
         "トンネル",
         "ホラー",
+        "ホラーモキュメンタリー",
         "モキュメンタリー",
+        "モキュメンタリーホラー",
+        "モキュメンタリー小説",
         "三国",
         "先輩",
         "初めてのnote",
@@ -3356,6 +3421,75 @@
       "isMember": false
     },
     {
+      "key": "n0cd048608c52",
+      "url": "https://note.com/nokori49/n/n0cd048608c52",
+      "title": "初冬の皇国晴",
+      "publishedAt": "2026-11-16T19:14:10+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/336894450/rectangle_large_type_2_8fb34869d2ce67824e8e64a2fde3ae1c.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "二毛猫",
+        "初冬",
+        "北アルプス",
+        "夢の皇国晴",
+        "季節の移ろい",
+        "富山",
+        "富山湾",
+        "富山県",
+        "日常の風景",
+        "湧き水",
+        "生地",
+        "皇国晴酒造",
+        "記事で塗る日本地図",
+        "黒部"
+      ],
+      "prefectures": [
+        "16"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-08T09:54:00Z",
+      "isMember": false
+    },
+    {
+      "key": "n693b1cac78ab",
+      "url": "https://note.com/nokori49/n/n693b1cac78ab",
+      "title": "朝を仕込む",
+      "publishedAt": "2026-11-15T19:25:02+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/336573445/rectangle_large_type_2_bfecaad7871bb93bab485f16084197a4.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "夢の皇国晴",
+        "家族",
+        "富山",
+        "富山県",
+        "幻想文学",
+        "日常",
+        "母",
+        "生地",
+        "皇国晴酒造",
+        "短編小説",
+        "純文学",
+        "記事で塗る日本地図",
+        "記憶",
+        "黒部"
+      ],
+      "prefectures": [
+        "16"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-08T09:54:00Z",
+      "isMember": false
+    },
+    {
       "key": "n22da2f2376cf",
       "url": "https://note.com/nokori49/n/n22da2f2376cf",
       "title": "ヒグラシに聞いてみたい",
@@ -3538,6 +3672,40 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-02T19:05:27Z",
+      "isMember": false
+    },
+    {
+      "key": "nb23d75007743",
+      "url": "https://note.com/nokori49/n/nb23d75007743",
+      "title": "色のない世界で、皇国晴",
+      "publishedAt": "2026-11-02T21:10:14+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/331420982/rectangle_large_type_2_1c12429b1d75893e121557a8004935f9.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "二毛猫",
+        "夢",
+        "夢の皇国晴",
+        "富山",
+        "富山県",
+        "幻想文学",
+        "散文詩",
+        "生地",
+        "町歩き",
+        "白黒",
+        "皇国晴酒造",
+        "記事で塗る日本地図",
+        "風景",
+        "黒部"
+      ],
+      "prefectures": [
+        "16"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-08T09:54:00Z",
       "isMember": false
     },
     {
@@ -4926,13 +5094,18 @@
     "n6514393aadec": "2026-12-07T15:49:14Z",
     "n444768e7ce3c": "2026-12-08T00:53:31Z",
     "n34a080a6d78b": "2026-12-08T00:53:31Z",
-    "nc0a4e2516aee": "2026-12-08T06:56:14Z"
+    "nc0a4e2516aee": "2026-12-08T06:56:14Z",
+    "n495711950546": "2026-12-08T09:54:00Z",
+    "nea0ddec19ff4": "2026-12-08T09:54:00Z",
+    "n0cd048608c52": "2026-12-08T09:54:00Z",
+    "n693b1cac78ab": "2026-12-08T09:54:00Z",
+    "nb23d75007743": "2026-12-08T09:54:00Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 166,
-    "checkedArticles": 166,
+    "discoveredArticles": 171,
+    "checkedArticles": 171,
     "failedArticles": 0
   },
   "history": [
@@ -8471,11 +8644,63 @@
         "46": 5,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-08T09:54:00Z",
+      "counts": {
+        "01": 13,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 1,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 12,
+        "17": 1,
+        "18": 4,
+        "19": 3,
+        "20": 3,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 1,
+        "26": 8,
+        "27": 7,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 9,
+        "33": 6,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 4,
+        "41": 2,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 2,
+        "46": 5,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-08T06:56:16.511Z",
+    "checkedAt": "2026-12-08T09:54:01.613Z",
     "source": {
       "snapshotId": "45e45a31-e9d9-4bdf-b48d-813dc4100c97",
       "capturedAt": 1796681157488
