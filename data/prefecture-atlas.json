@@ -1,8 +1,61 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-08T12:49:48Z",
+  "generatedAt": "2026-12-08T15:51:03Z",
   "articles": [
+    {
+      "key": "n2a982152b860",
+      "url": "https://note.com/mimipo/n/n2a982152b860",
+      "title": "合宿免許in出雲　第1位 刑事ドラマばりのミステリー？②",
+      "publishedAt": "2026-12-08T22:27:05+09:00",
+      "author": {
+        "handle": "mimipo",
+        "name": "Mimipo",
+        "avatarUrl": "https://assets.st-note.com/poc-image/manual/preset_user_image/production/i1bbf72cee783.jpg"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346721980/rectangle_large_type_2_c074fb8fbb9faa12c3c0b49b3b5b4545.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ドライビングスクール",
+        "出雲",
+        "刑事",
+        "合宿免許",
+        "島根県",
+        "教習所",
+        "盗難",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-08T15:51:03Z",
+      "isMember": false
+    },
+    {
+      "key": "n10621222dd05",
+      "url": "https://note.com/proper_hyena2422/n/n10621222dd05",
+      "title": "屋台の灯り、最後の一杯",
+      "publishedAt": "2026-12-08T22:15:57+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346700695/rectangle_large_type_2_0b5ecc5d4990559cde15093a311f3f5c.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ヒューマンドラマ",
+        "屋台",
+        "短編小説",
+        "福岡県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "40"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-08T15:51:03Z",
+      "isMember": false
+    },
     {
       "key": "n310e51450c5a",
       "url": "https://note.com/okehazama1560/n/n310e51450c5a",
@@ -5167,13 +5220,15 @@
     "n693b1cac78ab": "2026-12-08T09:54:00Z",
     "nb23d75007743": "2026-12-08T09:54:00Z",
     "n310e51450c5a": "2026-12-08T12:49:48Z",
-    "nea6354f35342": "2026-12-08T12:49:48Z"
+    "nea6354f35342": "2026-12-08T12:49:48Z",
+    "n2a982152b860": "2026-12-08T15:51:03Z",
+    "n10621222dd05": "2026-12-08T15:51:03Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 173,
-    "checkedArticles": 173,
+    "discoveredArticles": 175,
+    "checkedArticles": 175,
     "failedArticles": 0
   },
   "history": [
@@ -8816,11 +8871,63 @@
         "46": 5,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-08T15:51:03Z",
+      "counts": {
+        "01": 13,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 1,
+        "13": 18,
+        "14": 1,
+        "15": 8,
+        "16": 12,
+        "17": 1,
+        "18": 5,
+        "19": 3,
+        "20": 3,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 1,
+        "26": 8,
+        "27": 7,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 10,
+        "33": 6,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 5,
+        "41": 2,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 2,
+        "46": 5,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-08T12:49:49.327Z",
+    "checkedAt": "2026-12-08T15:51:04.684Z",
     "source": {
       "snapshotId": "45e45a31-e9d9-4bdf-b48d-813dc4100c97",
       "capturedAt": 1796681157488
