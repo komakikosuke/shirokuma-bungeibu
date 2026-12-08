@@ -1,8 +1,79 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-07T21:56:51Z",
+  "generatedAt": "2026-12-08T00:53:31Z",
   "articles": [
+    {
+      "key": "n444768e7ce3c",
+      "url": "https://note.com/on_moon/n/n444768e7ce3c",
+      "title": "貧乏のお陰様で〜第4話 優しさを教えてくれた人たち〜",
+      "publishedAt": "2026-12-08T09:30:49+09:00",
+      "author": {
+        "handle": "on_moon",
+        "name": "音",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/337307955/profile_8850c79fddd236ca4bb506f9a34e7683.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346147439/rectangle_large_type_2_00297b77e5bc84adcf8180680b27b399.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "大阪",
+        "家族",
+        "思い出",
+        "昭和",
+        "自伝",
+        "記事で塗る日本地図",
+        "貧乏",
+        "貧乏のお陰様で"
+      ],
+      "prefectures": [
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-08T00:53:31Z",
+      "isMember": false
+    },
+    {
+      "key": "n34a080a6d78b",
+      "url": "https://note.com/okehazama1560/n/n34a080a6d78b",
+      "title": "福井の「雄島」へ行くはずだった夜の話",
+      "publishedAt": "2026-12-08T08:15:42+09:00",
+      "author": {
+        "handle": "okehazama1560",
+        "name": "いま | 本と音楽も映画と/楽天NISA毒舌日記",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/341787498/profile_dadd73cea6f283e288437856571b4725.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346380635/rectangle_large_type_2_c7f0172476331adc43a6a1673e16615a.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "はじめてのnote",
+        "はじめての小説",
+        "はじめての小説投稿",
+        "やってみた",
+        "シロクマ文芸部",
+        "トンネル",
+        "ホラー",
+        "モキュメンタリー",
+        "三国",
+        "先輩",
+        "初めてのnote",
+        "創作実話怪談",
+        "大学",
+        "大学生",
+        "実話怪談",
+        "怪談",
+        "福井",
+        "福井県",
+        "肝試",
+        "肝試し",
+        "記事で塗る日本地図",
+        "雄島"
+      ],
+      "prefectures": [
+        "18"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-08T00:53:31Z",
+      "isMember": false
+    },
     {
       "key": "n6514393aadec",
       "url": "https://note.com/proper_hyena2422/n/n6514393aadec",
@@ -220,7 +291,7 @@
         "name": "とむとむ",
         "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/345885713/rectangle_large_type_2_f5b45c303ae709983a338d30621a08a0.png?fit=bounds&quality=85&width=1280",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346370162/rectangle_large_type_2_27fa5fcda24d4e75f5b48c649f45b249.png?fit=bounds&quality=85&width=1280",
       "tags": [
         "とむとむの内省日記",
         "島根県",
@@ -4825,13 +4896,15 @@
     "nc7737340d90a": "2026-12-07T12:56:24Z",
     "necf362ef52b0": "2026-12-07T12:56:24Z",
     "n530ec7524950": "2026-12-07T12:56:24Z",
-    "n6514393aadec": "2026-12-07T15:49:14Z"
+    "n6514393aadec": "2026-12-07T15:49:14Z",
+    "n444768e7ce3c": "2026-12-08T00:53:31Z",
+    "n34a080a6d78b": "2026-12-08T00:53:31Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 163,
-    "checkedArticles": 163,
+    "discoveredArticles": 165,
+    "checkedArticles": 165,
     "failedArticles": 0
   },
   "history": [
@@ -8214,14 +8287,66 @@
         "46": 5,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-08T00:53:31Z",
+      "counts": {
+        "01": 13,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 1,
+        "13": 17,
+        "14": 1,
+        "15": 8,
+        "16": 9,
+        "17": 1,
+        "18": 3,
+        "19": 3,
+        "20": 2,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 1,
+        "26": 8,
+        "27": 7,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 9,
+        "33": 5,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 4,
+        "41": 2,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 2,
+        "46": 5,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-07T21:56:52.762Z",
+    "checkedAt": "2026-12-08T00:53:32.899Z",
     "source": {
-      "snapshotId": "a613f754-f8f6-4d2f-886a-c6db3b507932",
-      "capturedAt": 1796594686817
+      "snapshotId": "45e45a31-e9d9-4bdf-b48d-813dc4100c97",
+      "capturedAt": 1796681157488
     }
   }
 }
