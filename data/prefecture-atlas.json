@@ -1,8 +1,74 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-08T09:54:00Z",
+  "generatedAt": "2026-12-08T12:49:48Z",
   "articles": [
+    {
+      "key": "n310e51450c5a",
+      "url": "https://note.com/okehazama1560/n/n310e51450c5a",
+      "title": "​福井の不思議な話・第二弾。記憶の中にだけ存在する「二又の道」",
+      "publishedAt": "2026-12-08T21:22:05+09:00",
+      "author": {
+        "handle": "okehazama1560",
+        "name": "いま | 本と音楽も映画と/楽天NISA毒舌日記",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/341787498/profile_dadd73cea6f283e288437856571b4725.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346604131/rectangle_large_type_2_bda36cdfaa0452b3eaa19f89450a08cd.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "やってみた",
+        "ショートショート",
+        "シロクマ文芸部",
+        "デート",
+        "ホラーモキュメンタリー",
+        "モキュメンタリー",
+        "モキュメンタリーホラー",
+        "中腹",
+        "二又",
+        "展望台",
+        "星",
+        "星空",
+        "書いてみた",
+        "田舎",
+        "石碑",
+        "福井",
+        "福井県",
+        "若狭",
+        "若狭湾",
+        "記事で塗る日本地図",
+        "都市"
+      ],
+      "prefectures": [
+        "18"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-08T12:49:48Z",
+      "isMember": false
+    },
+    {
+      "key": "nea6354f35342",
+      "url": "https://note.com/sumino_komame/n/nea6354f35342",
+      "title": "江戸の地図で屋敷の門を探す",
+      "publishedAt": "2026-12-08T18:59:26+09:00",
+      "author": {
+        "handle": "sumino_komame",
+        "name": "すみのこまめ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/337988708/profile_7c7a2a286328b2c7a5443bcd7094d542.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346616543/rectangle_large_type_2_fe7c18265d5739aa3cae620ac810f6c3.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "古い地図",
+        "古地図",
+        "東京都",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-08T12:49:48Z",
+      "isMember": false
+    },
     {
       "key": "n495711950546",
       "url": "https://note.com/lovely_bonobo147/n/n495711950546",
@@ -5099,13 +5165,15 @@
     "nea0ddec19ff4": "2026-12-08T09:54:00Z",
     "n0cd048608c52": "2026-12-08T09:54:00Z",
     "n693b1cac78ab": "2026-12-08T09:54:00Z",
-    "nb23d75007743": "2026-12-08T09:54:00Z"
+    "nb23d75007743": "2026-12-08T09:54:00Z",
+    "n310e51450c5a": "2026-12-08T12:49:48Z",
+    "nea6354f35342": "2026-12-08T12:49:48Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 171,
-    "checkedArticles": 171,
+    "discoveredArticles": 173,
+    "checkedArticles": 173,
     "failedArticles": 0
   },
   "history": [
@@ -8696,11 +8764,63 @@
         "46": 5,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-08T12:49:48Z",
+      "counts": {
+        "01": 13,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 1,
+        "13": 18,
+        "14": 1,
+        "15": 8,
+        "16": 12,
+        "17": 1,
+        "18": 5,
+        "19": 3,
+        "20": 3,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 1,
+        "26": 8,
+        "27": 7,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 9,
+        "33": 6,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 4,
+        "41": 2,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 2,
+        "46": 5,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-08T09:54:01.613Z",
+    "checkedAt": "2026-12-08T12:49:49.327Z",
     "source": {
       "snapshotId": "45e45a31-e9d9-4bdf-b48d-813dc4100c97",
       "capturedAt": 1796681157488
