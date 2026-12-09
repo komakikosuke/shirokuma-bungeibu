@@ -1,8 +1,86 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-09T06:52:28Z",
+  "generatedAt": "2026-12-09T09:54:30Z",
   "articles": [
+    {
+      "key": "ne19d42769e19",
+      "url": "https://note.com/okehazama1560/n/ne19d42769e19",
+      "title": "フィクションのつもりで書いていたのに——。福井シリーズ全3記事まとめ",
+      "publishedAt": "2026-12-09T17:56:04+09:00",
+      "author": {
+        "handle": "okehazama1560",
+        "name": "いま | 本と音楽も映画と/楽天NISA毒舌日記",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/341787498/profile_dadd73cea6f283e288437856571b4725.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346995054/rectangle_large_type_2_bdf457170d33719efad9e7a38ca38012.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "AI",
+        "AIで広がった2026",
+        "note",
+        "まとめ",
+        "シロクマ文芸部",
+        "ホラー",
+        "ホラーモキュメンタリー",
+        "モキュメンタリー",
+        "モキュメンタリーホラー",
+        "大学",
+        "大学生",
+        "振り返りnote",
+        "毎日note",
+        "生成AI",
+        "福井",
+        "福井県",
+        "記事",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "18"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-09T09:54:30Z",
+      "isMember": false
+    },
+    {
+      "key": "nccfa26da0172",
+      "url": "https://note.com/fujiko_bimoji/n/nccfa26da0172",
+      "title": "都道府県シリーズ｜岩手｜チョコ南部の美味しさを広めたい",
+      "publishedAt": "2026-12-09T16:06:11+09:00",
+      "author": {
+        "handle": "fujiko_bimoji",
+        "name": "ふじこ｜美文字研究家",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/318050309/profile_8407b761d5217f1d8d7b699706bdb41f.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344991875/rectangle_large_type_2_279b31f7a8f8b8f269fea77a80218cfc.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "やってみた",
+        "ペン",
+        "ペン習字",
+        "ボールペン",
+        "万年筆",
+        "写真",
+        "南部せんべい",
+        "南部鉄器",
+        "大人の習い事",
+        "小岩井農場",
+        "岩手県",
+        "手書き",
+        "手書き文字",
+        "書写",
+        "朝活書写",
+        "毎日note",
+        "硬筆",
+        "美文字",
+        "記事で塗る日本地図",
+        "鉛筆"
+      ],
+      "prefectures": [
+        "03"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-09T09:54:30Z",
+      "isMember": false
+    },
     {
       "key": "n1d82f1b2d07c",
       "url": "https://note.com/nice_nerine137/n/n1d82f1b2d07c",
@@ -5356,13 +5434,15 @@
     "n1d82f1b2d07c": "2026-12-09T03:52:25Z",
     "n811f00f96581": "2026-12-09T03:52:25Z",
     "nfe954a1f75b5": "2026-12-09T03:52:25Z",
-    "n9803141578f4": "2026-12-09T03:52:25Z"
+    "n9803141578f4": "2026-12-09T03:52:25Z",
+    "ne19d42769e19": "2026-12-09T09:54:30Z",
+    "nccfa26da0172": "2026-12-09T09:54:30Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 179,
-    "checkedArticles": 179,
+    "discoveredArticles": 181,
+    "checkedArticles": 181,
     "failedArticles": 0
   },
   "history": [
@@ -9421,11 +9501,63 @@
         "46": 5,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-09T09:54:30Z",
+      "counts": {
+        "01": 14,
+        "02": 3,
+        "03": 5,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 1,
+        "13": 19,
+        "14": 1,
+        "15": 8,
+        "16": 12,
+        "17": 1,
+        "18": 6,
+        "19": 3,
+        "20": 3,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 1,
+        "26": 8,
+        "27": 8,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 11,
+        "33": 6,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 5,
+        "41": 2,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 2,
+        "46": 5,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-09T06:52:29.556Z",
+    "checkedAt": "2026-12-09T09:54:32.204Z",
     "source": {
       "snapshotId": "f25c4bc8-1fdd-472d-a709-ba9c8aa042c8",
       "capturedAt": 1796767613042
