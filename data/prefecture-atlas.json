@@ -1,8 +1,60 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-09T12:47:22Z",
+  "generatedAt": "2026-12-09T15:47:25Z",
   "articles": [
+    {
+      "key": "nb41c76840c77",
+      "url": "https://note.com/mimipo/n/nb41c76840c77",
+      "title": "合宿免許in出雲　第1位 刑事ドラマばりのミステリー？③",
+      "publishedAt": "2026-12-09T22:39:28+09:00",
+      "author": {
+        "handle": "mimipo",
+        "name": "Mimipo",
+        "avatarUrl": "https://assets.st-note.com/poc-image/manual/preset_user_image/production/i1bbf72cee783.jpg"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347207089/rectangle_large_type_2_4643b26c3a775efe664f00c3ae578c04.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ドライビングスクール",
+        "出雲",
+        "合宿免許",
+        "島根県",
+        "教習所",
+        "盗難",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-09T15:47:25Z",
+      "isMember": false
+    },
+    {
+      "key": "n140d75131a9a",
+      "url": "https://note.com/proper_hyena2422/n/n140d75131a9a",
+      "title": "十七番ゴンドラの赤い傘｜観覧車｜地図にない灯り",
+      "publishedAt": "2026-12-09T22:26:42+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347191032/rectangle_large_type_2_df740a5d6de4ba141eb5dd463286063a.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ミステリー",
+        "地図にない灯り",
+        "短編小説",
+        "神奈川県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "14"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-09T15:47:25Z",
+      "isMember": false
+    },
     {
       "key": "ne19d42769e19",
       "url": "https://note.com/okehazama1560/n/ne19d42769e19",
@@ -42,6 +94,32 @@
       "isMember": false
     },
     {
+      "key": "nf4287f5dc3bd",
+      "url": "https://note.com/kaoruhiko01kyoto/n/nf4287f5dc3bd",
+      "title": "【下鴨便り・1208】　ユーミンな1日、大阪フェスティバルホールは全館満席、",
+      "publishedAt": "2026-12-09T17:31:46+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346924005/rectangle_large_type_2_b0f4b827976ba9ad8931430e6a4eeabb.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "WormholeYumiAraI",
+        "京都人の日常",
+        "大阪フェスティバルホール",
+        "大阪府",
+        "時をかける少女",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-09T15:47:25Z",
+      "isMember": false
+    },
+    {
       "key": "nccfa26da0172",
       "url": "https://note.com/fujiko_bimoji/n/nccfa26da0172",
       "title": "都道府県シリーズ｜岩手｜チョコ南部の美味しさを広めたい",
@@ -54,6 +132,7 @@
       "imageUrl": "https://assets.st-note.com/production/uploads/images/344991875/rectangle_large_type_2_279b31f7a8f8b8f269fea77a80218cfc.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
         "やってみた",
+        "シロクマ文芸部",
         "ペン",
         "ペン習字",
         "ボールペン",
@@ -381,6 +460,32 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-08T06:56:14Z",
+      "isMember": false
+    },
+    {
+      "key": "n36b8e46cd078",
+      "url": "https://note.com/kaoruhiko01kyoto/n/n36b8e46cd078",
+      "title": "【京便り・1207】  60年ぶりの映画酔い、MOVIX三条にて、",
+      "publishedAt": "2026-12-08T11:43:41+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346430633/rectangle_large_type_2_7025ae172f956fc129a72ed08fd861ad.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "kyoto1000diary",
+        "ファン京都",
+        "京都の美味しいお店",
+        "京都人の日常",
+        "京都府",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-09T15:47:25Z",
       "isMember": false
     },
     {
@@ -718,6 +823,32 @@
       "isPaid": false,
       "firstCollectedAt": "2026-12-07T03:49:14Z",
       "isMember": true
+    },
+    {
+      "key": "n3ab8c755748e",
+      "url": "https://note.com/kaoruhiko01kyoto/n/n3ab8c755748e",
+      "title": "【下鴨便り・1206】　「雨の街を」、から「12月の雨」に、",
+      "publishedAt": "2026-12-07T09:19:43+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345577194/rectangle_large_type_2_65f62e1975a5f88f14c2ad976b9fe05a.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "12月の雨",
+        "kyoto1000diary",
+        "ファン京都",
+        "京都人の日常",
+        "京都府",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-09T15:47:25Z",
+      "isMember": false
     },
     {
       "key": "n926510b50efd",
@@ -1101,7 +1232,7 @@
     {
       "key": "n6f7368a3222a",
       "url": "https://note.com/kaoruhiko01kyoto/n/n6f7368a3222a",
-      "title": "【下鴨便り・1204】　ロームシアター京都にて、京響『ブリテン春の交響曲』、",
+      "title": "【京便り・1204】　ロームシアター京都にて、京響『ブリテン春の交響曲』、",
       "publishedAt": "2026-12-05T23:15:10+09:00",
       "author": {
         "handle": "kaoruhiko01kyoto",
@@ -5436,13 +5567,18 @@
     "nfe954a1f75b5": "2026-12-09T03:52:25Z",
     "n9803141578f4": "2026-12-09T03:52:25Z",
     "ne19d42769e19": "2026-12-09T09:54:30Z",
-    "nccfa26da0172": "2026-12-09T09:54:30Z"
+    "nccfa26da0172": "2026-12-09T09:54:30Z",
+    "nb41c76840c77": "2026-12-09T15:47:25Z",
+    "n140d75131a9a": "2026-12-09T15:47:25Z",
+    "nf4287f5dc3bd": "2026-12-09T15:47:25Z",
+    "n36b8e46cd078": "2026-12-09T15:47:25Z",
+    "n3ab8c755748e": "2026-12-09T15:47:25Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 182,
-    "checkedArticles": 182,
+    "discoveredArticles": 187,
+    "checkedArticles": 187,
     "failedArticles": 0
   },
   "history": [
@@ -9605,11 +9741,63 @@
         "46": 5,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-09T15:47:25Z",
+      "counts": {
+        "01": 14,
+        "02": 3,
+        "03": 5,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 1,
+        "13": 19,
+        "14": 2,
+        "15": 8,
+        "16": 12,
+        "17": 1,
+        "18": 6,
+        "19": 3,
+        "20": 3,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 1,
+        "26": 10,
+        "27": 9,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 12,
+        "33": 6,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 5,
+        "41": 2,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 2,
+        "46": 5,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-09T12:47:22.929Z",
+    "checkedAt": "2026-12-09T15:47:26.291Z",
     "source": {
       "snapshotId": "f25c4bc8-1fdd-472d-a709-ba9c8aa042c8",
       "capturedAt": 1796767613042
