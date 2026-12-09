@@ -65,6 +65,27 @@ class PublicData:
 
 
 class ReleaseTests(unittest.TestCase):
+    def test_exactly_21_releases_without_fetching_an_author_feed_or_article(self):
+        public = PublicData(listed=False)
+        result = sync.load_endroll_feed(RELEASE, public)
+        self.assertEqual(result['status'], 'released')
+        self.assertEqual(public.calls, [sync.ENDROLL_FEED,
+                                      'https://note.com/api/v1/magazines/m47893b257d5a'])
+
+    def test_december_8_all_146_works_are_released_on_thursday_without_an_announcement(self):
+        data = feed(146)
+        data['eventDate'] = '2026-12-08'
+        data['sourceWindow'] = {'since': '2026-12-08T19:00:00+09:00',
+                                'until': '2026-12-09T00:00:00+09:00'}
+        for row in data['works']:
+            row['publishedAt'] = '2026-12-08T20:00:00+09:00'
+        public = PublicData(data, listed=False)
+        result = sync.load_endroll_feed(datetime.fromisoformat('2026-12-10T03:00:00+09:00'), public)
+        self.assertEqual(result['status'], 'released')
+        self.assertEqual(result['releaseAt'], '2026-12-09T21:00:00+09:00')
+        self.assertEqual(len(result['works']), 146)
+        self.assertFalse(any('/creators/' in url or '/api/v3/notes/' in url for url in public.calls))
+
     def test_before_21_does_not_even_look_up_announcement(self):
         public = PublicData()
         result = sync.load_endroll_feed(datetime.fromisoformat('2026-11-18T20:59:59+09:00'), public)
@@ -72,61 +93,31 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(result['works'], {})
         self.assertEqual(public.calls, [sync.ENDROLL_FEED])
 
-    def test_21_without_public_article_still_waits(self):
+    def test_21_without_public_article_releases_works(self):
         result = sync.load_endroll_feed(NOW, PublicData(listed=False))
-        self.assertEqual(result['status'], 'waiting_for_public_announcement')
-        self.assertEqual(result['works'], {})
+        self.assertEqual(result['status'], 'released')
+        self.assertEqual(len(result['works']), 1)
 
-    def test_public_announcement_releases_all_113_works(self):
+    def test_time_trigger_releases_all_113_works(self):
         result = sync.load_endroll_feed(NOW, PublicData(feed(113)))
         self.assertEqual(result['status'], 'released')
         self.assertEqual(len(result['works']), 113)
-        self.assertEqual(result['announcement']['url'], 'https://note.com/komaki_kousuke/n/nnotice')
+        self.assertIsNone(result['announcement'])
+        self.assertEqual(result['releaseTrigger'], 'wednesday_21_jst')
         self.assertEqual(result['magazineUrl'], sync.ENDROLL_MAGAZINE)
 
     def test_jst_gate_is_correct_when_caller_uses_utc(self):
         result = sync.load_endroll_feed(datetime.fromisoformat('2026-11-18T12:00:00+00:00'), PublicData())
         self.assertEqual(result['status'], 'released')
 
-    def test_announcement_published_after_21_is_supported(self):
-        article = announcement()
-        article['publish_at'] = '2026-11-18T21:00:30+09:00'
-        self.assertEqual(sync.load_endroll_feed(NOW, PublicData(article=article))['status'], 'released')
-
-    def test_rejects_unpublished_unrelated_or_wrong_week_articles(self):
-        for changes in [
-                {'status': 'draft'}, {'is_reserved': True}, {'is_draft': True},
-                {'is_published': False}, {'is_limited': True}, {'price': 500},
-                {'user': {'urlname': 'someone_else'}}, {'key': 'nother'},
-                {'publish_at': '2026-11-18T20:59:59+09:00'},
-                {'publish_at': '2026-11-18T21:02:00+09:00'},
-                {'publish_at': '2026-11-11T21:00:00+09:00'},
-                {'body': '<p>エンドロールを公開しました</p>'},
-                {'body': '<a href="https://example.com/twenty-credits/">エンドロール</a>'},
-                {'body': '<a href="https://komakikosuke.github.io/shirokuma-bungeibu/twenty-credits-other/">見る</a>'}]:
-            with self.subTest(changes=changes):
-                article = dict(announcement(), **changes)
-                self.assertFalse(sync.announcement_matches(article, 'nnotice', RELEASE, NOW))
-
-    def test_next_day_article_does_not_unlock_previous_wednesday(self):
-        article = announcement()
-        article['publish_at'] = '2026-11-19T21:00:00+09:00'
-        later = datetime.fromisoformat('2026-11-19T21:01:00+09:00')
-        self.assertFalse(sync.announcement_matches(article, 'nnotice', RELEASE, later))
-
-    def test_exact_endroll_link_in_embedded_card_and_query_is_accepted(self):
-        article = announcement()
-        article['body'] = f'<div data-src="{sync.ENDROLL_PAGE}?from=note&amp;a=b#watch"></div>'
-        self.assertTrue(sync.announcement_matches(article, 'nnotice', RELEASE, NOW))
-
-    def test_new_week_cannot_reuse_last_weeks_announcement(self):
+    def test_new_week_releases_at_its_own_wednesday_21_without_an_article(self):
         data = feed()
         data['eventDate'] = '2026-11-24'
         data['sourceWindow'] = {'since': '2026-11-24T19:00:00+09:00',
                                 'until': '2026-11-25T00:00:00+09:00'}
         data['works'][0]['publishedAt'] = '2026-11-24T20:00:00+09:00'
         result = sync.load_endroll_feed(datetime.fromisoformat('2026-11-25T21:01:00+09:00'), PublicData(data))
-        self.assertEqual(result['status'], 'waiting_for_public_announcement')
+        self.assertEqual(result['status'], 'released')
 
     def test_stale_or_future_week_does_not_open_magazine(self):
         for at, status in [('2026-11-17T21:00:00+09:00', 'waiting_for_wednesday_21'),
@@ -300,7 +291,7 @@ class StateAndScheduleTests(unittest.TestCase):
         self.assertEqual(featured['pending'], [])
 
     def test_waiting_does_not_create_checkpoint_or_start_safari(self):
-        waiting = {'status': 'waiting_for_public_announcement', 'eventDate': '2026-11-17',
+        waiting = {'status': 'waiting_for_wednesday_21', 'eventDate': '2026-11-17',
                    'workCount': 113, 'works': {}}
         with patch.object(sync, 'load_endroll_feed', return_value=waiting), \
                 patch.object(sync.sys, 'platform', 'darwin'), patch.object(sync, 'applescript') as safari:
@@ -320,7 +311,8 @@ class StateAndScheduleTests(unittest.TestCase):
             self.assertEqual(process.call_count, 2)
         state = sync._load_state(sync.ENDROLL_STATE_FILE)
         self.assertEqual(state['added'], [work(1)['url']])
-        self.assertEqual(state['announcement']['url'], release['announcement']['url'])
+        self.assertIsNone(state['announcement'])
+        self.assertEqual(state['releaseTrigger'], 'wednesday_21_jst')
         with patch.object(sync.sys, 'platform', 'darwin'), patch.object(sync, 'applescript') as safari:
             sync.main(endroll_only=True)
             safari.assert_not_called()
@@ -509,7 +501,7 @@ class StateAndScheduleTests(unittest.TestCase):
         self.assertFalse(sync.reserve_addition_slot(start + timedelta(hours=1)))
 
     def test_existing_channels_share_the_same_50_article_hourly_capacity(self):
-        waiting = {'status': 'waiting_for_public_announcement', 'eventDate': '2026-11-17',
+        waiting = {'status': 'waiting_for_wednesday_21', 'eventDate': '2026-11-17',
                    'workCount': 117, 'works': {}}
         for _ in range(49):sync.reserve_addition_slot()
         works = {row['url']: row for row in feed(5)['works']}

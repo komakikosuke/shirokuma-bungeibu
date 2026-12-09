@@ -5,7 +5,7 @@ Requires macOS, Safari signed into the owner's note account, and Safari's
 Develop > Allow JavaScript from Apple Events option. No private note API used.
 Featured works keep the original baseline-on-first-run behavior. Writing-room
 works are backfilled (five per run) when that channel is initialized.
-End-roll works wait for Wednesday 21:00 JST AND the owner's public announcement.
+End-roll works wait only for Wednesday 21:00 JST; no announcement is required.
 They are added in batches of at most 50 per rolling hour, with public magazine
 reconciliation and persistent progress across runs and Mac restarts.
 
@@ -15,7 +15,6 @@ Cron trigger: 20 1,7,13,19 * * * (JST when macOS timezone is Asia/Tokyo).
 --check-endroll only reads public data; it never opens Safari or changes state.
 """
 import argparse
-import html
 import json
 import os
 from pathlib import Path
@@ -115,57 +114,6 @@ def validate_endroll(data):
     return event_date, release, works
 
 
-def announcement_matches(article, key, release, now):
-    """Check full public article data, not a title or truncated feed excerpt."""
-    if not isinstance(article, dict):
-        return False
-    published = timestamp(article.get('publish_at'))
-    user = article.get('user') or {}
-    if (article.get('key') != key or not isinstance(user, dict)
-            or user.get('urlname') != AUTHOR or article.get('status') != 'published'
-            or article.get('is_draft') is True or article.get('is_reserved') is True
-            or article.get('is_published') is False or article.get('is_limited') is True
-            or article.get('price', 0) != 0 or published is None
-            or not release <= published <= now
-            or published.astimezone(JST).date() != release.date()):
-        return False
-    body = html.unescape(str(article.get('body') or ''))
-    # Match the actual end-roll link, including a link card's data-src attribute.
-    links = re.findall(r'https?://[^\s<>"\x27]+', body)
-    has_endroll_link = any(
-        urllib.parse.urlsplit(link)._replace(query='', fragment='').geturl().rstrip('/')
-        == ENDROLL_PAGE.rstrip('/') for link in links)
-    text = re.sub(r'<[^>]*>', ' ', body)
-    return has_endroll_link and 'エンドロール' in str(article.get('name', '')) + text
-
-
-def find_announcement(release, now, fetch=public_json):
-    for page in range(1, 4):
-        payload = fetch(f'https://note.com/api/v2/creators/{AUTHOR}/contents?kind=note&page={page}')
-        block = payload.get('data') if isinstance(payload, dict) else None
-        if not isinstance(block, dict) or not isinstance(block.get('contents'), list):
-            raise RuntimeError('Unexpected public author feed; no additions')
-        notes = block['contents']
-        for note in notes:
-            if not isinstance(note, dict):
-                continue
-            published = timestamp(note.get('publishAt'))
-            key = note.get('key', '')
-            if (note.get('status') != 'published' or published is None
-                    or not release <= published <= now
-                    or published.astimezone(JST).date() != release.date()
-                    or not isinstance(key, str) or not re.fullmatch(r'n[A-Za-z0-9]+', key)):
-                continue
-            detail = fetch(f'https://note.com/api/v3/notes/{key}')
-            if announcement_matches(detail.get('data'), key, release, now):
-                return {'url': f'https://note.com/{AUTHOR}/n/{key}',
-                        'publishedAt': published.isoformat()}
-        # Pinned old notes may occur first, so do not stop at an old date.
-        if not notes or block.get('isLastPage') is True:
-            break
-    return None
-
-
 def load_endroll_feed(now=None, fetch=public_json):
     now = now or datetime.now(JST)
     if now.tzinfo is None:
@@ -173,21 +121,18 @@ def load_endroll_feed(now=None, fetch=public_json):
     event_date, release, works = validate_endroll(fetch(ENDROLL_FEED))
     result = {'eventDate': event_date, 'releaseAt': release.isoformat(),
               'workCount': len(works), 'magazineUrl': ENDROLL_MAGAZINE,
-              'announcement': None, 'works': {}}
+              'releaseTrigger': 'wednesday_21_jst', 'announcement': None, 'works': {}}
     if now < release:
         return dict(result, status='waiting_for_wednesday_21')
     if now >= release + timedelta(days=7):
         return dict(result, status='stale_endroll')
-    announcement = find_announcement(release, now, fetch)
-    if announcement is None:
-        return dict(result, status='waiting_for_public_announcement')
     magazine = fetch('https://note.com/api/v1/magazines/m47893b257d5a').get('data')
     if (not isinstance(magazine, dict) or magazine.get('key') != 'm47893b257d5a'
             or magazine.get('name') != ENDROLL_TARGET or magazine.get('status') != 'public'
             or magazine.get('magazine_url') != ENDROLL_MAGAZINE
             or (magazine.get('user') or {}).get('urlname') != AUTHOR):
         raise RuntimeError('End-roll magazine identity or name changed; no additions')
-    return dict(result, status='released', announcement=announcement, works=works)
+    return dict(result, status='released', works=works)
 
 
 def load_endroll_magazine_keys(fetch=public_json):
@@ -565,7 +510,7 @@ def prepare_channels(endroll_only=False):
                                        max_per_run=MAX_ADDITIONS_PER_HOUR)
             reconcile_endroll(channel, load_endroll_magazine_keys())
             channel['state'].update(eventDate=release['eventDate'], releaseAt=release['releaseAt'],
-                                    announcement=release['announcement'])
+                                    releaseTrigger='wednesday_21_jst', announcement=None)
             save_state(channel['state'], ENDROLL_STATE_FILE)
             channels.append(channel)
     except Exception as error:
