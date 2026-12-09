@@ -1,8 +1,102 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-09T00:49:23Z",
+  "generatedAt": "2026-12-09T03:52:25Z",
   "articles": [
+    {
+      "key": "n1d82f1b2d07c",
+      "url": "https://note.com/nice_nerine137/n/n1d82f1b2d07c",
+      "title": "【映画『VIVANT』ロケ地】子どもの頃は怖かった、畳ヶ浦のトンネル│記事で塗る日本地図・島根県・浜田市",
+      "publishedAt": "2026-12-09T12:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346874725/rectangle_large_type_2_3a30547e6ece28b0c0bbd70cf2792c77.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "VIVANT",
+        "とむとむの内省日記",
+        "島根県",
+        "映画ロケ地",
+        "浜田市",
+        "石見畳ヶ浦",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-09T03:52:25Z",
+      "isMember": false
+    },
+    {
+      "key": "n811f00f96581",
+      "url": "https://note.com/dreamy_murre1782/n/n811f00f96581",
+      "title": "ブラタモリ大阪ベイエリア、住吉大社の前の海はなぜ8.3km先に？",
+      "publishedAt": "2026-12-09T11:25:40+09:00",
+      "author": {
+        "handle": "dreamy_murre1782",
+        "name": "東雲 ハカル",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/345794430/profile_c24b9b264ae9aa6dceac6c2f06aee337.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346925332/rectangle_large_type_2_3b2ae944fced2522f48e60b971f74ba6.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "タモリ",
+        "ブラタモリ",
+        "住吉大社",
+        "地理",
+        "埋め立て",
+        "夢洲",
+        "大屋根リング",
+        "大阪",
+        "大阪ベイエリア",
+        "大阪市",
+        "大阪府",
+        "大阪旅行",
+        "天保山",
+        "神社巡り",
+        "衛星画像",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-09T03:52:25Z",
+      "isMember": false
+    },
+    {
+      "key": "nfe954a1f75b5",
+      "url": "https://note.com/yawaraka_note/n/nfe954a1f75b5",
+      "title": "渋谷で、ハチ公だけ顔を上げていた　│記事で塗る日本地図　#はじめてのnote",
+      "publishedAt": "2026-12-09T10:00:00+09:00",
+      "author": {
+        "handle": "yawaraka_note",
+        "name": "やわらかさん",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/314119727/profile_258967893ac810b4edd88a97db73d716.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346778012/rectangle_large_type_2_bcab4ea2c365744ebcb82063f495790e.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "コメディ",
+        "ショートショート",
+        "シロクマ文芸部",
+        "ハチ公",
+        "三人",
+        "家族",
+        "掌編小説",
+        "東京都",
+        "渋谷",
+        "渋谷駅",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-09T03:52:25Z",
+      "isMember": true
+    },
     {
       "key": "n2a982152b860",
       "url": "https://note.com/mimipo/n/n2a982152b860",
@@ -2718,6 +2812,42 @@
       "isMember": false
     },
     {
+      "key": "n9803141578f4",
+      "url": "https://note.com/dreamy_murre1782/n/n9803141578f4",
+      "title": "釧路川はなぜ一部を曲げ直した？縮めた45.7kmはマラソン超え",
+      "publishedAt": "2026-12-02T11:15:28+09:00",
+      "author": {
+        "handle": "dreamy_murre1782",
+        "name": "東雲 ハカル",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/345794430/profile_c24b9b264ae9aa6dceac6c2f06aee337.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346930809/rectangle_large_type_2_e6b18fbac9a7e6c1ef6e4bb0dd3a8375.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "SL冬の湿原号",
+        "ハンノキ林",
+        "北海道",
+        "北海道旅行",
+        "地形",
+        "地理",
+        "標茶町",
+        "河川環境",
+        "空中写真",
+        "細岡展望台",
+        "自然再生",
+        "衛星画像",
+        "記事で塗る日本地図",
+        "釧路",
+        "釧路川",
+        "釧路湿原"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-09T03:52:25Z",
+      "isMember": false
+    },
+    {
       "key": "n0e61c7ff77e3",
       "url": "https://note.com/serene_tiger5389/n/n0e61c7ff77e3",
       "title": "大阪･北新地の蜆楽通り | 記事で塗る日本地図",
@@ -5222,13 +5352,17 @@
     "n310e51450c5a": "2026-12-08T12:49:48Z",
     "nea6354f35342": "2026-12-08T12:49:48Z",
     "n2a982152b860": "2026-12-08T15:51:03Z",
-    "n10621222dd05": "2026-12-08T15:51:03Z"
+    "n10621222dd05": "2026-12-08T15:51:03Z",
+    "n1d82f1b2d07c": "2026-12-09T03:52:25Z",
+    "n811f00f96581": "2026-12-09T03:52:25Z",
+    "nfe954a1f75b5": "2026-12-09T03:52:25Z",
+    "n9803141578f4": "2026-12-09T03:52:25Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 151,
-    "checkedArticles": 175,
+    "discoveredArticles": 179,
+    "checkedArticles": 179,
     "failedArticles": 0
   },
   "history": [
@@ -9079,11 +9213,63 @@
         "46": 5,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-09T03:52:25Z",
+      "counts": {
+        "01": 14,
+        "02": 3,
+        "03": 4,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 1,
+        "13": 19,
+        "14": 1,
+        "15": 8,
+        "16": 12,
+        "17": 1,
+        "18": 5,
+        "19": 3,
+        "20": 3,
+        "21": 1,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 1,
+        "26": 8,
+        "27": 8,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 11,
+        "33": 6,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 5,
+        "41": 2,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 2,
+        "46": 5,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-09T00:49:24.602Z",
+    "checkedAt": "2026-12-09T03:52:26.755Z",
     "source": {
       "snapshotId": "f25c4bc8-1fdd-472d-a709-ba9c8aa042c8",
       "capturedAt": 1796767613042
