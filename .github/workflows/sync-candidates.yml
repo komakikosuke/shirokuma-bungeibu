@@ -26,10 +26,10 @@ on:
       - "tests/test_first_comment_collector.mjs"
       - ".github/workflows/sync-candidates.yml"
   schedule:
-    # Checks persisted state every five minutes. Normal note collection remains
+    # Checks persisted state every thirty minutes. Normal note collection remains
     # JST 00:30 / 06:30 / 12:30 / 18:30. Other ticks make zero note requests
     # unless continuing a saved batch or resuming an expired 30-minute pause.
-    - cron: "*/5 * * * *"
+    - cron: "*/30 * * * *"
 
 permissions:
   contents: write
