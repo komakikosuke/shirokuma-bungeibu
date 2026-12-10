@@ -1,8 +1,156 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-10T06:51:50Z",
+  "generatedAt": "2026-12-10T09:54:37Z",
   "articles": [
+    {
+      "key": "na83aace9ec7b",
+      "url": "https://note.com/nokori49/n/na83aace9ec7b",
+      "title": "庄川峡、翠雨から翡翠へ",
+      "publishedAt": "2026-12-10T18:48:33+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347575120/rectangle_large_type_2_2357abaa802cabd32d2e8c5de84d40d2.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "二毛猫",
+        "五箇山",
+        "人々の暮らし",
+        "富山県",
+        "庄川峡",
+        "日本の風景",
+        "白川郷",
+        "砺波平野",
+        "翠雨",
+        "翡翠",
+        "自然と人間",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "16"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-10T09:54:37Z",
+      "isMember": false
+    },
+    {
+      "key": "ne826aa7f1c87",
+      "url": "https://note.com/riyuh_8848/n/ne826aa7f1c87",
+      "title": "【SF掌編】形づくるもの⌇ シロクマ文芸部（記事で塗る日本地図）",
+      "publishedAt": "2026-12-10T18:30:48+09:00",
+      "author": {
+        "handle": "riyuh_8848",
+        "name": "りゆう⌇不運だけど不幸じゃない",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/324274509/profile_edf6280beff90c1781dd33bdcc954e4a.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347520323/rectangle_large_type_2_1ca5cdbb8077aeb2f3462ca15e70e473.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "JAXA筑波宇宙センター",
+        "KEK",
+        "SF小説が好き",
+        "シロクマ文芸部",
+        "干し芋",
+        "慢性骨髄性白血病",
+        "科学",
+        "茨城",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "08"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-10T09:54:37Z",
+      "isMember": false
+    },
+    {
+      "key": "nc4936c42a583",
+      "url": "https://note.com/nokori49/n/nc4936c42a583",
+      "title": "怖さと歩く",
+      "publishedAt": "2026-12-10T18:27:48+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347567042/rectangle_large_type_2_8353341fb88e1b51dd97f263da0f1932.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "カニのタテバイ",
+        "カニのヨコバイ",
+        "二毛猫",
+        "剱岳",
+        "富山県",
+        "山登り",
+        "恐怖との向き合い方",
+        "挑戦",
+        "登山",
+        "記事で塗る日本地図",
+        "達成感"
+      ],
+      "prefectures": [
+        "16"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-10T09:54:37Z",
+      "isMember": false
+    },
+    {
+      "key": "n7362ad76826f",
+      "url": "https://note.com/nokori49/n/n7362ad76826f",
+      "title": "ホタルイカの邂逅",
+      "publishedAt": "2026-12-10T18:05:52+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347557920/rectangle_large_type_2_a473f6bdbfa0d44f81d539aab9cd383c.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ホタルイカ",
+        "二毛猫",
+        "別れ",
+        "喪失",
+        "大切な人",
+        "富山県",
+        "春",
+        "海",
+        "短編小説",
+        "記事で塗る日本地図",
+        "記憶"
+      ],
+      "prefectures": [
+        "16"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-10T09:54:37Z",
+      "isMember": false
+    },
+    {
+      "key": "nd053e0c4889d",
+      "url": "https://note.com/kaoruhiko01kyoto/n/nd053e0c4889d",
+      "title": "【下鴨便り・1206】　昨日の自分は他人、piece of my wish、",
+      "publishedAt": "2026-12-10T16:36:09+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345695311/rectangle_large_type_2_48ac774318edf9bfb1244531b4c8ef78.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "kyoto1000diary",
+        "ファン京都",
+        "京都人の日常",
+        "京都府",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-10T09:54:37Z",
+      "isMember": false
+    },
     {
       "key": "n9c7a8f06c615",
       "url": "https://note.com/okehazama1560/n/n9c7a8f06c615",
@@ -405,6 +553,32 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-09T03:52:25Z",
+      "isMember": false
+    },
+    {
+      "key": "nb0efbf701c70",
+      "url": "https://note.com/horami777/n/nb0efbf701c70",
+      "title": "若者向けのイベントへ",
+      "publishedAt": "2026-12-09T11:20:44+09:00",
+      "author": {
+        "handle": "horami777",
+        "name": "ほらみ｜気ままに気楽に気まぐれに…",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/345945327/profile_028dd2425919a5cf83883eb59a6be9ae.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346462774/rectangle_large_type_2_d7646dd85e856c77038e4fbc38716fef.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代主婦",
+        "50代主婦の日常",
+        "イベント",
+        "中田敦彦講演会",
+        "愛知県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "23"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-10T09:54:37Z",
       "isMember": false
     },
     {
@@ -5935,11 +6109,9 @@
         "楽天eNAVI",
         "楽天カード",
         "楽天ポイント",
-        "秋田県",
         "記事で塗る日本地図"
       ],
       "prefectures": [
-        "05",
         "12"
       ],
       "isPaid": false,
@@ -6178,13 +6350,19 @@
     "n68547b53b50d": "2026-12-10T06:51:50Z",
     "n19b2f1f43fb1": "2026-12-10T06:51:50Z",
     "n0316d447d36c": "2026-12-10T06:51:50Z",
-    "n97c99f9bef9c": "2026-12-10T06:51:50Z"
+    "n97c99f9bef9c": "2026-12-10T06:51:50Z",
+    "na83aace9ec7b": "2026-12-10T09:54:37Z",
+    "ne826aa7f1c87": "2026-12-10T09:54:37Z",
+    "nc4936c42a583": "2026-12-10T09:54:37Z",
+    "n7362ad76826f": "2026-12-10T09:54:37Z",
+    "nd053e0c4889d": "2026-12-10T09:54:37Z",
+    "nb0efbf701c70": "2026-12-10T09:54:37Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 5,
-    "discoveredArticles": 204,
-    "checkedArticles": 204,
+    "discoveredArticles": 210,
+    "checkedArticles": 210,
     "failedArticles": 0
   },
   "history": [
@@ -10659,11 +10837,63 @@
         "46": 5,
         "47": 3
       }
+    },
+    {
+      "at": "2026-12-10T09:54:37Z",
+      "counts": {
+        "01": 14,
+        "02": 3,
+        "03": 5,
+        "04": 3,
+        "05": 6,
+        "06": 6,
+        "07": 2,
+        "08": 2,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 4,
+        "13": 20,
+        "14": 2,
+        "15": 8,
+        "16": 15,
+        "17": 1,
+        "18": 7,
+        "19": 4,
+        "20": 3,
+        "21": 2,
+        "22": 3,
+        "23": 5,
+        "24": 1,
+        "25": 1,
+        "26": 13,
+        "27": 9,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 12,
+        "33": 6,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 8,
+        "41": 2,
+        "42": 3,
+        "43": 7,
+        "44": 2,
+        "45": 2,
+        "46": 5,
+        "47": 3
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-10T06:51:51.308Z",
+    "checkedAt": "2026-12-10T09:54:38.619Z",
     "source": {
       "snapshotId": "fa4c4f22-0cf9-4177-8bfb-92f480c29a8e",
       "capturedAt": 1796854071303
