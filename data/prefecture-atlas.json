@@ -1,38 +1,115 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-10T09:54:37Z",
+  "generatedAt": "2026-12-10T12:51:03Z",
   "articles": [
     {
-      "key": "na83aace9ec7b",
-      "url": "https://note.com/nokori49/n/na83aace9ec7b",
-      "title": "庄川峡、翠雨から翡翠へ",
-      "publishedAt": "2026-12-10T18:48:33+09:00",
+      "key": "n2de5852eb17c",
+      "url": "https://note.com/yawaraka_note/n/n2de5852eb17c",
+      "title": "静岡、車は速い。ライオンは近い。｜記事で塗る日本地図　#はじめてのnote",
+      "publishedAt": "2026-12-10T21:40:10+09:00",
       "author": {
-        "handle": "nokori49",
-        "name": "二毛猫",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "handle": "yawaraka_note",
+        "name": "やわらかさん",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/314119727/profile_258967893ac810b4edd88a97db73d716.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/347575120/rectangle_large_type_2_2357abaa802cabd32d2e8c5de84d40d2.png?fit=bounds&quality=85&width=1280",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347664178/rectangle_large_type_2_22c87ddf1ee4c9daae3d4333a28331d4.png?fit=bounds&quality=85&width=1280",
       "tags": [
-        "二毛猫",
-        "五箇山",
-        "人々の暮らし",
-        "富山県",
-        "庄川峡",
-        "日本の風景",
-        "白川郷",
-        "砺波平野",
-        "翠雨",
-        "翡翠",
-        "自然と人間",
+        "はじめてのnote",
+        "サファリパーク",
+        "ショートショート",
+        "シロクマ文芸部",
+        "スピードウェイ",
+        "家族旅行",
+        "富士サファリパーク",
+        "富士スピードウェイ",
+        "富士山",
+        "記事で塗る日本地図",
+        "静岡県"
+      ],
+      "prefectures": [
+        "22"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-10T12:51:03Z",
+      "isMember": true
+    },
+    {
+      "key": "n34d5f7e99e70",
+      "url": "https://note.com/yawaraka_note/n/n34d5f7e99e70",
+      "title": "横浜中華街で、父の一口は信用できない｜記事で塗る日本地図　#はじめてのnote",
+      "publishedAt": "2026-12-10T21:36:38+09:00",
+      "author": {
+        "handle": "yawaraka_note",
+        "name": "やわらかさん",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/314119727/profile_258967893ac810b4edd88a97db73d716.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347662341/rectangle_large_type_2_e929faae7df670a382c45edcf844f174.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ショートショート",
+        "シロクマ文芸部",
+        "家族の思い出",
+        "横浜",
+        "横浜中華街",
+        "神奈川県",
+        "記事で塗る日本地図",
+        "食べ歩き"
+      ],
+      "prefectures": [
+        "14"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-10T12:51:03Z",
+      "isMember": true
+    },
+    {
+      "key": "nf16beb21edf7",
+      "url": "https://note.com/net_of_star_sign/n/nf16beb21edf7",
+      "title": "会津しくじりの歴史　～全２０敗～",
+      "publishedAt": "2026-12-10T20:23:32+09:00",
+      "author": {
+        "handle": "net_of_star_sign",
+        "name": "Masatoshi Muto",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/292043792/profile_e43c573efae151a8f0de0f52f1ec26a8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347615691/rectangle_large_type_2_bb24ddf297ea4055181628c72282828d.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "しくじり",
+        "歴史",
+        "福島県",
         "記事で塗る日本地図"
       ],
       "prefectures": [
-        "16"
+        "07"
       ],
       "isPaid": false,
-      "firstCollectedAt": "2026-12-10T09:54:37Z",
+      "firstCollectedAt": "2026-12-10T12:51:03Z",
+      "isMember": true
+    },
+    {
+      "key": "n603cf9333763",
+      "url": "https://note.com/royal_otter2922/n/n603cf9333763",
+      "title": "宮城に雪はいつ降るのか",
+      "publishedAt": "2026-12-10T20:12:03+09:00",
+      "author": {
+        "handle": "royal_otter2922",
+        "name": "nEkoto_DekaINU",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/344948464/profile_7f0354ce3918c7bf88ddf6388b58ce26.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347601041/rectangle_large_type_2_c72bb750070b7c3e4b9e6bcca8b02a2d.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "冬",
+        "宮城",
+        "日常エッセイ",
+        "東北",
+        "記事で塗る日本地図",
+        "雪"
+      ],
+      "prefectures": [
+        "04"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-10T12:51:03Z",
       "isMember": false
     },
     {
@@ -129,7 +206,7 @@
     {
       "key": "nd053e0c4889d",
       "url": "https://note.com/kaoruhiko01kyoto/n/nd053e0c4889d",
-      "title": "【下鴨便り・1206】　昨日の自分は他人、piece of my wish、",
+      "title": "【私流京の散歩道・1206】　昨日の自分は他人、piece of my wish、",
       "publishedAt": "2026-12-10T16:36:09+09:00",
       "author": {
         "handle": "kaoruhiko01kyoto",
@@ -6356,13 +6433,17 @@
     "nc4936c42a583": "2026-12-10T09:54:37Z",
     "n7362ad76826f": "2026-12-10T09:54:37Z",
     "nd053e0c4889d": "2026-12-10T09:54:37Z",
-    "nb0efbf701c70": "2026-12-10T09:54:37Z"
+    "nb0efbf701c70": "2026-12-10T09:54:37Z",
+    "n2de5852eb17c": "2026-12-10T12:51:03Z",
+    "n34d5f7e99e70": "2026-12-10T12:51:03Z",
+    "nf16beb21edf7": "2026-12-10T12:51:03Z",
+    "n603cf9333763": "2026-12-10T12:51:03Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 5,
-    "discoveredArticles": 210,
-    "checkedArticles": 210,
+    "discoveredArticles": 213,
+    "checkedArticles": 214,
     "failedArticles": 0
   },
   "history": [
@@ -10889,11 +10970,63 @@
         "46": 5,
         "47": 3
       }
+    },
+    {
+      "at": "2026-12-10T12:51:03Z",
+      "counts": {
+        "01": 14,
+        "02": 3,
+        "03": 5,
+        "04": 4,
+        "05": 6,
+        "06": 6,
+        "07": 3,
+        "08": 2,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 4,
+        "13": 20,
+        "14": 3,
+        "15": 8,
+        "16": 14,
+        "17": 1,
+        "18": 7,
+        "19": 4,
+        "20": 3,
+        "21": 2,
+        "22": 4,
+        "23": 5,
+        "24": 1,
+        "25": 1,
+        "26": 13,
+        "27": 9,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 12,
+        "33": 6,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 8,
+        "41": 2,
+        "42": 3,
+        "43": 7,
+        "44": 2,
+        "45": 2,
+        "46": 5,
+        "47": 3
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-10T09:54:38.619Z",
+    "checkedAt": "2026-12-10T12:51:04.727Z",
     "source": {
       "snapshotId": "fa4c4f22-0cf9-4177-8bfb-92f480c29a8e",
       "capturedAt": 1796854071303
