@@ -1,8 +1,62 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-09T21:55:38Z",
+  "generatedAt": "2026-12-10T00:55:11Z",
   "articles": [
+    {
+      "key": "n7b3237b6c1db",
+      "url": "https://note.com/kms_ytm/n/n7b3237b6c1db",
+      "title": "〔140字小説〕推し活の思い出",
+      "publishedAt": "2026-12-10T07:23:48+09:00",
+      "author": {
+        "handle": "kms_ytm",
+        "name": "ゆてみ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/341057990/profile_ae3598d5a8e4995fd669f8f519a5ab97.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347312828/rectangle_large_type_2_a8e73c09a9a013c89b50982e54b21d64.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "140字小説",
+        "福岡県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "40"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-10T00:55:11Z",
+      "isMember": false
+    },
+    {
+      "key": "naf0639f66229",
+      "url": "https://note.com/meina3/n/naf0639f66229",
+      "title": "秋から春まで咲く・京都の御池桜と周辺のお薦め観光場所  #記事で塗る日本地図　#シロクマ文芸部",
+      "publishedAt": "2026-12-10T07:03:41+09:00",
+      "author": {
+        "handle": "meina3",
+        "name": "meina",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/271275833/profile_29f05b0f3d23d55ee0c6cf13393feca8.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346975963/rectangle_large_type_2_324ba7d92c346e8ea2c12d783833181e.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "コンデジ写真",
+        "シロクマ文芸部",
+        "京都万華鏡ミュージアム",
+        "京都府",
+        "京都文化博物館",
+        "京都漫画ミュージアム",
+        "写真",
+        "御池桜",
+        "新風館",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-10T00:55:11Z",
+      "isMember": false
+    },
     {
       "key": "nb41c76840c77",
       "url": "https://note.com/mimipo/n/nb41c76840c77",
@@ -1514,6 +1568,33 @@
       "isPaid": false,
       "firstCollectedAt": "2026-12-05T06:55:15Z",
       "isMember": true
+    },
+    {
+      "key": "nbd0d7b7dee44",
+      "url": "https://note.com/sakura_saku51/n/nbd0d7b7dee44",
+      "title": "帰り道のイルミネーション【掌編】",
+      "publishedAt": "2026-12-05T14:23:12+09:00",
+      "author": {
+        "handle": "sakura_saku51",
+        "name": "佐倉朔（さくらさく）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/344763630/profile_28c2e106d17660475ffa6cd14e12142e.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345028734/rectangle_large_type_2_a6d38a3d92650635fc7bd95f7c24c299.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "岐阜県",
+        "帰り道のイルミネーション",
+        "拝啓文芸部",
+        "掌編",
+        "短編",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "21"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-10T00:55:11Z",
+      "isMember": false
     },
     {
       "key": "n875249a3e422",
@@ -5572,13 +5653,16 @@
     "n140d75131a9a": "2026-12-09T15:47:25Z",
     "nf4287f5dc3bd": "2026-12-09T15:47:25Z",
     "n36b8e46cd078": "2026-12-09T15:47:25Z",
-    "n3ab8c755748e": "2026-12-09T15:47:25Z"
+    "n3ab8c755748e": "2026-12-09T15:47:25Z",
+    "n7b3237b6c1db": "2026-12-10T00:55:11Z",
+    "naf0639f66229": "2026-12-10T00:55:11Z",
+    "nbd0d7b7dee44": "2026-12-10T00:55:11Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 4,
-    "discoveredArticles": 187,
-    "checkedArticles": 187,
+    "discoveredArticles": 190,
+    "checkedArticles": 190,
     "failedArticles": 0
   },
   "history": [
@@ -9897,14 +9981,66 @@
         "46": 5,
         "47": 2
       }
+    },
+    {
+      "at": "2026-12-10T00:55:11Z",
+      "counts": {
+        "01": 14,
+        "02": 3,
+        "03": 5,
+        "04": 3,
+        "05": 2,
+        "06": 5,
+        "07": 2,
+        "08": 1,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 1,
+        "13": 19,
+        "14": 2,
+        "15": 8,
+        "16": 12,
+        "17": 1,
+        "18": 6,
+        "19": 3,
+        "20": 3,
+        "21": 2,
+        "22": 3,
+        "23": 4,
+        "24": 1,
+        "25": 1,
+        "26": 11,
+        "27": 9,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 12,
+        "33": 6,
+        "34": 8,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 0,
+        "39": 3,
+        "40": 6,
+        "41": 2,
+        "42": 3,
+        "43": 5,
+        "44": 2,
+        "45": 2,
+        "46": 5,
+        "47": 2
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-09T21:55:39.657Z",
+    "checkedAt": "2026-12-10T00:55:12.893Z",
     "source": {
-      "snapshotId": "f25c4bc8-1fdd-472d-a709-ba9c8aa042c8",
-      "capturedAt": 1796767613042
+      "snapshotId": "fa4c4f22-0cf9-4177-8bfb-92f480c29a8e",
+      "capturedAt": 1796854071303
     }
   }
 }
