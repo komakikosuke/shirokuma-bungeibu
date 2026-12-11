@@ -1,8 +1,151 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-10T21:47:14Z",
+  "generatedAt": "2026-12-11T00:52:22Z",
   "articles": [
+    {
+      "key": "ncee16e720d06",
+      "url": "https://note.com/tsuyoshiisd/n/ncee16e720d06",
+      "title": "長崎の青と、青だけの塗装屋 by PAINT BLUE GANG",
+      "publishedAt": "2026-12-11T08:32:25+09:00",
+      "author": {
+        "handle": "tsuyoshiisd",
+        "name": "PBG",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347827517/rectangle_large_type_2_3f75b16919bb1e15971453e16588d69b.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "創作",
+        "小説",
+        "旅",
+        "短編小説",
+        "記事で塗る日本地図",
+        "長崎県"
+      ],
+      "prefectures": [
+        "42"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T00:52:22Z",
+      "isMember": false
+    },
+    {
+      "key": "n0da44bc22dae",
+      "url": "https://note.com/keen_whale7458/n/n0da44bc22dae",
+      "title": "徳島、長寿な鯉について｜記事で塗る日本地図",
+      "publishedAt": "2026-12-11T07:23:06+09:00",
+      "author": {
+        "handle": "keen_whale7458",
+        "name": "字余ハスト",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/287239079/profile_9de057161faad8f52b60784bc2742166.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347547148/rectangle_large_type_2_c92f423f8aefb61e4510978049b0ba59.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "シロクマ文芸部",
+        "徳島県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "36"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T00:52:22Z",
+      "isMember": false
+    },
+    {
+      "key": "n78d23e12ed7c",
+      "url": "https://note.com/okehazama1560/n/n78d23e12ed7c",
+      "title": "福井にまつわる記録 —— 延命する遊園地",
+      "publishedAt": "2026-12-11T07:17:07+09:00",
+      "author": {
+        "handle": "okehazama1560",
+        "name": "いま | 本と音楽も映画と/楽天NISA毒舌日記",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/341787498/profile_dadd73cea6f283e288437856571b4725.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347492276/rectangle_large_type_2_647c1f7eba7b87b59121c92456430c1e.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "やってみた",
+        "コース",
+        "ショートショート",
+        "シロクマ文芸部",
+        "セグウェイ",
+        "タイヤ",
+        "ホラーモキュメンタリー",
+        "モキュメンタリー",
+        "モキュメンタリーホラー",
+        "体験",
+        "創作怪談",
+        "実話ベース",
+        "小説",
+        "建物",
+        "怪談",
+        "書いてみた",
+        "福井",
+        "福井県",
+        "記事で塗る日本地図",
+        "轍",
+        "遊園地"
+      ],
+      "prefectures": [
+        "18"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T00:52:22Z",
+      "isMember": false
+    },
+    {
+      "key": "n78b2bf8decc0",
+      "url": "https://note.com/joyous_viola374/n/n78b2bf8decc0",
+      "title": "【記事で塗る都道府県】忍者と赤福とジェットコースター",
+      "publishedAt": "2026-12-11T06:55:10+09:00",
+      "author": {
+        "handle": "joyous_viola374",
+        "name": "木野山キノ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/119890912/profile_5d9eb1bebd063f355476bbf95d5aab22.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347327522/rectangle_large_type_2_1eb9f2eecd49ad92c997db2b62c9a59e.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ジェットコースター",
+        "三重県",
+        "記事で塗る日本地図",
+        "遊園地"
+      ],
+      "prefectures": [
+        "24"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T00:52:22Z",
+      "isMember": false
+    },
+    {
+      "key": "n735911f760e7",
+      "url": "https://note.com/tsuyoshiisd/n/n735911f760e7",
+      "title": "薩摩切子の青と、青だけの塗装屋 by PAINT BLUE GANG",
+      "publishedAt": "2026-12-11T06:55:10+09:00",
+      "author": {
+        "handle": "tsuyoshiisd",
+        "name": "PBG",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347795029/rectangle_large_type_2_df3b4fe4c002a601e951415de6a7e876.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "創作",
+        "小説",
+        "旅",
+        "短編小説",
+        "記事で塗る日本地図",
+        "鹿児島県"
+      ],
+      "prefectures": [
+        "46"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T00:52:22Z",
+      "isMember": false
+    },
     {
       "key": "n98da210302a1",
       "url": "https://note.com/serene_tiger5389/n/n98da210302a1",
@@ -6490,13 +6633,18 @@
     "nf16beb21edf7": "2026-12-10T12:51:03Z",
     "n603cf9333763": "2026-12-10T12:51:03Z",
     "n72bba3a9e3fc": "2026-12-10T15:55:24Z",
-    "n98da210302a1": "2026-12-10T21:47:14Z"
+    "n98da210302a1": "2026-12-10T21:47:14Z",
+    "ncee16e720d06": "2026-12-11T00:52:22Z",
+    "n0da44bc22dae": "2026-12-11T00:52:22Z",
+    "n78d23e12ed7c": "2026-12-11T00:52:22Z",
+    "n735911f760e7": "2026-12-11T00:52:22Z",
+    "n78b2bf8decc0": "2026-12-11T00:52:22Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 5,
-    "discoveredArticles": 216,
-    "checkedArticles": 216,
+    "discoveredArticles": 221,
+    "checkedArticles": 221,
     "failedArticles": 0
   },
   "history": [
@@ -11231,14 +11379,66 @@
         "46": 5,
         "47": 3
       }
+    },
+    {
+      "at": "2026-12-11T00:52:22Z",
+      "counts": {
+        "01": 14,
+        "02": 3,
+        "03": 5,
+        "04": 4,
+        "05": 6,
+        "06": 6,
+        "07": 3,
+        "08": 2,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 4,
+        "13": 20,
+        "14": 3,
+        "15": 8,
+        "16": 14,
+        "17": 1,
+        "18": 8,
+        "19": 4,
+        "20": 3,
+        "21": 2,
+        "22": 4,
+        "23": 5,
+        "24": 2,
+        "25": 1,
+        "26": 14,
+        "27": 9,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 1,
+        "32": 12,
+        "33": 6,
+        "34": 9,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 8,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 2,
+        "45": 2,
+        "46": 6,
+        "47": 3
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-10T21:47:15.064Z",
+    "checkedAt": "2026-12-11T00:52:23.445Z",
     "source": {
-      "snapshotId": "fa4c4f22-0cf9-4177-8bfb-92f480c29a8e",
-      "capturedAt": 1796854071303
+      "snapshotId": "7563e455-2e14-4a47-b261-4db3cffab989",
+      "capturedAt": 1796940549334
     }
   }
 }
