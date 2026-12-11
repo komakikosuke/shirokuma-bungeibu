@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-11T12:56:32Z",
+  "generatedAt": "2026-12-11T15:57:07Z",
   "articles": [
     {
       "key": "n0a445d77966c",
@@ -5297,6 +5297,38 @@
       "isMember": false
     },
     {
+      "key": "n1f289c8fab8d",
+      "url": "https://note.com/kou_library/n/n1f289c8fab8d",
+      "title": "本家第一旭か、新福菜館か。京都駅近くのラーメン屋で迫られた究極の選択",
+      "publishedAt": "2026-11-07T08:36:38+09:00",
+      "author": {
+        "handle": "kou_library",
+        "name": "コウ｜理系パパの小さな発見",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/311356440/profile_86fbbed74775a60dcef236860866b51d.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/333049265/rectangle_large_type_2_2ad9ab73b95a4bf34b5429bd36f08d9e.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "2026年11月企画",
+        "noteエッセイ倶楽部",
+        "おいしいお店",
+        "この街がすき",
+        "フードエッセイ",
+        "ラーメン",
+        "京都",
+        "京都グルメ",
+        "京都府",
+        "日常の記録",
+        "究極の選択",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T15:57:07Z",
+      "isMember": false
+    },
+    {
       "key": "nd83d42a8dc86",
       "url": "https://note.com/nokori49/n/nd83d42a8dc86",
       "title": "高田高校の鯖缶。今夜は、しあわせのおかわり。",
@@ -5357,6 +5389,39 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": false
+    },
+    {
+      "key": "nc17c3130d6b8",
+      "url": "https://note.com/kou_library/n/nc17c3130d6b8",
+      "title": "京都・先斗町のあんコーヒー┃喫茶店｜地図にない灯り",
+      "publishedAt": "2026-11-05T20:20:57+09:00",
+      "author": {
+        "handle": "kou_library",
+        "name": "コウ｜理系パパの小さな発見",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/311356440/profile_86fbbed74775a60dcef236860866b51d.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/332312626/rectangle_large_type_2_41408188b74357514945ea1df976ed37.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "あんこ",
+        "この街がすき",
+        "ほぼ毎日note",
+        "コーヒー",
+        "京都",
+        "京都府",
+        "喫茶店",
+        "地図にない灯り",
+        "小路",
+        "日常エッセイ",
+        "看板",
+        "私のコーヒー時間",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T15:57:07Z",
       "isMember": false
     },
     {
@@ -6042,6 +6107,39 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": false
+    },
+    {
+      "key": "nd57e109ac284",
+      "url": "https://note.com/kou_library/n/nd57e109ac284",
+      "title": "京都の純喫茶で父に教えてもらったこと。大人になってわかった余白の過ごし方",
+      "publishedAt": "2026-10-01T00:01:10+09:00",
+      "author": {
+        "handle": "kou_library",
+        "name": "コウ｜理系パパの小さな発見",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/311356440/profile_86fbbed74775a60dcef236860866b51d.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/315492208/rectangle_large_type_2_ad272a7fb839d51ba060a7812782249b.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "2026年10月企画",
+        "noteエッセイ倶楽部",
+        "ウェルビーイングってなんだろう",
+        "エッセイ",
+        "コーヒー",
+        "京都",
+        "京都府",
+        "感謝の言葉",
+        "疑問が学びに変わるとき",
+        "私のイチオシ",
+        "私のコーヒー時間",
+        "純喫茶",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T15:57:07Z",
       "isMember": false
     },
     {
@@ -7468,13 +7566,16 @@
     "nb99436d95eb0": "2026-12-11T09:50:35Z",
     "n0a445d77966c": "2026-12-11T12:56:32Z",
     "n3417fe8adb27": "2026-12-11T12:56:32Z",
-    "n279da8d91497": "2026-12-11T12:56:32Z"
+    "n279da8d91497": "2026-12-11T12:56:32Z",
+    "n1f289c8fab8d": "2026-12-11T15:57:07Z",
+    "nc17c3130d6b8": "2026-12-11T15:57:07Z",
+    "nd57e109ac284": "2026-12-11T15:57:07Z"
   },
   "sync": {
     "status": "ok",
-    "scannedPages": 5,
-    "discoveredArticles": 247,
-    "checkedArticles": 247,
+    "scannedPages": 6,
+    "discoveredArticles": 250,
+    "checkedArticles": 250,
     "failedArticles": 0
   },
   "history": [
@@ -12417,11 +12518,63 @@
         "46": 6,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-11T15:57:07Z",
+      "counts": {
+        "01": 15,
+        "02": 4,
+        "03": 5,
+        "04": 4,
+        "05": 6,
+        "06": 6,
+        "07": 3,
+        "08": 2,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 4,
+        "13": 20,
+        "14": 3,
+        "15": 8,
+        "16": 15,
+        "17": 1,
+        "18": 10,
+        "19": 6,
+        "20": 7,
+        "21": 3,
+        "22": 5,
+        "23": 8,
+        "24": 2,
+        "25": 4,
+        "26": 20,
+        "27": 10,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 2,
+        "32": 13,
+        "33": 6,
+        "34": 9,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 8,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 2,
+        "46": 6,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-11T12:56:33.796Z",
+    "checkedAt": "2026-12-11T15:57:08.710Z",
     "source": {
       "snapshotId": "7563e455-2e14-4a47-b261-4db3cffab989",
       "capturedAt": 1796940549334
