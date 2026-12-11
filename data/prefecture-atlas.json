@@ -1,8 +1,87 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-11T06:54:03Z",
+  "generatedAt": "2026-12-11T09:50:35Z",
   "articles": [
+    {
+      "key": "n1f0407f9c767",
+      "url": "https://note.com/tsuyoshiisd/n/n1f0407f9c767",
+      "title": "海地獄の青と、青だけの塗装屋 by PAINT BLUE GANG",
+      "publishedAt": "2026-12-11T18:21:45+09:00",
+      "author": {
+        "handle": "tsuyoshiisd",
+        "name": "PBG",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/348056979/rectangle_large_type_2_29187d7a6f398bb55313364878a14872.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "創作",
+        "大分県",
+        "小説",
+        "旅",
+        "短編小説",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "44"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T09:50:35Z",
+      "isMember": false
+    },
+    {
+      "key": "n28be1e0dd02e",
+      "url": "https://note.com/mild_lily825/n/n28be1e0dd02e",
+      "title": "捨てられないもの　#拝啓文芸部",
+      "publishedAt": "2026-12-11T18:17:08+09:00",
+      "author": {
+        "handle": "mild_lily825",
+        "name": "マイルドリリー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/317457337/profile_de0299ab7ce24f8f670b36d87e32ad25.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/348050610/rectangle_large_type_2_aa0b56628e87a415f0c5bb5a5d1e5f95.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "北海道",
+        "大晦日の発掘品",
+        "拝啓文芸部",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T09:50:35Z",
+      "isMember": false
+    },
+    {
+      "key": "nb99436d95eb0",
+      "url": "https://note.com/kaoruhiko01kyoto/n/nb99436d95eb0",
+      "title": "【下鴨便り・1210】　今夜もアンティで(16）、黄昏のダルマの味は父の味、",
+      "publishedAt": "2026-12-11T18:08:40+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/348055453/rectangle_large_type_2_4c9ccdc129cb24dad4f769c76e7f4c78.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "kyoto1000diary",
+        "ファン京都",
+        "下鴨スコッチパブ",
+        "京都の美味しいお店",
+        "京都人の日常",
+        "京都府",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T09:50:35Z",
+      "isMember": false
+    },
     {
       "key": "n30905164ee87",
       "url": "https://note.com/nice_nerine137/n/n30905164ee87",
@@ -508,7 +587,7 @@
     {
       "key": "nd053e0c4889d",
       "url": "https://note.com/kaoruhiko01kyoto/n/nd053e0c4889d",
-      "title": "【私流京の散歩道・1210】　昨日の自分は他人、piece of my wish、",
+      "title": "【私流京の散歩道・1209】　昨日の自分は他人、piece of my wish、",
       "publishedAt": "2026-12-10T16:36:09+09:00",
       "author": {
         "handle": "kaoruhiko01kyoto",
@@ -7295,13 +7374,16 @@
     "n2a98d5b44068": "2026-12-11T06:54:03Z",
     "n0b60c036bff0": "2026-12-11T06:54:03Z",
     "n3562eaeb91fc": "2026-12-11T06:54:03Z",
-    "n21b5133939f5": "2026-12-11T06:54:03Z"
+    "n21b5133939f5": "2026-12-11T06:54:03Z",
+    "n1f0407f9c767": "2026-12-11T09:50:35Z",
+    "n28be1e0dd02e": "2026-12-11T09:50:35Z",
+    "nb99436d95eb0": "2026-12-11T09:50:35Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 5,
-    "discoveredArticles": 241,
-    "checkedArticles": 241,
+    "discoveredArticles": 244,
+    "checkedArticles": 244,
     "failedArticles": 0
   },
   "history": [
@@ -12140,11 +12222,63 @@
         "46": 6,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-11T09:50:35Z",
+      "counts": {
+        "01": 15,
+        "02": 3,
+        "03": 5,
+        "04": 4,
+        "05": 6,
+        "06": 6,
+        "07": 3,
+        "08": 2,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 4,
+        "13": 20,
+        "14": 3,
+        "15": 8,
+        "16": 14,
+        "17": 1,
+        "18": 10,
+        "19": 6,
+        "20": 6,
+        "21": 3,
+        "22": 5,
+        "23": 8,
+        "24": 2,
+        "25": 4,
+        "26": 17,
+        "27": 10,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 2,
+        "32": 13,
+        "33": 6,
+        "34": 9,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 8,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 2,
+        "46": 6,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-11T06:54:05.194Z",
+    "checkedAt": "2026-12-11T09:50:36.557Z",
     "source": {
       "snapshotId": "7563e455-2e14-4a47-b261-4db3cffab989",
       "capturedAt": 1796940549334
