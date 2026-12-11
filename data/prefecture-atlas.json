@@ -1,8 +1,90 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-11T00:52:22Z",
+  "generatedAt": "2026-12-11T06:54:03Z",
   "articles": [
+    {
+      "key": "n30905164ee87",
+      "url": "https://note.com/nice_nerine137/n/n30905164ee87",
+      "title": "夫婦でランチと温泉を楽しむ│記事で塗る日本地図・島根県・有福温泉",
+      "publishedAt": "2026-12-11T12:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346370695/rectangle_large_type_2_fa0dbee3f30b5952af74023511639605.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "AQUAS",
+        "とむとむの内省日記",
+        "島根県",
+        "有福温泉",
+        "江津市",
+        "温泉総選挙",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": false
+    },
+    {
+      "key": "n14b6b3d41c87",
+      "url": "https://note.com/100166/n/n14b6b3d41c87",
+      "title": "首里城の色が、記憶と違う。",
+      "publishedAt": "2026-12-11T10:28:17+09:00",
+      "author": {
+        "handle": "100166",
+        "name": "ルビープリン",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/336838115/profile_c366fd41aada36a80f94a7245f32a0a3.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347872860/rectangle_large_type_2_1c2c73379cb5409c329197de40ad8615.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "沖縄",
+        "沖縄県",
+        "記事で塗る日本地図",
+        "首里城"
+      ],
+      "prefectures": [
+        "47"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": false
+    },
+    {
+      "key": "na26b6dac5920",
+      "url": "https://note.com/yawaraka_note/n/na26b6dac5920",
+      "title": "名古屋、父の胃袋だけアップデート　｜記事で塗る日本地図　#はじめてのnote",
+      "publishedAt": "2026-12-11T10:00:00+09:00",
+      "author": {
+        "handle": "yawaraka_note",
+        "name": "やわらかさん",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/314119727/profile_258967893ac810b4edd88a97db73d716.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347668908/rectangle_large_type_2_1b32ea95fd2152a0adf26fe5ce89e19a.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "AppleStore",
+        "あつた蓬莱軒",
+        "シロクマ文芸部",
+        "名古屋",
+        "名古屋テレビ塔",
+        "家族旅行",
+        "愛知県",
+        "松坂屋",
+        "記事で塗る日本地図",
+        "赤福茶屋"
+      ],
+      "prefectures": [
+        "23"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": true
+    },
     {
       "key": "ncee16e720d06",
       "url": "https://note.com/tsuyoshiisd/n/ncee16e720d06",
@@ -254,6 +336,32 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-10T12:51:03Z",
+      "isMember": true
+    },
+    {
+      "key": "n062be9424d56",
+      "url": "https://note.com/cheeky_crane346/n/n062be9424d56",
+      "title": "置き手紙【シロクマ文芸部】",
+      "publishedAt": "2026-12-10T20:46:07+09:00",
+      "author": {
+        "handle": "cheeky_crane346",
+        "name": "光輝の奇譚",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/261961445/profile_d8494501b22a670bfe62f1d88b3301b8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346932624/rectangle_large_type_2_22524b9beb9fb7bc1a807ef2a95a6be4.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "すきしてみて",
+        "シロクマ文芸部",
+        "スキしてみて",
+        "大阪府",
+        "置き手紙",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
       "isMember": true
     },
     {
@@ -839,10 +947,11 @@
       "imageUrl": "https://assets.st-note.com/production/uploads/images/346462774/rectangle_large_type_2_d7646dd85e856c77038e4fbc38716fef.png?fit=bounds&quality=85&width=1280",
       "tags": [
         "50代主婦",
-        "50代主婦の日常",
         "イベント",
+        "エッセイ",
         "中田敦彦講演会",
         "愛知県",
+        "日常",
         "記事で塗る日本地図"
       ],
       "prefectures": [
@@ -1458,6 +1567,46 @@
       "isMember": false
     },
     {
+      "key": "n4dae5b863f82",
+      "url": "https://note.com/shitamichitabito/n/n4dae5b863f82",
+      "title": "魔女っ娘ミレイの【名古屋名所案内】総合案内ページ",
+      "publishedAt": "2026-12-07T13:21:27+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345976424/rectangle_large_type_2_7e2181aeb6f23fb5de6708e5cb9bc917.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "AIイラスト",
+        "AI漫画",
+        "なごやめし",
+        "ものづくり",
+        "オリジナルキャラクター",
+        "創作漫画",
+        "名古屋名所",
+        "名古屋散策",
+        "国内旅行",
+        "地元再発見",
+        "愛知県",
+        "愛知観光",
+        "戦国武将",
+        "歴史と文化",
+        "観光ガイド",
+        "記事で塗る日本地図",
+        "記事まとめ",
+        "魔女っ娘ミレイ",
+        "魔女っ娘ミレイの名古屋名所案内",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "23"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": false
+    },
+    {
       "key": "n99044fdf87c2",
       "url": "https://note.com/nice_nerine137/n/n99044fdf87c2",
       "title": "家族6人の思い出が詰まった場所│記事で塗る日本地図・島根県・美又温泉",
@@ -1589,6 +1738,30 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-06T21:51:47Z",
+      "isMember": false
+    },
+    {
+      "key": "ne08817a8c6a5",
+      "url": "https://note.com/shitamichitabito/n/ne08817a8c6a5",
+      "title": "『三井寺』と戦国武将たち～娘と私と時々旦那～りこ＆みこの歴史探訪",
+      "publishedAt": "2026-12-07T00:00:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345679986/rectangle_large_type_2_ac01620085cbdff3227db337ee898a19.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "三井寺",
+        "滋賀県",
+        "記事で塗る日本地図",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "25"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
       "isMember": false
     },
     {
@@ -3772,6 +3945,30 @@
       "isMember": false
     },
     {
+      "key": "nddae06b07dcc",
+      "url": "https://note.com/cheeky_slug5924/n/nddae06b07dcc",
+      "title": "【エッセイ？】私が好きな、オススメ岐阜県 #記事で塗る日本地図",
+      "publishedAt": "2026-12-02T10:37:31+09:00",
+      "author": {
+        "handle": "cheeky_slug5924",
+        "name": "月穂 翠（つきほです♪）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282580706/profile_16f27f2572b91da10e5d6b5d79f936ff.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343575116/rectangle_large_type_2_b6857d4cc659d7d66af55df10cb15f20.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "おすすめの場所",
+        "お出かけ",
+        "岐阜県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "21"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": true
+    },
+    {
       "key": "n0e61c7ff77e3",
       "url": "https://note.com/serene_tiger5389/n/n0e61c7ff77e3",
       "title": "大阪･北新地の蜆楽通り | 記事で塗る日本地図",
@@ -4693,6 +4890,30 @@
       "isMember": false
     },
     {
+      "key": "n62fecd90dca8",
+      "url": "https://note.com/shitamichitabito/n/n62fecd90dca8",
+      "title": "今週と来週のブラタモリは大好きな八ヶ岳！――八ヶ岳の魅力を娘と語る～娘と私と時々旦那～",
+      "publishedAt": "2026-11-14T11:16:09+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/335877031/rectangle_large_type_2_c7a2482af0f319cac6e2602a2f007844.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "山梨県",
+        "記事で塗る日本地図",
+        "長野県"
+      ],
+      "prefectures": [
+        "19",
+        "20"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": false
+    },
+    {
       "key": "n11e827d4637a",
       "url": "https://note.com/major_mint194/n/n11e827d4637a",
       "title": "エクストリーム参拝｜札所2番 真福寺",
@@ -4721,6 +4942,28 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-01T15:52:51Z",
+      "isMember": false
+    },
+    {
+      "key": "n695ef8b390f5",
+      "url": "https://note.com/shitamichitabito/n/n695ef8b390f5",
+      "title": "八ヶ岳南麓案内｜『乙事主様』の語源の地 森に囲まれたお蕎麦屋さん「おっこと亭」へ♪～娘と私と時々旦那～",
+      "publishedAt": "2026-11-11T18:00:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/327403812/rectangle_large_type_2_67c90be478f40a8d1d097a9d2ae4d287.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "記事で塗る日本地図",
+        "長野県"
+      ],
+      "prefectures": [
+        "20"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
       "isMember": false
     },
     {
@@ -4848,6 +5091,45 @@
       "isMember": false
     },
     {
+      "key": "na1d8881ddb9d",
+      "url": "https://note.com/shitamichitabito/n/na1d8881ddb9d",
+      "title": "🏯福井県敦賀市・金ヶ崎を訪問――信長は本当に追い詰められたのか？～お市の方の小豆袋と、金崎宮で出会った歴史好きのおじさま～",
+      "publishedAt": "2026-11-07T19:53:26+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/333338959/rectangle_large_type_2_00e55b3032bcd83bca09ba55e005eb66.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "お市の方",
+        "りことみこ",
+        "一乗谷朝倉氏遺跡",
+        "娘と私と時々旦那",
+        "小豆坂の戦い",
+        "小豆袋",
+        "戦国時代",
+        "敦賀",
+        "朝倉義景",
+        "歴史好き",
+        "歴史散歩",
+        "浅井長政",
+        "福井県",
+        "織田信長",
+        "記事で塗る日本地図",
+        "金ヶ崎の退き口",
+        "金ヶ崎城跡",
+        "金崎宮",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "18"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": false
+    },
+    {
       "key": "nd83d42a8dc86",
       "url": "https://note.com/nokori49/n/nd83d42a8dc86",
       "title": "高田高校の鯖缶。今夜は、しあわせのおかわり。",
@@ -4876,6 +5158,78 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-02T19:05:27Z",
+      "isMember": false
+    },
+    {
+      "key": "n52b7ba724eba",
+      "url": "https://note.com/shitamichitabito/n/n52b7ba724eba",
+      "title": "🏯 越前一乗谷・朝倉氏遺跡を歩く――浅倉義景と浅井長政との絆、金ヶ崎の退き口、そして滅びゆく戦国の都―りことみこの歴史探訪",
+      "publishedAt": "2026-11-06T18:00:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/329945189/rectangle_large_type_2_27719029be008818d026f69530bebbfe.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "りことみこ",
+        "一乗谷朝倉氏遺跡",
+        "戦国時代",
+        "朝倉義景",
+        "歴史探訪",
+        "浅井長政",
+        "福井県",
+        "福井観光",
+        "織田信長",
+        "記事で塗る日本地図",
+        "金ヶ崎の退き口",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "18"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": false
+    },
+    {
+      "key": "n2efbb9362107",
+      "url": "https://note.com/shitamichitabito/n/n2efbb9362107",
+      "title": "御前崎・浜名湖へタンデムツーリング――あの頃と同じ風に吹かれて～娘と私と時々旦那～",
+      "publishedAt": "2026-11-04T17:30:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/331853878/rectangle_large_type_2_a8116827600ff72cc82f68b88c25459e.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "りことみこの家族日記",
+        "タンデムツーリング",
+        "ツーリング",
+        "ドリカム",
+        "バイク",
+        "バイクのある暮らし",
+        "バイクツーリング",
+        "佐野元春",
+        "刺身定食",
+        "夫婦の時間",
+        "娘と私と時々旦那",
+        "御前崎",
+        "未来予想図",
+        "浜名湖",
+        "浜田省吾",
+        "渚園",
+        "結婚記念日",
+        "記事で塗る日本地図",
+        "静岡県",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "22"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
       "isMember": false
     },
     {
@@ -4941,6 +5295,45 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-01T15:52:51Z",
+      "isMember": false
+    },
+    {
+      "key": "n276a972dfc07",
+      "url": "https://note.com/shitamichitabito/n/n276a972dfc07",
+      "title": "三条へ行かなくちゃ♪ ～高田渡『コーヒーブルース』に誘われて、京都・イノダコーヒー三条店へ～",
+      "publishedAt": "2026-10-31T18:00:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/324625756/rectangle_large_type_2_540aa02ca1e0b026371bab5c3e278941.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "イノダ",
+        "イノダコーヒ",
+        "イノダコーヒー",
+        "イノダコーヒー三条店",
+        "イノダコーヒ三条店",
+        "カフェ",
+        "コーヒー",
+        "コーヒーブルース",
+        "ニューミュージック",
+        "フォークソング",
+        "京都カフェ",
+        "京都喫茶店",
+        "京都府",
+        "京都旅行",
+        "喫茶店",
+        "家族旅行",
+        "記事で塗る日本地図",
+        "高田渡",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
       "isMember": false
     },
     {
@@ -5011,6 +5404,38 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-02T19:05:27Z",
+      "isMember": false
+    },
+    {
+      "key": "nae67622b9d9b",
+      "url": "https://note.com/shitamichitabito/n/nae67622b9d9b",
+      "title": "魔女っ娘ミレイの名古屋名所案内《12》【東谷山フルーツパーク】～南国の果実と、とびきり甘い休日♪～",
+      "publishedAt": "2026-10-25T10:38:22+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/328201255/rectangle_large_type_2_c889f4a4f866a6dda048ab1118225561.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "パイナップル",
+        "フルーツパーク",
+        "名古屋お出かけ",
+        "名古屋名所案内",
+        "名古屋市守山区",
+        "名古屋観光",
+        "愛知県",
+        "東谷山フルーツパーク",
+        "果樹園",
+        "熱帯果樹温室",
+        "記事で塗る日本地図",
+        "魔女っ娘ミレイ"
+      ],
+      "prefectures": [
+        "23"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
       "isMember": false
     },
     {
@@ -5160,6 +5585,90 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-02T15:51:34Z",
+      "isMember": false
+    },
+    {
+      "key": "nbc180ec76b83",
+      "url": "https://note.com/shitamichitabito/n/nbc180ec76b83",
+      "title": "『京都・養源院』『織田』、『豊臣』、『徳川』全てと縁の深い寺院 浅井三姉妹がつないだ祈り～父・長政への想いと桃山美術～京都歴史散歩－",
+      "publishedAt": "2026-10-21T07:00:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/324539679/rectangle_large_type_2_c904f837e85595afa07baaa6163b36c6.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "お江の方",
+        "京都府",
+        "京都散歩",
+        "京都観光",
+        "伏見城の戦い",
+        "俵屋宗達",
+        "戦国時代",
+        "日本史",
+        "桃山美術",
+        "歴史散歩",
+        "浅井三姉妹",
+        "浅井長政",
+        "淀殿",
+        "狩野山楽",
+        "血天井",
+        "記事で塗る日本地図",
+        "養源院",
+        "鳥居元忠",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": false
+    },
+    {
+      "key": "n5293ddab1286",
+      "url": "https://note.com/shitamichitabito/n/n5293ddab1286",
+      "title": "一難去ってまた一難！ 信長、今度は鉄砲で狙われる！――杉谷善住坊と千草越えの狙撃事件",
+      "publishedAt": "2026-10-19T18:00:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/325861287/rectangle_large_type_2_55a71c2f7381fb710a39368b29100324.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "おふき地蔵",
+        "りことみこの歴史談義",
+        "スーパーカブ",
+        "千草峠",
+        "千草街道",
+        "善住坊",
+        "堺屋太一",
+        "姉川の戦い",
+        "川谷拓三",
+        "戦国時代",
+        "戦国武将",
+        "日本史",
+        "朝倉義景",
+        "杉谷善住坊",
+        "歴史エッセイ",
+        "歴史好きな人と繋がりたい",
+        "歴史探訪",
+        "歴史漫画",
+        "浅井長政",
+        "滋賀県",
+        "織田信長",
+        "記事で塗る日本地図",
+        "金ヶ崎の退き口",
+        "鳥澤りこ",
+        "黄金の日日"
+      ],
+      "prefectures": [
+        "25"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
       "isMember": false
     },
     {
@@ -5332,6 +5841,43 @@
       "isMember": false
     },
     {
+      "key": "n2a98d5b44068",
+      "url": "https://note.com/shitamichitabito/n/n2a98d5b44068",
+      "title": "戦国武将『浅井長政』って、実はすごくいい男だったんじゃない？",
+      "publishedAt": "2026-10-07T18:00:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/320017720/rectangle_large_type_2_73ea1a7f0363715c4fd85b055d43718c.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "note",
+        "お市の方",
+        "戦国時代",
+        "戦国武将",
+        "日本史",
+        "歴史",
+        "歴史を楽しむ",
+        "歴史好き",
+        "歴史漫画",
+        "浅井三姉妹",
+        "浅井長政",
+        "滋賀県",
+        "漫画",
+        "織田信長",
+        "親子の会話",
+        "記事で塗る日本地図",
+        "金ヶ崎の退き口"
+      ],
+      "prefectures": [
+        "25"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": false
+    },
+    {
       "key": "n30bf6dbadb25",
       "url": "https://note.com/point_mazuhakore/n/n30bf6dbadb25",
       "title": "楽天寄付先リンク(通常リンク)| 大変なことが起こったあとの途方に暮れるような気持ち | 人にやさしく | Poma Noah",
@@ -5405,6 +5951,38 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-04T03:52:32Z",
+      "isMember": false
+    },
+    {
+      "key": "n0b60c036bff0",
+      "url": "https://note.com/shitamichitabito/n/n0b60c036bff0",
+      "title": "今日は私が運転するよ――白州の森で伝える「ありがとう」　#お酒で伝えるありがとう",
+      "publishedAt": "2026-09-25T17:30:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/317306188/rectangle_large_type_2_11c8c7c9548be41c09e5cb7b7932c296.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ありがとう",
+        "お酒で伝えるありがとう",
+        "エッセイ",
+        "サントリーウイスキー",
+        "ハイボール",
+        "家族",
+        "山梨県",
+        "森香るハイボール",
+        "父と娘",
+        "白州",
+        "白州蒸溜所",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "19"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
       "isMember": false
     },
     {
@@ -5777,6 +6355,39 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-06T03:54:31Z",
+      "isMember": false
+    },
+    {
+      "key": "n3562eaeb91fc",
+      "url": "https://note.com/shitamichitabito/n/n3562eaeb91fc",
+      "title": "『青い鳥』を探して八ヶ岳へ ～トヨエツと夏川結衣がいた「清澄駅」・信濃境駅を訪ねて～",
+      "publishedAt": "2026-08-26T08:43:51+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/307088349/rectangle_large_type_2_b6568c717800843bbebb26f4b37b3750.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ドラマ青い鳥",
+        "佐野史郎",
+        "信濃境",
+        "信濃境駅",
+        "夏川結衣",
+        "娘と私と時々旦那",
+        "清澄",
+        "清澄駅",
+        "記事で塗る日本地図",
+        "豊川悦司",
+        "長野県",
+        "青い鳥",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "20"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
       "isMember": false
     },
     {
@@ -6283,6 +6894,32 @@
       "isMember": false
     },
     {
+      "key": "n21b5133939f5",
+      "url": "https://note.com/nice_nerine137/n/n21b5133939f5",
+      "title": "大雪の日、クロネコヤマトが来てくれた",
+      "publishedAt": "2026-05-26T20:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347918984/rectangle_large_type_2_cb25377d10bcf28c7e07617ab054683d.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "とむとむの内省日記",
+        "エッセイ",
+        "クロネコヤマト",
+        "大雪",
+        "記事で塗る日本地図",
+        "鳥取県"
+      ],
+      "prefectures": [
+        "31"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": false
+    },
+    {
       "key": "n0316d447d36c",
       "url": "https://note.com/point_mazuhakore/n/n0316d447d36c",
       "title": "水族館じつはこんなに割引に☆彡｜アソビュー・J:COM・リロクラブ・株主優待|有料マガジン【いっしょ】の情報を補足していきます☆彡| Poma Noah",
@@ -6638,13 +7275,33 @@
     "n0da44bc22dae": "2026-12-11T00:52:22Z",
     "n78d23e12ed7c": "2026-12-11T00:52:22Z",
     "n735911f760e7": "2026-12-11T00:52:22Z",
-    "n78b2bf8decc0": "2026-12-11T00:52:22Z"
+    "n78b2bf8decc0": "2026-12-11T00:52:22Z",
+    "n30905164ee87": "2026-12-11T06:54:03Z",
+    "n14b6b3d41c87": "2026-12-11T06:54:03Z",
+    "na26b6dac5920": "2026-12-11T06:54:03Z",
+    "n062be9424d56": "2026-12-11T06:54:03Z",
+    "n4dae5b863f82": "2026-12-11T06:54:03Z",
+    "ne08817a8c6a5": "2026-12-11T06:54:03Z",
+    "nddae06b07dcc": "2026-12-11T06:54:03Z",
+    "n62fecd90dca8": "2026-12-11T06:54:03Z",
+    "n695ef8b390f5": "2026-12-11T06:54:03Z",
+    "na1d8881ddb9d": "2026-12-11T06:54:03Z",
+    "n52b7ba724eba": "2026-12-11T06:54:03Z",
+    "n2efbb9362107": "2026-12-11T06:54:03Z",
+    "n276a972dfc07": "2026-12-11T06:54:03Z",
+    "nae67622b9d9b": "2026-12-11T06:54:03Z",
+    "nbc180ec76b83": "2026-12-11T06:54:03Z",
+    "n5293ddab1286": "2026-12-11T06:54:03Z",
+    "n2a98d5b44068": "2026-12-11T06:54:03Z",
+    "n0b60c036bff0": "2026-12-11T06:54:03Z",
+    "n3562eaeb91fc": "2026-12-11T06:54:03Z",
+    "n21b5133939f5": "2026-12-11T06:54:03Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 5,
-    "discoveredArticles": 221,
-    "checkedArticles": 221,
+    "discoveredArticles": 241,
+    "checkedArticles": 241,
     "failedArticles": 0
   },
   "history": [
@@ -11431,11 +12088,63 @@
         "46": 6,
         "47": 3
       }
+    },
+    {
+      "at": "2026-12-11T06:54:03Z",
+      "counts": {
+        "01": 14,
+        "02": 3,
+        "03": 5,
+        "04": 4,
+        "05": 6,
+        "06": 6,
+        "07": 3,
+        "08": 2,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 4,
+        "13": 20,
+        "14": 3,
+        "15": 8,
+        "16": 14,
+        "17": 1,
+        "18": 10,
+        "19": 6,
+        "20": 6,
+        "21": 3,
+        "22": 5,
+        "23": 8,
+        "24": 2,
+        "25": 4,
+        "26": 16,
+        "27": 10,
+        "28": 7,
+        "29": 5,
+        "30": 1,
+        "31": 2,
+        "32": 13,
+        "33": 6,
+        "34": 9,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 8,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 2,
+        "45": 2,
+        "46": 6,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-11T00:52:23.445Z",
+    "checkedAt": "2026-12-11T06:54:05.194Z",
     "source": {
       "snapshotId": "7563e455-2e14-4a47-b261-4db3cffab989",
       "capturedAt": 1796940549334
