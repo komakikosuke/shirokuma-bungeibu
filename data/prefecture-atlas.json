@@ -1,8 +1,71 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-12T09:56:10Z",
+  "generatedAt": "2026-12-12T12:51:34Z",
   "articles": [
+    {
+      "key": "n6133a4df80a8",
+      "url": "https://note.com/nokori49/n/n6133a4df80a8",
+      "title": "浮城",
+      "publishedAt": "2026-12-12T21:33:26+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347598931/rectangle_large_type_2_6e73ae782bb366f5922361567e5c698a.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "二毛猫",
+        "喪失",
+        "夫婦",
+        "家族",
+        "富山県",
+        "戦国時代",
+        "日常",
+        "歴史小説",
+        "浮城",
+        "短編小説",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "16"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T12:51:34Z",
+      "isMember": false
+    },
+    {
+      "key": "ndb74f0b22710",
+      "url": "https://note.com/sakubantimes/n/ndb74f0b22710",
+      "title": "【文芸小品】鬢付け油の匂う街",
+      "publishedAt": "2026-12-12T19:52:01+09:00",
+      "author": {
+        "handle": "sakubantimes",
+        "name": "昨晩タイムス",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/277979052/profile_4706e27047c2f4e01c77beac5640096a.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/348575666/rectangle_large_type_2_e664b61824bd75f9129489b893e99694.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "両国橋",
+        "喜多條忠",
+        "失恋",
+        "思い出",
+        "恋愛",
+        "昨晩タイムス",
+        "昭和",
+        "昭和歌謡",
+        "東京都",
+        "記事で塗る日本地図",
+        "随筆"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T12:51:34Z",
+      "isMember": false
+    },
     {
       "key": "n2bbdf0ad6f44",
       "url": "https://note.com/tsuyoshiisd/n/n2bbdf0ad6f44",
@@ -8112,13 +8175,15 @@
     "n07ab1f68d0da": "2026-12-12T00:57:27Z",
     "n307c98376971": "2026-12-12T03:54:01Z",
     "n744bd4194590": "2026-12-12T06:47:41Z",
-    "n2bbdf0ad6f44": "2026-12-12T09:56:10Z"
+    "n2bbdf0ad6f44": "2026-12-12T09:56:10Z",
+    "n6133a4df80a8": "2026-12-12T12:51:34Z",
+    "ndb74f0b22710": "2026-12-12T12:51:34Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 6,
-    "discoveredArticles": 268,
-    "checkedArticles": 268,
+    "discoveredArticles": 270,
+    "checkedArticles": 270,
     "failedArticles": 0
   },
   "history": [
@@ -13425,11 +13490,63 @@
         "46": 6,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-12T12:51:34Z",
+      "counts": {
+        "01": 15,
+        "02": 4,
+        "03": 5,
+        "04": 4,
+        "05": 6,
+        "06": 6,
+        "07": 3,
+        "08": 2,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 5,
+        "13": 21,
+        "14": 3,
+        "15": 9,
+        "16": 17,
+        "17": 1,
+        "18": 10,
+        "19": 6,
+        "20": 7,
+        "21": 3,
+        "22": 5,
+        "23": 9,
+        "24": 2,
+        "25": 4,
+        "26": 20,
+        "27": 11,
+        "28": 15,
+        "29": 9,
+        "30": 1,
+        "31": 2,
+        "32": 13,
+        "33": 7,
+        "34": 9,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 8,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 2,
+        "46": 6,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-12T09:56:11.937Z",
+    "checkedAt": "2026-12-12T12:51:34.929Z",
     "source": {
       "snapshotId": "6da6014b-248d-4cf0-86eb-ff5cb907c51d",
       "capturedAt": 1797027025959
