@@ -1,8 +1,35 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-12T06:47:41Z",
+  "generatedAt": "2026-12-12T09:56:10Z",
   "articles": [
+    {
+      "key": "n2bbdf0ad6f44",
+      "url": "https://note.com/tsuyoshiisd/n/n2bbdf0ad6f44",
+      "title": "青い薔薇と青の幽玄 by PAINT BLUE GANG",
+      "publishedAt": "2026-12-12T18:02:32+09:00",
+      "author": {
+        "handle": "tsuyoshiisd",
+        "name": "PBG",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/348547315/rectangle_large_type_2_dbee27ec201aff9adaf0c0ff0296416d.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "創作",
+        "小説",
+        "愛知県",
+        "旅",
+        "短編小説",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "23"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T09:56:10Z",
+      "isMember": false
+    },
     {
       "key": "n744bd4194590",
       "url": "https://note.com/dokunobuta/n/n744bd4194590",
@@ -8084,13 +8111,14 @@
     "n4dc1cbd11340": "2026-12-12T00:57:27Z",
     "n07ab1f68d0da": "2026-12-12T00:57:27Z",
     "n307c98376971": "2026-12-12T03:54:01Z",
-    "n744bd4194590": "2026-12-12T06:47:41Z"
+    "n744bd4194590": "2026-12-12T06:47:41Z",
+    "n2bbdf0ad6f44": "2026-12-12T09:56:10Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 6,
-    "discoveredArticles": 267,
-    "checkedArticles": 267,
+    "discoveredArticles": 268,
+    "checkedArticles": 268,
     "failedArticles": 0
   },
   "history": [
@@ -13345,11 +13373,63 @@
         "46": 6,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-12T09:56:10Z",
+      "counts": {
+        "01": 15,
+        "02": 4,
+        "03": 5,
+        "04": 4,
+        "05": 6,
+        "06": 6,
+        "07": 3,
+        "08": 2,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 5,
+        "13": 20,
+        "14": 3,
+        "15": 9,
+        "16": 16,
+        "17": 1,
+        "18": 10,
+        "19": 6,
+        "20": 7,
+        "21": 3,
+        "22": 5,
+        "23": 9,
+        "24": 2,
+        "25": 4,
+        "26": 20,
+        "27": 11,
+        "28": 15,
+        "29": 9,
+        "30": 1,
+        "31": 2,
+        "32": 13,
+        "33": 7,
+        "34": 9,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 8,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 2,
+        "46": 6,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-12T06:47:42.787Z",
+    "checkedAt": "2026-12-12T09:56:11.937Z",
     "source": {
       "snapshotId": "6da6014b-248d-4cf0-86eb-ff5cb907c51d",
       "capturedAt": 1797027025959
