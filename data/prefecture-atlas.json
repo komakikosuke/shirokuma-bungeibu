@@ -1,8 +1,63 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-11T21:54:23Z",
+  "generatedAt": "2026-12-12T00:57:27Z",
   "articles": [
+    {
+      "key": "na0758033829c",
+      "url": "https://note.com/cheeky_crane346/n/na0758033829c",
+      "title": "遠里小野橋ーそして冬【シロクマ文芸部：置き手紙】",
+      "publishedAt": "2026-12-12T08:22:41+09:00",
+      "author": {
+        "handle": "cheeky_crane346",
+        "name": "光輝の奇譚",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/261961445/profile_d8494501b22a670bfe62f1d88b3301b8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345596357/rectangle_large_type_2_f8a14332a152a01f882f2ff288a9af4e.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "スキしてみて",
+        "吾彦橋",
+        "大阪府",
+        "掌編小説",
+        "記事で塗る日本地図",
+        "遠里小野橋"
+      ],
+      "prefectures": [
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
+      "isMember": true
+    },
+    {
+      "key": "n54d42c865064",
+      "url": "https://note.com/pino_qwer111/n/n54d42c865064",
+      "title": "【140字小説】逆光の部屋",
+      "publishedAt": "2026-12-12T07:18:52+09:00",
+      "author": {
+        "handle": "pino_qwer111",
+        "name": "Pino_0111",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/299660896/profile_507ae17ab96d1f3ee66776b7b6d25efd.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/348069913/rectangle_large_type_2_d2eae712b659f0fb5fe054a17d231ec1.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "140字小説",
+        "140文字",
+        "BL",
+        "エッセイ",
+        "奈義町現代美術館",
+        "岡山県",
+        "掌編小説",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "33"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
+      "isMember": false
+    },
     {
       "key": "n0a445d77966c",
       "url": "https://note.com/proper_hyena2422/n/n0a445d77966c",
@@ -278,6 +333,34 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-11T00:52:22Z",
+      "isMember": false
+    },
+    {
+      "key": "n5467ef29dc6c",
+      "url": "https://note.com/ogura_natuki/n/n5467ef29dc6c",
+      "title": "午後からの用事ついでにプラネタリウムへ　📸",
+      "publishedAt": "2026-12-11T07:44:16+09:00",
+      "author": {
+        "handle": "ogura_natuki",
+        "name": "小椋夏己（おぐらなつき）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282376065/profile_6d97309f99912e3de5b95e680954f3d3.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347698804/rectangle_large_type_2_00392ff713b5c05ee5346020cf51a9f7.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ogura_natuki",
+        "をぐらのさうし",
+        "エッセイ",
+        "プラネタリウム",
+        "兵庫県",
+        "小椋夏己",
+        "明石市立天文科学館",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
       "isMember": false
     },
     {
@@ -4786,6 +4869,37 @@
       "isMember": false
     },
     {
+      "key": "n5d2919e42481",
+      "url": "https://note.com/ogura_natuki/n/n5d2919e42481",
+      "title": "「水星磁気圏探査機みお」がんばれ　📸",
+      "publishedAt": "2026-11-26T21:15:41+09:00",
+      "author": {
+        "handle": "ogura_natuki",
+        "name": "小椋夏己（おぐらなつき）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282376065/profile_6d97309f99912e3de5b95e680954f3d3.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/341088338/rectangle_large_type_2_eb06eb79dee0895d2e6b4d91d6330db1.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ogura_natuki",
+        "エッセイ",
+        "カールツァイス・イエナ",
+        "スイングバイ",
+        "プラネタリウム",
+        "兵庫県",
+        "小椋夏己",
+        "明石市立天文科学館",
+        "水星",
+        "水星磁気圏探査機みお",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
+      "isMember": false
+    },
+    {
       "key": "n37002d35b278",
       "url": "https://note.com/major_mint194/n/n37002d35b278",
       "title": "目的の外にも光はある｜札所2番 光明寺（番外編）",
@@ -4815,6 +4929,95 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-01T15:52:51Z",
+      "isMember": false
+    },
+    {
+      "key": "nf56113292c6c",
+      "url": "https://note.com/ogura_natuki/n/nf56113292c6c",
+      "title": "ザ・バックヤード明石市立天文科学館",
+      "publishedAt": "2026-11-25T23:18:43+09:00",
+      "author": {
+        "handle": "ogura_natuki",
+        "name": "小椋夏己（おぐらなつき）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282376065/profile_6d97309f99912e3de5b95e680954f3d3.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/340715077/rectangle_large_type_2_26cce8b39aa2cc2958d5f408fbc06257.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ogura_natuki",
+        "をぐらのさうし",
+        "カールツァイス・イエナ",
+        "ザ・バックヤード",
+        "プラネタリウム",
+        "兵庫県",
+        "小椋夏己",
+        "明石市立天文科学館",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
+      "isMember": false
+    },
+    {
+      "key": "na6d0e9f24cb9",
+      "url": "https://note.com/ogura_natuki/n/na6d0e9f24cb9",
+      "title": "熟睡プラ寝たリウム２０２６in 富山市科学博物館　📸",
+      "publishedAt": "2026-11-23T16:32:05+09:00",
+      "author": {
+        "handle": "ogura_natuki",
+        "name": "小椋夏己（おぐらなつき）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282376065/profile_6d97309f99912e3de5b95e680954f3d3.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/339686475/rectangle_large_type_2_c668afb943d9d767d51a3a15f0b7c620.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ogura_natuki",
+        "をぐらのさうし",
+        "プラネタリウム",
+        "勤労感謝の日",
+        "富山市科学博物館",
+        "富山県",
+        "小椋夏己",
+        "明石天文科学館",
+        "熟睡プラ寝たリウム",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "16"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
+      "isMember": false
+    },
+    {
+      "key": "n01f02a2b3141",
+      "url": "https://note.com/ogura_natuki/n/n01f02a2b3141",
+      "title": "熟睡プラ寝たリウム２０２６　📸",
+      "publishedAt": "2026-11-23T11:09:21+09:00",
+      "author": {
+        "handle": "ogura_natuki",
+        "name": "小椋夏己（おぐらなつき）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282376065/profile_6d97309f99912e3de5b95e680954f3d3.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/339575677/rectangle_large_type_2_ccae12514c11bde8e032673b3673bf69.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ogura_natuki",
+        "をぐらのさうし",
+        "イトカワ",
+        "プラネタリウム",
+        "兵庫県",
+        "勤労感謝の日",
+        "小椋夏己",
+        "明石天文科学館",
+        "熟睡プラ寝たリウム",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
       "isMember": false
     },
     {
@@ -4956,6 +5159,36 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-04T18:55:40Z",
+      "isMember": false
+    },
+    {
+      "key": "n214d8cd83380",
+      "url": "https://note.com/ogura_natuki/n/n214d8cd83380",
+      "title": "須磨ベルトコンベヤ",
+      "publishedAt": "2026-11-18T08:44:40+09:00",
+      "author": {
+        "handle": "ogura_natuki",
+        "name": "小椋夏己（おぐらなつき）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282376065/profile_6d97309f99912e3de5b95e680954f3d3.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/337480961/rectangle_large_type_2_aa1babd4fa45c3a8b14bc00dde43fac9.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ogura_natuki",
+        "をぐらのさうし",
+        "ベルトコンベヤ",
+        "ポートアイランド",
+        "ポートピア81",
+        "兵庫県",
+        "小椋夏己",
+        "記事で塗る日本地図",
+        "須磨",
+        "須磨ベルトコンベヤ"
+      ],
+      "prefectures": [
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
       "isMember": false
     },
     {
@@ -5132,6 +5365,38 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": false
+    },
+    {
+      "key": "nc2c4dd46f42d",
+      "url": "https://note.com/ogura_natuki/n/nc2c4dd46f42d",
+      "title": "豚まんでギネスに挑戦",
+      "publishedAt": "2026-11-11T09:04:58+09:00",
+      "author": {
+        "handle": "ogura_natuki",
+        "name": "小椋夏己（おぐらなつき）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282376065/profile_6d97309f99912e3de5b95e680954f3d3.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/334729063/rectangle_large_type_2_c79646a71e16e9a9ecec3a6161724726.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "KOBE豚饅サミット",
+        "ogura_natuki",
+        "をぐらのさうし",
+        "ギネス挑戦",
+        "一貫楼",
+        "兵庫県",
+        "南京町",
+        "四興樓",
+        "小椋夏己",
+        "神戸3大豚饅",
+        "老祥記",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
       "isMember": false
     },
     {
@@ -5426,6 +5691,34 @@
       "isMember": false
     },
     {
+      "key": "nf43304595c3a",
+      "url": "https://note.com/ogura_natuki/n/nf43304595c3a",
+      "title": "兵庫県津波一斉避難訓練２０２６　📸",
+      "publishedAt": "2026-11-05T12:04:19+09:00",
+      "author": {
+        "handle": "ogura_natuki",
+        "name": "小椋夏己（おぐらなつき）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282376065/profile_6d97309f99912e3de5b95e680954f3d3.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/332402299/rectangle_large_type_2_be5e23ca1ed1b88578b05c260301e7f6.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ogura_natuki",
+        "をぐらのさうし",
+        "兵庫県",
+        "小椋夏己",
+        "津波一斉避難訓練",
+        "緊急速報メール",
+        "訓練",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
+      "isMember": false
+    },
+    {
       "key": "n2efbb9362107",
       "url": "https://note.com/shitamichitabito/n/n2efbb9362107",
       "title": "御前崎・浜名湖へタンデムツーリング――あの頃と同じ風に吹かれて～娘と私と時々旦那～",
@@ -5531,6 +5824,37 @@
       "isMember": false
     },
     {
+      "key": "nd1e77fa42a46",
+      "url": "https://note.com/ogura_natuki/n/nd1e77fa42a46",
+      "title": "奈良の名物柿の葉寿司　📸",
+      "publishedAt": "2026-10-31T21:03:40+09:00",
+      "author": {
+        "handle": "ogura_natuki",
+        "name": "小椋夏己（おぐらなつき）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282376065/profile_6d97309f99912e3de5b95e680954f3d3.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/330621738/rectangle_large_type_2_287cf38216862b5f7c6861a2ad935144.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ogura_natuki",
+        "をぐらのさうし",
+        "奈良",
+        "奈良県",
+        "季節限定",
+        "寿司",
+        "小椋夏己",
+        "東大寺",
+        "柿の葉寿司",
+        "正倉院展",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "29"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
+      "isMember": false
+    },
+    {
       "key": "n276a972dfc07",
       "url": "https://note.com/shitamichitabito/n/n276a972dfc07",
       "title": "三条へ行かなくちゃ♪ ～高田渡『コーヒーブルース』に誘われて、京都・イノダコーヒー三条店へ～",
@@ -5570,6 +5894,66 @@
       "isMember": false
     },
     {
+      "key": "nde2342acf724",
+      "url": "https://note.com/ogura_natuki/n/nde2342acf724",
+      "title": "２０２６年の鹿戦線３戦３敗　📸",
+      "publishedAt": "2026-10-31T07:50:30+09:00",
+      "author": {
+        "handle": "ogura_natuki",
+        "name": "小椋夏己（おぐらなつき）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282376065/profile_6d97309f99912e3de5b95e680954f3d3.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/330300478/rectangle_large_type_2_660de7ad51cc1e6837fbf6b0f3ff88b4.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ogure_natuki",
+        "をぐらのさうし",
+        "エッセイ",
+        "中谷屋",
+        "奈良県",
+        "小椋夏己",
+        "東大寺",
+        "猿沢の池",
+        "記事で塗る日本地図",
+        "鹿",
+        "鹿せんべい"
+      ],
+      "prefectures": [
+        "29"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
+      "isMember": false
+    },
+    {
+      "key": "na6f4efde6554",
+      "url": "https://note.com/ogura_natuki/n/na6f4efde6554",
+      "title": "小学校以来の奈良の大仏とキャッシュレス　📸",
+      "publishedAt": "2026-10-30T17:32:05+09:00",
+      "author": {
+        "handle": "ogura_natuki",
+        "name": "小椋夏己（おぐらなつき）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282376065/profile_6d97309f99912e3de5b95e680954f3d3.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/330104918/rectangle_large_type_2_df1b292e48d7e83a82b8e11f338959c0.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ogura_natuki",
+        "をぐらのさうし",
+        "エッセイ",
+        "大仏様",
+        "奈良",
+        "奈良県",
+        "小椋夏己",
+        "東大寺",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "29"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
+      "isMember": false
+    },
+    {
       "key": "n873a242f00b7",
       "url": "https://note.com/nokori49/n/n873a242f00b7",
       "title": "海だけが、わずかに紺",
@@ -5605,6 +5989,34 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-02T19:05:27Z",
+      "isMember": false
+    },
+    {
+      "key": "n4dc1cbd11340",
+      "url": "https://note.com/ogura_natuki/n/n4dc1cbd11340",
+      "title": "第７８回正倉院展、ちょっと首が曲がった漆胡瓶　📸",
+      "publishedAt": "2026-10-30T08:56:05+09:00",
+      "author": {
+        "handle": "ogura_natuki",
+        "name": "小椋夏己（おぐらなつき）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282376065/profile_6d97309f99912e3de5b95e680954f3d3.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/330025217/rectangle_large_type_2_e2f3d2be8735b954faf66ff229c09838.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ogura_natuki",
+        "をぐらのさうし",
+        "奈良国立博物館",
+        "奈良県",
+        "小椋夏己",
+        "漆胡瓶",
+        "第78回正倉院展",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "29"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
       "isMember": false
     },
     {
@@ -5902,6 +6314,36 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-11T06:54:03Z",
+      "isMember": false
+    },
+    {
+      "key": "n07ab1f68d0da",
+      "url": "https://note.com/ogura_natuki/n/n07ab1f68d0da",
+      "title": "星と音楽のプラネタリウム２０２６　📸",
+      "publishedAt": "2026-10-17T18:54:32+09:00",
+      "author": {
+        "handle": "ogura_natuki",
+        "name": "小椋夏己（おぐらなつき）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/282376065/profile_6d97309f99912e3de5b95e680954f3d3.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/325389559/rectangle_large_type_2_2784a139ebabedab670b5a3ddea74792.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ogura_natuki",
+        "をぐらのさうし",
+        "カールツァイスイエナ",
+        "プラネタリウム",
+        "メソポタミア",
+        "兵庫県",
+        "小椋夏己",
+        "明石天文科学館",
+        "星座",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "28"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-12T00:57:27Z",
       "isMember": false
     },
     {
@@ -7570,13 +8012,28 @@
     "n279da8d91497": "2026-12-11T12:56:32Z",
     "n1f289c8fab8d": "2026-12-11T15:57:07Z",
     "nc17c3130d6b8": "2026-12-11T15:57:07Z",
-    "nd57e109ac284": "2026-12-11T15:57:07Z"
+    "nd57e109ac284": "2026-12-11T15:57:07Z",
+    "na0758033829c": "2026-12-12T00:57:27Z",
+    "n54d42c865064": "2026-12-12T00:57:27Z",
+    "n5467ef29dc6c": "2026-12-12T00:57:27Z",
+    "n5d2919e42481": "2026-12-12T00:57:27Z",
+    "nf56113292c6c": "2026-12-12T00:57:27Z",
+    "na6d0e9f24cb9": "2026-12-12T00:57:27Z",
+    "n01f02a2b3141": "2026-12-12T00:57:27Z",
+    "n214d8cd83380": "2026-12-12T00:57:27Z",
+    "nc2c4dd46f42d": "2026-12-12T00:57:27Z",
+    "nf43304595c3a": "2026-12-12T00:57:27Z",
+    "nd1e77fa42a46": "2026-12-12T00:57:27Z",
+    "nde2342acf724": "2026-12-12T00:57:27Z",
+    "na6f4efde6554": "2026-12-12T00:57:27Z",
+    "n4dc1cbd11340": "2026-12-12T00:57:27Z",
+    "n07ab1f68d0da": "2026-12-12T00:57:27Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 6,
-    "discoveredArticles": 250,
-    "checkedArticles": 250,
+    "discoveredArticles": 265,
+    "checkedArticles": 265,
     "failedArticles": 0
   },
   "history": [
@@ -12675,14 +13132,66 @@
         "46": 6,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-12T00:57:27Z",
+      "counts": {
+        "01": 15,
+        "02": 4,
+        "03": 5,
+        "04": 4,
+        "05": 6,
+        "06": 6,
+        "07": 3,
+        "08": 2,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 4,
+        "13": 20,
+        "14": 3,
+        "15": 8,
+        "16": 16,
+        "17": 1,
+        "18": 10,
+        "19": 6,
+        "20": 7,
+        "21": 3,
+        "22": 5,
+        "23": 8,
+        "24": 2,
+        "25": 4,
+        "26": 20,
+        "27": 11,
+        "28": 15,
+        "29": 9,
+        "30": 1,
+        "31": 2,
+        "32": 13,
+        "33": 7,
+        "34": 9,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 8,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 2,
+        "46": 6,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-11T21:54:24.656Z",
+    "checkedAt": "2026-12-12T00:57:28.954Z",
     "source": {
-      "snapshotId": "7563e455-2e14-4a47-b261-4db3cffab989",
-      "capturedAt": 1796940549334
+      "snapshotId": "6da6014b-248d-4cf0-86eb-ff5cb907c51d",
+      "capturedAt": 1797027025959
     }
   }
 }
