@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-13T00:56:35Z",
+  "generatedAt": "2026-12-13T03:52:45Z",
   "articles": [
     {
       "key": "n84ea87535077",
@@ -1101,6 +1101,8 @@
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/347381973/rectangle_large_type_2_1ef20f8df04afe78279d05d4b72a3dcf.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
+        "シニア",
+        "シニアライフ",
         "今治市",
         "土産",
         "愛媛県",
@@ -1394,7 +1396,7 @@
       "author": {
         "handle": "dreamy_murre1782",
         "name": "東雲 ハカル",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/345794430/profile_c24b9b264ae9aa6dceac6c2f06aee337.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/348912236/profile_1ff97aa08769cdd319f97f4d95aa83ca.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/346925332/rectangle_large_type_2_3b2ae944fced2522f48e60b971f74ba6.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -4435,7 +4437,7 @@
       "author": {
         "handle": "dreamy_murre1782",
         "name": "東雲 ハカル",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/345794430/profile_c24b9b264ae9aa6dceac6c2f06aee337.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/348912236/profile_1ff97aa08769cdd319f97f4d95aa83ca.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/346930809/rectangle_large_type_2_e6b18fbac9a7e6c1ef6e4bb0dd3a8375.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -14342,11 +14344,63 @@
         "46": 6,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-13T03:52:45Z",
+      "counts": {
+        "01": 15,
+        "02": 4,
+        "03": 5,
+        "04": 4,
+        "05": 6,
+        "06": 6,
+        "07": 3,
+        "08": 2,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 5,
+        "13": 21,
+        "14": 3,
+        "15": 9,
+        "16": 18,
+        "17": 2,
+        "18": 12,
+        "19": 6,
+        "20": 7,
+        "21": 3,
+        "22": 5,
+        "23": 20,
+        "24": 3,
+        "25": 5,
+        "26": 20,
+        "27": 11,
+        "28": 15,
+        "29": 9,
+        "30": 1,
+        "31": 2,
+        "32": 13,
+        "33": 7,
+        "34": 9,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 8,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 2,
+        "46": 6,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-13T00:56:36.985Z",
+    "checkedAt": "2026-12-13T03:52:46.618Z",
     "source": {
       "snapshotId": "a9a0398a-a261-49e5-8d46-a7e7125886a4",
       "capturedAt": 1797111683671
