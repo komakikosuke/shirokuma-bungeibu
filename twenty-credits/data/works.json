@@ -7,11 +7,11 @@
     "since": "2026-12-08T19:00:00+09:00",
     "until": "2026-12-09T00:00:00+09:00"
   },
-  "generatedAt": "2026-12-08T16:03:25Z",
+  "generatedAt": "2026-12-14T18:40:22Z",
   "countRule": "extended-grapheme-clusters:regex-2024.11.6:unicode-16.0",
   "sourceSummary": {
-    "checked": 153,
-    "extracted": 146
+    "checked": 154,
+    "extracted": 147
   },
   "works": [
     {
@@ -61,6 +61,18 @@
       "title": "【20字小説】終わったはずの地獄",
       "publishedAt": "2026-12-08T20:00:07+09:00",
       "url": "https://note.com/hiroshi_jiromaru/n/n920afe7cf5a0"
+    },
+    {
+      "key": "ne0a5fc74c53a",
+      "text": "初めては雨の日の車の中。狼にあげたんだ。",
+      "charCount": 20,
+      "authorName": "月穂 翠（つきほです♪）",
+      "handle": "cheeky_slug5924",
+      "creditGroup": "membership",
+      "sourceType": "extracted",
+      "title": "#20字小説 『初めて』 #シロクマ文芸部",
+      "publishedAt": "2026-12-08T20:00:11+09:00",
+      "url": "https://note.com/cheeky_slug5924/n/ne0a5fc74c53a"
     },
     {
       "key": "nbe886aaebe31",
