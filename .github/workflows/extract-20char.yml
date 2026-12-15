@@ -16,8 +16,8 @@ on:
       - "twenty-credits/app.js"
       - "tests/test_twenty_playback.mjs"
   schedule:
-    # GitHub Actions uses UTC. 15:00 UTC = Wednesday 00:00 JST.
-    - cron: "0 15 * * 2"
+    # GitHub Actions uses UTC. 15:07 UTC = Wednesday 00:07 JST.
+    - cron: "7 15 * * 2"
   pull_request:
     paths:
       - "scripts/extract-20char.py"
