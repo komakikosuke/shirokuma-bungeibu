@@ -1,8 +1,32 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-14T21:50:59Z",
+  "generatedAt": "2026-12-15T01:05:24Z",
   "articles": [
+    {
+      "key": "n71579ee5cce8",
+      "url": "https://note.com/cheeky_crane346/n/n71579ee5cce8",
+      "title": "冬の置き手紙【シロクマ文芸部】",
+      "publishedAt": "2026-12-15T08:14:43+09:00",
+      "author": {
+        "handle": "cheeky_crane346",
+        "name": "光輝の奇譚",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/261961445/profile_d8494501b22a670bfe62f1d88b3301b8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347505938/rectangle_large_type_2_9ed4dd6661014759d5a8372391a7d49b.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "京都府",
+        "置き手紙",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-15T01:05:24Z",
+      "isMember": true
+    },
     {
       "key": "na0b860bf879a",
       "url": "https://note.com/serene_tiger5389/n/na0b860bf879a",
@@ -9492,13 +9516,14 @@
     "n1fd7ac714794": "2026-12-14T15:55:48Z",
     "n2170cde8dd4d": "2026-12-14T15:55:48Z",
     "n1b4d3f4711ee": "2026-12-14T15:55:48Z",
-    "na0b860bf879a": "2026-12-14T21:50:59Z"
+    "na0b860bf879a": "2026-12-14T21:50:59Z",
+    "n71579ee5cce8": "2026-12-15T01:05:24Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 7,
-    "discoveredArticles": 307,
-    "checkedArticles": 307,
+    "discoveredArticles": 308,
+    "checkedArticles": 308,
     "failedArticles": 0
   },
   "history": [
@@ -15845,11 +15870,63 @@
         "46": 6,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-15T01:05:24Z",
+      "counts": {
+        "01": 15,
+        "02": 4,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 6,
+        "07": 3,
+        "08": 2,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 5,
+        "13": 21,
+        "14": 3,
+        "15": 10,
+        "16": 20,
+        "17": 2,
+        "18": 12,
+        "19": 6,
+        "20": 8,
+        "21": 9,
+        "22": 5,
+        "23": 23,
+        "24": 3,
+        "25": 6,
+        "26": 22,
+        "27": 13,
+        "28": 15,
+        "29": 9,
+        "30": 1,
+        "31": 2,
+        "32": 13,
+        "33": 8,
+        "34": 9,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 9,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 3,
+        "46": 6,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-14T21:51:00.550Z",
+    "checkedAt": "2026-12-15T01:05:25.612Z",
     "source": {
       "snapshotId": "4c769e54-da58-43f5-97ee-3b67f2f767a7",
       "capturedAt": 1797284622175
