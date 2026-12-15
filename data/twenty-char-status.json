@@ -1,17 +1,17 @@
 {
   "version": 1,
   "status": "ready",
-  "eventDate": "2026-12-08",
+  "eventDate": "2026-12-15",
   "workCount": 147,
-  "membershipCount": 12,
-  "clubCount": 135,
+  "membershipCount": 18,
+  "clubCount": 129,
   "sourceWindow": {
-    "since": "2026-12-08T19:00:00+09:00",
-    "until": "2026-12-09T00:00:00+09:00"
+    "since": "2026-12-15T19:00:00+09:00",
+    "until": "2026-12-16T00:00:00+09:00"
   },
-  "updatedAt": "2026-12-14T18:40:22Z",
+  "updatedAt": "2026-12-15T18:37:59Z",
   "membershipSource": {
-    "snapshotId": "f25c4bc8-1fdd-472d-a709-ba9c8aa042c8",
-    "capturedAt": 1796767613042
+    "snapshotId": "4c769e54-da58-43f5-97ee-3b67f2f767a7",
+    "capturedAt": 1797284622175
   }
 }
