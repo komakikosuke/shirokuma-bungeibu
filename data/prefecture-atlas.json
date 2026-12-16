@@ -1,8 +1,38 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-16T06:49:29Z",
+  "generatedAt": "2026-12-16T09:49:58Z",
   "articles": [
+    {
+      "key": "nc5ffa68707da",
+      "url": "https://note.com/grand_dietes7056/n/nc5ffa68707da",
+      "title": "エッセイ　いちご・あまおう",
+      "publishedAt": "2026-12-16T16:12:27+09:00",
+      "author": {
+        "handle": "grand_dietes7056",
+        "name": "ドーナツ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/313566399/profile_3f18a6134232e4f770598176ac9c6751.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/350592198/rectangle_large_type_2_e8f9e24e99d6769bf79a6703922b9140.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "あまおう",
+        "いちご",
+        "いちご祭り",
+        "エッセイ",
+        "シロクマ文芸部",
+        "毎週ショートショートnote",
+        "田丸雅智15周年",
+        "田原にか",
+        "福岡",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "40"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-16T09:49:58Z",
+      "isMember": false
+    },
     {
       "key": "n158fd64c375e",
       "url": "https://note.com/fujiko_bimoji/n/n158fd64c375e",
@@ -9854,13 +9884,14 @@
     "nbad6ebf99209": "2026-12-15T18:51:48Z",
     "n5dadffae2a0d": "2026-12-16T00:57:06Z",
     "n158fd64c375e": "2026-12-16T06:49:29Z",
-    "ne2a1d4093074": "2026-12-16T06:49:29Z"
+    "ne2a1d4093074": "2026-12-16T06:49:29Z",
+    "nc5ffa68707da": "2026-12-16T09:49:58Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 7,
-    "discoveredArticles": 319,
-    "checkedArticles": 319,
+    "discoveredArticles": 320,
+    "checkedArticles": 320,
     "failedArticles": 0
   },
   "history": [
@@ -16779,11 +16810,63 @@
         "46": 6,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-16T09:49:58Z",
+      "counts": {
+        "01": 15,
+        "02": 4,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 6,
+        "07": 4,
+        "08": 2,
+        "09": 4,
+        "10": 2,
+        "11": 7,
+        "12": 5,
+        "13": 22,
+        "14": 4,
+        "15": 10,
+        "16": 21,
+        "17": 2,
+        "18": 13,
+        "19": 6,
+        "20": 8,
+        "21": 9,
+        "22": 5,
+        "23": 24,
+        "24": 3,
+        "25": 6,
+        "26": 22,
+        "27": 14,
+        "28": 15,
+        "29": 9,
+        "30": 1,
+        "31": 2,
+        "32": 15,
+        "33": 8,
+        "34": 9,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 12,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 3,
+        "46": 6,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-16T06:49:30.880Z",
+    "checkedAt": "2026-12-16T09:49:59.954Z",
     "source": {
       "snapshotId": "b065e48a-6741-4002-9853-47ab7c3a572b",
       "capturedAt": 1797371118739
