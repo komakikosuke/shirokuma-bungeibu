@@ -1,8 +1,101 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-16T09:49:58Z",
+  "generatedAt": "2026-12-16T12:55:01Z",
   "articles": [
+    {
+      "key": "nfd6d09990827",
+      "url": "https://note.com/tt_poyo3216/n/nfd6d09990827",
+      "title": "銀山温泉｜昼と夜で別の顔",
+      "publishedAt": "2026-12-16T21:06:36+09:00",
+      "author": {
+        "handle": "tt_poyo3216",
+        "name": "タイセイ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/276604004/profile_eec6e11485fe03262c98c79753726feb.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/350229997/rectangle_large_type_2_8ce27e92859121989b63aa5c5791a390.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "山形",
+        "山形県",
+        "旅の記録",
+        "温泉",
+        "記事で塗る日本地図",
+        "銀山温泉"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-16T12:55:01Z",
+      "isMember": false
+    },
+    {
+      "key": "nfe3be00d9a56",
+      "url": "https://note.com/soratuki_japan/n/nfe3be00d9a56",
+      "title": "黄泉比良坂（よもつひらさか）はどこにある？古事記が「今は出雲国」と書いた、あの世の入口",
+      "publishedAt": "2026-12-16T20:00:00+09:00",
+      "author": {
+        "handle": "soratuki_japan",
+        "name": "そらつき|Japanese Myths, Yokai & Traditions",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/318811347/profile_e2e526d4840b8b201a955793c9c2933f.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/350546291/rectangle_large_type_2_ebeecd2a6dcb32cef22904ae1116013f.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "伊賦夜坂",
+        "出雲",
+        "古事記",
+        "島根県",
+        "日本神話",
+        "松江市",
+        "神話",
+        "記事で塗る日本地図",
+        "黄泉比良坂"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-16T12:55:01Z",
+      "isMember": false
+    },
+    {
+      "key": "ne4e0d0784aa7",
+      "url": "https://note.com/serene_yarrow436/n/ne4e0d0784aa7",
+      "title": "関東キュビズム",
+      "publishedAt": "2026-12-16T18:50:09+09:00",
+      "author": {
+        "handle": "serene_yarrow436",
+        "name": "ポールミセス",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/330720125/profile_555bb1d72392f8058dcc0d665f83f62d.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/350567155/rectangle_large_type_2_4cffb06dd4e7e418fa979983e9767098.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "AIとやってみた",
+        "なんのはなしですか",
+        "エッセイ",
+        "千葉県",
+        "埼玉県",
+        "掌編小説",
+        "東京都",
+        "栃木県",
+        "神奈川県",
+        "群馬県",
+        "茨城県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-16T12:55:01Z",
+      "isMember": false
+    },
     {
       "key": "nc5ffa68707da",
       "url": "https://note.com/grand_dietes7056/n/nc5ffa68707da",
@@ -884,13 +977,13 @@
     },
     {
       "key": "n2bbdf0ad6f44",
-      "url": "https://note.com/tsuyoshiisd/n/n2bbdf0ad6f44",
+      "url": "https://note.com/paint_blue_gang/n/n2bbdf0ad6f44",
       "title": "青い薔薇と青の幽玄 by PAINT BLUE GANG",
       "publishedAt": "2026-12-12T18:02:32+09:00",
       "author": {
-        "handle": "tsuyoshiisd",
+        "handle": "paint_blue_gang",
         "name": "PBG",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/348547315/rectangle_large_type_2_dbee27ec201aff9adaf0c0ff0296416d.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -1110,13 +1203,13 @@
     },
     {
       "key": "n1f0407f9c767",
-      "url": "https://note.com/tsuyoshiisd/n/n1f0407f9c767",
+      "url": "https://note.com/paint_blue_gang/n/n1f0407f9c767",
       "title": "海地獄と青の幽玄 by PAINT BLUE GANG",
       "publishedAt": "2026-12-11T18:21:45+09:00",
       "author": {
-        "handle": "tsuyoshiisd",
+        "handle": "paint_blue_gang",
         "name": "PBG",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/348056979/rectangle_large_type_2_29187d7a6f398bb55313364878a14872.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -1271,13 +1364,13 @@
     },
     {
       "key": "ncee16e720d06",
-      "url": "https://note.com/tsuyoshiisd/n/ncee16e720d06",
+      "url": "https://note.com/paint_blue_gang/n/ncee16e720d06",
       "title": "長崎と青の幽玄 by PAINT BLUE GANG",
       "publishedAt": "2026-12-11T08:32:25+09:00",
       "author": {
-        "handle": "tsuyoshiisd",
+        "handle": "paint_blue_gang",
         "name": "PBG",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/347827517/rectangle_large_type_2_3f75b16919bb1e15971453e16588d69b.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -1417,13 +1510,13 @@
     },
     {
       "key": "n735911f760e7",
-      "url": "https://note.com/tsuyoshiisd/n/n735911f760e7",
+      "url": "https://note.com/paint_blue_gang/n/n735911f760e7",
       "title": "薩摩切子と青の幽玄 by PAINT BLUE GANG",
       "publishedAt": "2026-12-11T06:55:10+09:00",
       "author": {
-        "handle": "tsuyoshiisd",
+        "handle": "paint_blue_gang",
         "name": "PBG",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/347795029/rectangle_large_type_2_df3b4fe4c002a601e951415de6a7e876.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -2741,13 +2834,13 @@
     },
     {
       "key": "nb3d776143ac6",
-      "url": "https://note.com/tsuyoshiisd/n/nb3d776143ac6",
+      "url": "https://note.com/paint_blue_gang/n/nb3d776143ac6",
       "title": "青紙と青の幽玄 by PAINT BLUE GANG",
       "publishedAt": "2026-12-07T17:59:02+09:00",
       "author": {
-        "handle": "tsuyoshiisd",
+        "handle": "paint_blue_gang",
         "name": "PBG",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/346105569/rectangle_large_type_2_c3eb684c6c87a44bca29f3250185b828.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -2924,13 +3017,13 @@
     },
     {
       "key": "n926510b50efd",
-      "url": "https://note.com/tsuyoshiisd/n/n926510b50efd",
+      "url": "https://note.com/paint_blue_gang/n/n926510b50efd",
       "title": "有田と青の幽玄 by PAINT BLUE GANG",
       "publishedAt": "2026-12-07T07:40:04+09:00",
       "author": {
-        "handle": "tsuyoshiisd",
+        "handle": "paint_blue_gang",
         "name": "PBG",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/345883903/rectangle_large_type_2_3667ca34a723e9620fb2d71bff990ac8.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -3309,13 +3402,13 @@
     },
     {
       "key": "n5addd57dbfbb",
-      "url": "https://note.com/tsuyoshiisd/n/n5addd57dbfbb",
+      "url": "https://note.com/paint_blue_gang/n/n5addd57dbfbb",
       "title": "青龍と青の幽玄 by PAINT BLUE GANG",
       "publishedAt": "2026-12-06T03:22:59+09:00",
       "author": {
-        "handle": "tsuyoshiisd",
+        "handle": "paint_blue_gang",
         "name": "PBG",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/345323232/rectangle_large_type_2_b930e7022b1af1861958486476ecf2b7.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -3512,13 +3605,13 @@
     },
     {
       "key": "nc3faae942a1e",
-      "url": "https://note.com/tsuyoshiisd/n/nc3faae942a1e",
+      "url": "https://note.com/paint_blue_gang/n/nc3faae942a1e",
       "title": "福岡と青の幽玄 by PAINT BLUE GANG",
       "publishedAt": "2026-12-05T20:09:17+09:00",
       "author": {
-        "handle": "tsuyoshiisd",
+        "handle": "paint_blue_gang",
         "name": "PBG",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/345166381/rectangle_large_type_2_7d25dcd4e6f28efbd9603b5f32da481d.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -3539,13 +3632,13 @@
     },
     {
       "key": "na2bf41ba3c8c",
-      "url": "https://note.com/tsuyoshiisd/n/na2bf41ba3c8c",
+      "url": "https://note.com/paint_blue_gang/n/na2bf41ba3c8c",
       "title": "青森と青の幽玄 by PAINT BLUE GANG",
       "publishedAt": "2026-12-05T18:55:34+09:00",
       "author": {
-        "handle": "tsuyoshiisd",
+        "handle": "paint_blue_gang",
         "name": "PBG",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/345138817/rectangle_large_type_2_37e11411b0c900c1e329ea328a486502.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -4234,13 +4327,13 @@
     },
     {
       "key": "nc3f0135adea2",
-      "url": "https://note.com/tsuyoshiisd/n/nc3f0135adea2",
+      "url": "https://note.com/paint_blue_gang/n/nc3f0135adea2",
       "title": "青い池と青の幽玄 by PAINT BLUE GANG",
       "publishedAt": "2026-12-04T20:40:02+09:00",
       "author": {
-        "handle": "tsuyoshiisd",
+        "handle": "paint_blue_gang",
         "name": "PBG",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/344707884/rectangle_large_type_2_9914b4eee30e102fb11ba71e748c44af.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -4373,13 +4466,13 @@
     },
     {
       "key": "n0b3236d15f3d",
-      "url": "https://note.com/tsuyoshiisd/n/n0b3236d15f3d",
+      "url": "https://note.com/paint_blue_gang/n/n0b3236d15f3d",
       "title": "琉球藍と青の幽玄 by PAINT BLUE GANG",
       "publishedAt": "2026-12-04T19:20:28+09:00",
       "author": {
-        "handle": "tsuyoshiisd",
+        "handle": "paint_blue_gang",
         "name": "PBG",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/344675202/rectangle_large_type_2_c58eff68a017e7d4faadcc55e5221341.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -4502,13 +4595,13 @@
     },
     {
       "key": "n84e4f1b7f57c",
-      "url": "https://note.com/tsuyoshiisd/n/n84e4f1b7f57c",
+      "url": "https://note.com/paint_blue_gang/n/n84e4f1b7f57c",
       "title": "仁淀ブルーと青の幽玄 by PAINT BLUE GANG",
       "publishedAt": "2026-12-04T08:03:39+09:00",
       "author": {
-        "handle": "tsuyoshiisd",
+        "handle": "paint_blue_gang",
         "name": "PBG",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/344437529/rectangle_large_type_2_462eedccb09214013393b5e4c9d2473d.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -4681,13 +4774,13 @@
     },
     {
       "key": "nbec9d0348fbb",
-      "url": "https://note.com/tsuyoshiisd/n/nbec9d0348fbb",
+      "url": "https://note.com/paint_blue_gang/n/nbec9d0348fbb",
       "title": "児島のジーンズと青の幽玄 by PAINT BLUE GANG",
       "publishedAt": "2026-12-03T23:41:36+09:00",
       "author": {
-        "handle": "tsuyoshiisd",
+        "handle": "paint_blue_gang",
         "name": "PBG",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/343739818/profile_d35f55a38eb1e69807ceb1cd9ad6232f.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/344339000/rectangle_large_type_2_ce3332eaeffcdefb478e9f65fa31e434.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -9885,13 +9978,16 @@
     "n5dadffae2a0d": "2026-12-16T00:57:06Z",
     "n158fd64c375e": "2026-12-16T06:49:29Z",
     "ne2a1d4093074": "2026-12-16T06:49:29Z",
-    "nc5ffa68707da": "2026-12-16T09:49:58Z"
+    "nc5ffa68707da": "2026-12-16T09:49:58Z",
+    "nfd6d09990827": "2026-12-16T12:55:01Z",
+    "nfe3be00d9a56": "2026-12-16T12:55:01Z",
+    "ne4e0d0784aa7": "2026-12-16T12:55:01Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 7,
-    "discoveredArticles": 320,
-    "checkedArticles": 320,
+    "discoveredArticles": 323,
+    "checkedArticles": 323,
     "failedArticles": 0
   },
   "history": [
@@ -16862,11 +16958,63 @@
         "46": 6,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-16T12:55:01Z",
+      "counts": {
+        "01": 15,
+        "02": 4,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 7,
+        "07": 4,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 8,
+        "12": 6,
+        "13": 23,
+        "14": 5,
+        "15": 10,
+        "16": 21,
+        "17": 2,
+        "18": 13,
+        "19": 6,
+        "20": 8,
+        "21": 9,
+        "22": 5,
+        "23": 24,
+        "24": 3,
+        "25": 6,
+        "26": 22,
+        "27": 14,
+        "28": 15,
+        "29": 9,
+        "30": 1,
+        "31": 2,
+        "32": 16,
+        "33": 8,
+        "34": 9,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 12,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 3,
+        "46": 6,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-16T09:49:59.954Z",
+    "checkedAt": "2026-12-16T12:55:02.978Z",
     "source": {
       "snapshotId": "b065e48a-6741-4002-9853-47ab7c3a572b",
       "capturedAt": 1797371118739
