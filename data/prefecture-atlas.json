@@ -1,8 +1,58 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-17T12:51:41Z",
+  "generatedAt": "2026-12-17T15:50:29Z",
   "articles": [
+    {
+      "key": "n79426ed50488",
+      "url": "https://note.com/hachi_natsu8/n/n79426ed50488",
+      "title": "やっと出雲大社に行けた…！",
+      "publishedAt": "2026-12-17T23:34:35+09:00",
+      "author": {
+        "handle": "hachi_natsu8",
+        "name": "八月なつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/351238851/profile_b0981c43a08d843564ffb32ed274a4f7.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/351262733/rectangle_large_type_2_13d47d83cb26d059071fa325f73d2314.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "わたしの旅行記",
+        "一度は行きたいあの場所",
+        "出雲大社",
+        "島根県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-17T15:50:29Z",
+      "isMember": false
+    },
+    {
+      "key": "n05c5aae256e0",
+      "url": "https://note.com/proper_hyena2422/n/n05c5aae256e0",
+      "title": "尾道、坂の途中の猫が守る七通目の手紙",
+      "publishedAt": "2026-12-17T22:26:54+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/351243387/rectangle_large_type_2_21e223bf89515cd3dbf0466dc562c5bd.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ファンタジー",
+        "尾道",
+        "広島県",
+        "短編小説",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "34"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-17T15:50:29Z",
+      "isMember": false
+    },
     {
       "key": "n52db697b8e07",
       "url": "https://note.com/shitamichitabito/n/n52db697b8e07",
@@ -288,31 +338,6 @@
       "prefectures": [
         "11",
         "13"
-      ],
-      "isPaid": false,
-      "firstCollectedAt": "2026-12-16T15:48:49Z",
-      "isMember": false
-    },
-    {
-      "key": "n913ddd52fe5c",
-      "url": "https://note.com/proper_hyena2422/n/n913ddd52fe5c",
-      "title": "角館、午前零時の武家屋敷に残る雪の足跡",
-      "publishedAt": "2026-12-16T22:03:15+09:00",
-      "author": {
-        "handle": "proper_hyena2422",
-        "name": "proper_hyena2422",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
-      },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/350748321/rectangle_large_type_2_391add808e8cd2a8405ac3f47a7585e4.png?fit=bounds&quality=85&width=1280",
-      "tags": [
-        "ホラー",
-        "短編小説",
-        "秋田県",
-        "角館",
-        "記事で塗る日本地図"
-      ],
-      "prefectures": [
-        "05"
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-16T15:48:49Z",
@@ -10309,13 +10334,15 @@
     "n52db697b8e07": "2026-12-17T12:51:41Z",
     "n6026c5e1aa6f": "2026-12-17T12:51:41Z",
     "n9f908def020a": "2026-12-17T12:51:41Z",
-    "nd20719ad91d2": "2026-12-17T12:51:41Z"
+    "nd20719ad91d2": "2026-12-17T12:51:41Z",
+    "n79426ed50488": "2026-12-17T15:50:29Z",
+    "n05c5aae256e0": "2026-12-17T15:50:29Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 7,
-    "discoveredArticles": 334,
-    "checkedArticles": 334,
+    "discoveredArticles": 336,
+    "checkedArticles": 336,
     "failedArticles": 0
   },
   "history": [
@@ -17754,11 +17781,63 @@
         "46": 7,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-17T15:50:29Z",
+      "counts": {
+        "01": 16,
+        "02": 4,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 7,
+        "07": 4,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 6,
+        "13": 24,
+        "14": 5,
+        "15": 10,
+        "16": 22,
+        "17": 2,
+        "18": 13,
+        "19": 6,
+        "20": 8,
+        "21": 9,
+        "22": 5,
+        "23": 25,
+        "24": 3,
+        "25": 6,
+        "26": 24,
+        "27": 15,
+        "28": 15,
+        "29": 9,
+        "30": 1,
+        "31": 2,
+        "32": 17,
+        "33": 9,
+        "34": 10,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 13,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 3,
+        "46": 7,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-17T12:51:42.516Z",
+    "checkedAt": "2026-12-17T15:50:30.652Z",
     "source": {
       "snapshotId": "2d656f93-36a4-47fb-abac-b31067b44a4e",
       "capturedAt": 1797457638976
