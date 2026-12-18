@@ -1,8 +1,36 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-18T09:48:44Z",
+  "generatedAt": "2026-12-18T12:52:07Z",
   "articles": [
+    {
+      "key": "n9b078e6886ed",
+      "url": "https://note.com/powerslam/n/n9b078e6886ed",
+      "title": "【#記事で塗る日本地図】お父さんも食べた、お母さんも食べたカツ丼の「野村」(岡山市)",
+      "publishedAt": "2026-12-18T21:29:54+09:00",
+      "author": {
+        "handle": "powerslam",
+        "name": "ふるやのもり",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/20773462/profile_f4ff53cf1cd9a9d2add736881e934228.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/349736683/rectangle_large_type_2_03be3cbdf3f56c98b6f5af6c27985d2a.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "カツ丼",
+        "吉備国際大学",
+        "大学生",
+        "岡山県",
+        "記事で塗る日本地図",
+        "野村",
+        "高梁市"
+      ],
+      "prefectures": [
+        "33"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-18T12:52:07Z",
+      "isMember": false
+    },
     {
       "key": "n505eeb676902",
       "url": "https://note.com/asahikobako/n/n505eeb676902",
@@ -4442,6 +4470,33 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-05T03:56:03Z",
+      "isMember": false
+    },
+    {
+      "key": "n02f09aef45b5",
+      "url": "https://note.com/pocopan_1959/n/n02f09aef45b5",
+      "title": "【奥が深い船橋「ふなばし三番瀬海浜公園」】【街歩き紹介：No.002】",
+      "publishedAt": "2026-12-05T06:44:13+09:00",
+      "author": {
+        "handle": "pocopan_1959",
+        "name": "pocopanさん",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/264723155/profile_7f60db1ac73e52a65759c10c4fb0ee23.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344861679/rectangle_large_type_2_9db2064507b63a15e4dc05096e1fddf5.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ふなばし三番瀬海浜公園",
+        "カワウソくんを追いかけろ",
+        "冒険",
+        "千葉県",
+        "地図",
+        "街歩き",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "12"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-18T12:52:07Z",
       "isMember": false
     },
     {
@@ -10505,13 +10560,15 @@
     "nb0c620f53088": "2026-12-18T06:52:24Z",
     "n55454375ecb2": "2026-12-18T06:52:24Z",
     "n25c97c519131": "2026-12-18T06:52:24Z",
-    "n505eeb676902": "2026-12-18T09:48:44Z"
+    "n505eeb676902": "2026-12-18T09:48:44Z",
+    "n9b078e6886ed": "2026-12-18T12:52:07Z",
+    "n02f09aef45b5": "2026-12-18T12:52:07Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 7,
-    "discoveredArticles": 342,
-    "checkedArticles": 342,
+    "discoveredArticles": 344,
+    "checkedArticles": 344,
     "failedArticles": 0
   },
   "history": [
@@ -18314,11 +18371,63 @@
         "46": 7,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-18T12:52:07Z",
+      "counts": {
+        "01": 17,
+        "02": 4,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 7,
+        "07": 4,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 24,
+        "14": 5,
+        "15": 10,
+        "16": 22,
+        "17": 2,
+        "18": 13,
+        "19": 6,
+        "20": 9,
+        "21": 9,
+        "22": 6,
+        "23": 25,
+        "24": 3,
+        "25": 6,
+        "26": 25,
+        "27": 15,
+        "28": 15,
+        "29": 9,
+        "30": 1,
+        "31": 3,
+        "32": 18,
+        "33": 10,
+        "34": 10,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 13,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 3,
+        "46": 7,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-18T09:48:45.810Z",
+    "checkedAt": "2026-12-18T12:52:08.710Z",
     "source": {
       "snapshotId": "cd24f6fc-d4c8-4545-8340-0a293b9f667c",
       "capturedAt": 1797544117917
