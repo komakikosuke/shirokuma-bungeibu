@@ -1,8 +1,58 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-18T12:52:07Z",
+  "generatedAt": "2026-12-18T15:48:18Z",
   "articles": [
+    {
+      "key": "ne7d0ebe98ca5",
+      "url": "https://note.com/kaoruhiko01kyoto/n/ne7d0ebe98ca5",
+      "title": "【大阪難波・1214】 四半世紀ぶりの裏難波から、",
+      "publishedAt": "2026-12-19T00:25:09+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/350265700/rectangle_large_type_2_8c69535e21babac69e75da6dd9389e1d.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "Citadines",
+        "堺筋",
+        "大阪府",
+        "裏難波",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-18T15:48:18Z",
+      "isMember": false
+    },
+    {
+      "key": "n6ed9df8c0d98",
+      "url": "https://note.com/proper_hyena2422/n/n6ed9df8c0d98",
+      "title": "桜島フェリー、二十三時四分の灰色の乗船券",
+      "publishedAt": "2026-12-18T22:08:16+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/351759816/rectangle_large_type_2_1feddca71ab131df84cfe9478168f4eb.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ミステリー",
+        "桜島",
+        "短編小説",
+        "記事で塗る日本地図",
+        "鹿児島県"
+      ],
+      "prefectures": [
+        "46"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-18T15:48:18Z",
+      "isMember": false
+    },
     {
       "key": "n9b078e6886ed",
       "url": "https://note.com/powerslam/n/n9b078e6886ed",
@@ -9421,6 +9471,36 @@
       "isMember": false
     },
     {
+      "key": "na2e9c62192e4",
+      "url": "https://note.com/tasty_zebra496/n/na2e9c62192e4",
+      "title": "BOOK HOTEL京都九条に泊まりに行こうよ📚️(秋号)",
+      "publishedAt": "2026-08-31T19:58:24+09:00",
+      "author": {
+        "handle": "tasty_zebra496",
+        "name": "旅行と読書が好きな旅読家 神京聖司",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/349660360/profile_71b87ec38962caebcfcf183b8caa73a9.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/308911201/rectangle_large_type_2_2a63cc4a35c190e91c22e5b6d40ca365.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "2026年のいっぽん",
+        "JR京都駅",
+        "この街がすき",
+        "この駅がすき",
+        "フロント",
+        "京都九条",
+        "京都府",
+        "地下鉄",
+        "時間",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-18T15:48:18Z",
+      "isMember": false
+    },
+    {
       "key": "n43f83933131c",
       "url": "https://note.com/point_mazuhakore/n/n43f83933131c",
       "title": "楽天寄付先リンク(通常リンク)| 熊本地震により被災された皆様に深くお見舞いを申し上げます| ふるさと納税| Poma Noah",
@@ -10562,13 +10642,16 @@
     "n25c97c519131": "2026-12-18T06:52:24Z",
     "n505eeb676902": "2026-12-18T09:48:44Z",
     "n9b078e6886ed": "2026-12-18T12:52:07Z",
-    "n02f09aef45b5": "2026-12-18T12:52:07Z"
+    "n02f09aef45b5": "2026-12-18T12:52:07Z",
+    "ne7d0ebe98ca5": "2026-12-18T15:48:18Z",
+    "n6ed9df8c0d98": "2026-12-18T15:48:18Z",
+    "na2e9c62192e4": "2026-12-18T15:48:18Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 7,
-    "discoveredArticles": 344,
-    "checkedArticles": 344,
+    "discoveredArticles": 347,
+    "checkedArticles": 347,
     "failedArticles": 0
   },
   "history": [
@@ -18423,11 +18506,63 @@
         "46": 7,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-18T15:48:18Z",
+      "counts": {
+        "01": 17,
+        "02": 4,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 7,
+        "07": 4,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 24,
+        "14": 5,
+        "15": 10,
+        "16": 22,
+        "17": 2,
+        "18": 13,
+        "19": 6,
+        "20": 9,
+        "21": 9,
+        "22": 6,
+        "23": 25,
+        "24": 3,
+        "25": 6,
+        "26": 26,
+        "27": 16,
+        "28": 15,
+        "29": 9,
+        "30": 1,
+        "31": 3,
+        "32": 18,
+        "33": 10,
+        "34": 10,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 13,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 3,
+        "46": 8,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-18T12:52:08.710Z",
+    "checkedAt": "2026-12-18T15:48:20.358Z",
     "source": {
       "snapshotId": "cd24f6fc-d4c8-4545-8340-0a293b9f667c",
       "capturedAt": 1797544117917
