@@ -1,8 +1,38 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-18T06:52:24Z",
+  "generatedAt": "2026-12-18T09:48:44Z",
   "articles": [
+    {
+      "key": "n505eeb676902",
+      "url": "https://note.com/asahikobako/n/n505eeb676902",
+      "title": "上高地に向かう途中のかわいい駅（長野県 後編）｜記事で塗る日本地図｜シロクマ文芸部",
+      "publishedAt": "2026-12-18T17:26:25+09:00",
+      "author": {
+        "handle": "asahikobako",
+        "name": "asahi",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/313511725/profile_a1c8013265dfbc9cbdbd5362eae4ef82.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/345022036/rectangle_large_type_2_13d0320077f0a1b6aa3b60df634917b9.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "上高地",
+        "大正池",
+        "弁当",
+        "新島々",
+        "旅の思い出",
+        "景色",
+        "焼岳",
+        "記事で塗る日本地図",
+        "長野県"
+      ],
+      "prefectures": [
+        "20"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-18T09:48:44Z",
+      "isMember": false
+    },
     {
       "key": "nb0c620f53088",
       "url": "https://note.com/makototoku/n/nb0c620f53088",
@@ -10474,13 +10504,14 @@
     "n94b7df67aae0": "2026-12-18T03:48:37Z",
     "nb0c620f53088": "2026-12-18T06:52:24Z",
     "n55454375ecb2": "2026-12-18T06:52:24Z",
-    "n25c97c519131": "2026-12-18T06:52:24Z"
+    "n25c97c519131": "2026-12-18T06:52:24Z",
+    "n505eeb676902": "2026-12-18T09:48:44Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 7,
-    "discoveredArticles": 341,
-    "checkedArticles": 341,
+    "discoveredArticles": 342,
+    "checkedArticles": 342,
     "failedArticles": 0
   },
   "history": [
@@ -18231,11 +18262,63 @@
         "46": 7,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-18T09:48:44Z",
+      "counts": {
+        "01": 17,
+        "02": 4,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 7,
+        "07": 4,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 6,
+        "13": 24,
+        "14": 5,
+        "15": 10,
+        "16": 22,
+        "17": 2,
+        "18": 13,
+        "19": 6,
+        "20": 9,
+        "21": 9,
+        "22": 6,
+        "23": 25,
+        "24": 3,
+        "25": 6,
+        "26": 25,
+        "27": 15,
+        "28": 15,
+        "29": 9,
+        "30": 1,
+        "31": 3,
+        "32": 18,
+        "33": 9,
+        "34": 10,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 13,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 3,
+        "46": 7,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-18T06:52:25.535Z",
+    "checkedAt": "2026-12-18T09:48:45.810Z",
     "source": {
       "snapshotId": "cd24f6fc-d4c8-4545-8340-0a293b9f667c",
       "capturedAt": 1797544117917
