@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-18T15:48:18Z",
+  "generatedAt": "2026-12-18T18:54:19Z",
   "articles": [
     {
       "key": "ne7d0ebe98ca5",
@@ -2061,6 +2061,42 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-11T00:52:22Z",
+      "isMember": false
+    },
+    {
+      "key": "n43aa4760c24b",
+      "url": "https://note.com/geogeist/n/n43aa4760c24b",
+      "title": "山の記録｜水晶山、心と山の重心",
+      "publishedAt": "2026-12-11T07:05:39+09:00",
+      "author": {
+        "handle": "geogeist",
+        "name": "わたくさす｜あるきにすと",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/307242968/profile_dd925015859bfc97a9bbff9d46a2aee0.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346161983/rectangle_large_type_2_fccde59f13d8b8e85eaaaaf1b6800de8.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "しいたけ",
+        "わたくさす節",
+        "クリスタルキング",
+        "フィールドノート",
+        "大都会",
+        "山の信仰",
+        "山の記録",
+        "山歩き",
+        "岐阜県",
+        "文学的実験",
+        "文芸",
+        "水晶山",
+        "田中昌之",
+        "記事で塗る日本地図",
+        "里山",
+        "重心"
+      ],
+      "prefectures": [
+        "21"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-18T18:54:19Z",
       "isMember": false
     },
     {
@@ -10645,13 +10681,14 @@
     "n02f09aef45b5": "2026-12-18T12:52:07Z",
     "ne7d0ebe98ca5": "2026-12-18T15:48:18Z",
     "n6ed9df8c0d98": "2026-12-18T15:48:18Z",
-    "na2e9c62192e4": "2026-12-18T15:48:18Z"
+    "na2e9c62192e4": "2026-12-18T15:48:18Z",
+    "n43aa4760c24b": "2026-12-18T18:54:19Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 7,
-    "discoveredArticles": 347,
-    "checkedArticles": 347,
+    "discoveredArticles": 348,
+    "checkedArticles": 348,
     "failedArticles": 0
   },
   "history": [
@@ -18558,11 +18595,63 @@
         "46": 8,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-18T18:54:19Z",
+      "counts": {
+        "01": 17,
+        "02": 4,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 7,
+        "07": 4,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 24,
+        "14": 5,
+        "15": 10,
+        "16": 22,
+        "17": 2,
+        "18": 13,
+        "19": 6,
+        "20": 9,
+        "21": 10,
+        "22": 6,
+        "23": 25,
+        "24": 3,
+        "25": 6,
+        "26": 26,
+        "27": 16,
+        "28": 15,
+        "29": 9,
+        "30": 1,
+        "31": 3,
+        "32": 18,
+        "33": 10,
+        "34": 10,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 13,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 3,
+        "46": 8,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-18T15:48:20.358Z",
+    "checkedAt": "2026-12-18T18:54:20.332Z",
     "source": {
       "snapshotId": "cd24f6fc-d4c8-4545-8340-0a293b9f667c",
       "capturedAt": 1797544117917
