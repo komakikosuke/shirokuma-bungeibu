@@ -1,8 +1,58 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-18T00:51:38Z",
+  "generatedAt": "2026-12-18T03:48:37Z",
   "articles": [
+    {
+      "key": "n23dc6c825a5d",
+      "url": "https://note.com/nice_nerine137/n/n23dc6c825a5d",
+      "title": "桜を浴びに行く、春の温泉│記事で塗る日本地図・島根県邑智郡美郷町",
+      "publishedAt": "2026-12-18T12:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346480854/rectangle_large_type_2_5b6fa7039f30f7394075b79427671b2d.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "とむとむの内省日記",
+        "島根県",
+        "島根県邑智郡美郷町",
+        "桜の季節",
+        "温泉",
+        "美郷町",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-18T03:48:37Z",
+      "isMember": false
+    },
+    {
+      "key": "n94b7df67aae0",
+      "url": "https://note.com/lucky_rabbit1090/n/n94b7df67aae0",
+      "title": "異界に入り込んだかと思った",
+      "publishedAt": "2026-12-18T11:27:58+09:00",
+      "author": {
+        "handle": "lucky_rabbit1090",
+        "name": "ノクト工房",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/339399329/profile_6c02e57132049cd6a8dff6d484b84194.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/351467935/rectangle_large_type_2_3dc1aa7fe5803a5bf09e1bd87b9c24bd.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "北海道",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-18T03:48:37Z",
+      "isMember": false
+    },
     {
       "key": "n79426ed50488",
       "url": "https://note.com/hachi_natsu8/n/n79426ed50488",
@@ -975,6 +1025,7 @@
         "幻想文学",
         "生地",
         "皇国晴",
+        "皇国晴の精霊たち",
         "皇国晴酒造",
         "短編小説",
         "精霊",
@@ -7951,6 +8002,7 @@
         "京都観光",
         "伏見城の戦い",
         "俵屋宗達",
+        "名探偵コナン",
         "戦国時代",
         "日本史",
         "桃山美術",
@@ -8419,6 +8471,7 @@
       "tags": [
         "note",
         "お市の方",
+        "名探偵コナン",
         "戦国時代",
         "戦国武将",
         "日本史",
@@ -10337,13 +10390,15 @@
     "n9f908def020a": "2026-12-17T12:51:41Z",
     "nd20719ad91d2": "2026-12-17T12:51:41Z",
     "n79426ed50488": "2026-12-17T15:50:29Z",
-    "n05c5aae256e0": "2026-12-17T15:50:29Z"
+    "n05c5aae256e0": "2026-12-17T15:50:29Z",
+    "n23dc6c825a5d": "2026-12-18T03:48:37Z",
+    "n94b7df67aae0": "2026-12-18T03:48:37Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 7,
-    "discoveredArticles": 336,
-    "checkedArticles": 336,
+    "discoveredArticles": 338,
+    "checkedArticles": 338,
     "failedArticles": 0
   },
   "history": [
@@ -17990,11 +18045,63 @@
         "46": 7,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-18T03:48:37Z",
+      "counts": {
+        "01": 17,
+        "02": 4,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 7,
+        "07": 4,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 6,
+        "13": 24,
+        "14": 5,
+        "15": 10,
+        "16": 22,
+        "17": 2,
+        "18": 13,
+        "19": 6,
+        "20": 8,
+        "21": 9,
+        "22": 5,
+        "23": 25,
+        "24": 3,
+        "25": 6,
+        "26": 24,
+        "27": 15,
+        "28": 15,
+        "29": 9,
+        "30": 1,
+        "31": 2,
+        "32": 18,
+        "33": 9,
+        "34": 10,
+        "35": 2,
+        "36": 2,
+        "37": 1,
+        "38": 2,
+        "39": 3,
+        "40": 13,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 3,
+        "46": 7,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-18T00:51:40.258Z",
+    "checkedAt": "2026-12-18T03:48:38.483Z",
     "source": {
       "snapshotId": "cd24f6fc-d4c8-4545-8340-0a293b9f667c",
       "capturedAt": 1797544117917
