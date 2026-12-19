@@ -1,8 +1,33 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-19T09:57:29Z",
+  "generatedAt": "2026-12-19T12:53:35Z",
   "articles": [
+    {
+      "key": "n36218a457264",
+      "url": "https://note.com/maru_club2442/n/n36218a457264",
+      "title": "朝の松山を歩く記録｜この街で74kgから64kgになった",
+      "publishedAt": "2026-12-19T19:58:26+09:00",
+      "author": {
+        "handle": "maru_club2442",
+        "name": "まるころりん|自分磨きVlog",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/348810418/profile_0726113d7b96e0595ae634343585f46c.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/352224407/rectangle_large_type_2_c3a00ccceaccb593b2782fac535a6f4b.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ダイエット記録",
+        "愛媛県",
+        "朝活",
+        "自分磨き",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "38"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-19T12:53:35Z",
+      "isMember": false
+    },
     {
       "key": "n62c77987a577",
       "url": "https://note.com/shitamichitabito/n/n62c77987a577",
@@ -10824,13 +10849,14 @@
     "ne783c4b70fa2": "2026-12-19T03:55:54Z",
     "n09680f8d40b6": "2026-12-19T03:55:54Z",
     "ne859cfc6587e": "2026-12-19T06:48:08Z",
-    "n62c77987a577": "2026-12-19T09:57:29Z"
+    "n62c77987a577": "2026-12-19T09:57:29Z",
+    "n36218a457264": "2026-12-19T12:53:35Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 8,
-    "discoveredArticles": 352,
-    "checkedArticles": 352,
+    "discoveredArticles": 353,
+    "checkedArticles": 353,
     "failedArticles": 0
   },
   "history": [
@@ -19049,11 +19075,63 @@
         "46": 8,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-19T12:53:35Z",
+      "counts": {
+        "01": 17,
+        "02": 4,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 7,
+        "07": 4,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 25,
+        "14": 5,
+        "15": 10,
+        "16": 22,
+        "17": 2,
+        "18": 13,
+        "19": 6,
+        "20": 9,
+        "21": 10,
+        "22": 6,
+        "23": 25,
+        "24": 3,
+        "25": 6,
+        "26": 27,
+        "27": 16,
+        "28": 15,
+        "29": 9,
+        "30": 2,
+        "31": 3,
+        "32": 18,
+        "33": 10,
+        "34": 10,
+        "35": 2,
+        "36": 2,
+        "37": 2,
+        "38": 3,
+        "39": 3,
+        "40": 13,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 3,
+        "46": 8,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-19T09:57:30.330Z",
+    "checkedAt": "2026-12-19T12:53:36.755Z",
     "source": {
       "snapshotId": "72682ee1-017d-41f3-ab5d-04d850c4b55f",
       "capturedAt": 1797630589069
