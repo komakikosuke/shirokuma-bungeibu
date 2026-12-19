@@ -1,8 +1,49 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-19T06:48:08Z",
+  "generatedAt": "2026-12-19T09:57:29Z",
   "articles": [
+    {
+      "key": "n62c77987a577",
+      "url": "https://note.com/shitamichitabito/n/n62c77987a577",
+      "title": "『根来寺（ねごろじ）』信長に味方し、秀吉に滅ぼされ、家康に救われた寺",
+      "publishedAt": "2026-12-19T17:30:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/350006445/rectangle_large_type_2_7a16797803a9d7933392d39fc149cb8f.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "和歌山県",
+        "国宝",
+        "娘と私と時々旦那",
+        "寺院巡り",
+        "小牧長久手の戦い",
+        "岩出市",
+        "徳川家康",
+        "戦国時代",
+        "戦国武将",
+        "根來寺",
+        "根来寺",
+        "根来衆",
+        "歴史探訪",
+        "紀州攻め",
+        "織田信長",
+        "覚鑁上人",
+        "記事で塗る日本",
+        "記事で塗る日本地図",
+        "豊臣秀吉",
+        "雑賀衆",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "30"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-19T09:57:29Z",
+      "isMember": false
+    },
     {
       "key": "ne859cfc6587e",
       "url": "https://note.com/cheeky_crane346/n/ne859cfc6587e",
@@ -216,7 +257,7 @@
     {
       "key": "n25c97c519131",
       "url": "https://note.com/hachi_natsu8/n/n25c97c519131",
-      "title": "ベトベトさん、先へお越し",
+      "title": "べとべとさん、先へお越し",
       "publishedAt": "2026-12-18T12:51:21+09:00",
       "author": {
         "handle": "hachi_natsu8",
@@ -693,7 +734,7 @@
       "author": {
         "handle": "serene_yarrow436",
         "name": "ポールミセス",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/330720125/profile_555bb1d72392f8058dcc0d665f83f62d.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/352187376/profile_d1bc6d3905bf6a10163275e6ad312606.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/350567155/rectangle_large_type_2_4cffb06dd4e7e418fa979983e9767098.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -995,7 +1036,7 @@
       "author": {
         "handle": "serene_yarrow436",
         "name": "ポールミセス",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/330720125/profile_555bb1d72392f8058dcc0d665f83f62d.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/352187376/profile_d1bc6d3905bf6a10163275e6ad312606.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/349910580/rectangle_large_type_2_25b862ef14ff4befdf3965a66c33ceba.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -4331,7 +4372,7 @@
       "author": {
         "handle": "blackcat0803",
         "name": "くろねこ",
-        "avatarUrl": ""
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/352148782/profile_99609146ee5122fc30c259eec398b79b.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "",
       "tags": [
@@ -5113,7 +5154,7 @@
       "author": {
         "handle": "serene_yarrow436",
         "name": "ポールミセス",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/330720125/profile_555bb1d72392f8058dcc0d665f83f62d.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/352187376/profile_d1bc6d3905bf6a10163275e6ad312606.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/344675936/rectangle_large_type_2_faccfda62ffb122b8432b89051d2a64e.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -10782,13 +10823,14 @@
     "n43aa4760c24b": "2026-12-18T18:54:19Z",
     "ne783c4b70fa2": "2026-12-19T03:55:54Z",
     "n09680f8d40b6": "2026-12-19T03:55:54Z",
-    "ne859cfc6587e": "2026-12-19T06:48:08Z"
+    "ne859cfc6587e": "2026-12-19T06:48:08Z",
+    "n62c77987a577": "2026-12-19T09:57:29Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 8,
-    "discoveredArticles": 351,
-    "checkedArticles": 351,
+    "discoveredArticles": 352,
+    "checkedArticles": 352,
     "failedArticles": 0
   },
   "history": [
@@ -18955,11 +18997,63 @@
         "46": 8,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-19T09:57:29Z",
+      "counts": {
+        "01": 17,
+        "02": 4,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 7,
+        "07": 4,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 25,
+        "14": 5,
+        "15": 10,
+        "16": 22,
+        "17": 2,
+        "18": 13,
+        "19": 6,
+        "20": 9,
+        "21": 10,
+        "22": 6,
+        "23": 25,
+        "24": 3,
+        "25": 6,
+        "26": 27,
+        "27": 16,
+        "28": 15,
+        "29": 9,
+        "30": 2,
+        "31": 3,
+        "32": 18,
+        "33": 10,
+        "34": 10,
+        "35": 2,
+        "36": 2,
+        "37": 2,
+        "38": 2,
+        "39": 3,
+        "40": 13,
+        "41": 2,
+        "42": 4,
+        "43": 7,
+        "44": 3,
+        "45": 3,
+        "46": 8,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-19T06:48:10.358Z",
+    "checkedAt": "2026-12-19T09:57:30.330Z",
     "source": {
       "snapshotId": "72682ee1-017d-41f3-ab5d-04d850c4b55f",
       "capturedAt": 1797630589069
