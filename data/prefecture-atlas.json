@@ -1,8 +1,35 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-19T21:51:57Z",
+  "generatedAt": "2026-12-20T00:51:35Z",
   "articles": [
+    {
+      "key": "n9ff72aada705",
+      "url": "https://note.com/meina3/n/n9ff72aada705",
+      "title": "愛知県名古屋市　名古屋城の思い出　#記事で塗る日本地図　#シロクマ文芸部",
+      "publishedAt": "2026-12-20T07:44:06+09:00",
+      "author": {
+        "handle": "meina3",
+        "name": "meina",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/271275833/profile_29f05b0f3d23d55ee0c6cf13393feca8.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/352000792/rectangle_large_type_2_11f76df9de1af5e5a94496ce7e8632e0.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "シロクマ文芸部",
+        "シロツメクサ",
+        "名古屋城",
+        "名古屋市",
+        "愛知県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "23"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-20T00:51:35Z",
+      "isMember": false
+    },
     {
       "key": "n4f456a4e89d5",
       "url": "https://note.com/temari_korokoro/n/n4f456a4e89d5",
@@ -168,7 +195,7 @@
         "name": "光輝の奇譚",
         "avatarUrl": "https://assets.st-note.com/production/uploads/images/261961445/profile_d8494501b22a670bfe62f1d88b3301b8.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/347952072/rectangle_large_type_2_a9faff138a90a385b1672ac8e380d4bc.png?fit=bounds&quality=85&width=1280",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/352456619/rectangle_large_type_2_9f08d85aa3085367a0213f3c49bafb31.png?fit=bounds&quality=85&width=1280",
       "tags": [
         "シロクマ文芸部",
         "京都府",
@@ -8785,6 +8812,162 @@
       "isMember": false
     },
     {
+      "key": "n83087bc413f7",
+      "url": "https://note.com/yorimichi412/n/n83087bc413f7",
+      "title": "カニを見に行こう！高さ12メートルと聞いて、運転手が固まった｜北海道紋別市 #015",
+      "publishedAt": "2026-10-14T18:57:21+09:00",
+      "author": {
+        "handle": "yorimichi412",
+        "name": "阿久津　音　最後の添乗員｜不適切な寄り道412件特設サイト",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/323385828/profile_f94e8e1ce3980c796e06d7fc7ead185e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/324330845/rectangle_large_type_2_f930ecbb83459d9f7e24bafc3dc0f579.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "カクヨム",
+        "不適切な寄り道412件",
+        "北海道",
+        "旅漫画",
+        "最後の添乗員",
+        "珍スポット",
+        "穴場スポット",
+        "紋別市",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-20T00:51:35Z",
+      "isMember": false
+    },
+    {
+      "key": "na60ed57afdf8",
+      "url": "https://note.com/yorimichi412/n/na60ed57afdf8",
+      "title": "バス運転手が、バスを見たがる？石炭記念館より気になるもの｜山口県宇部市 #014",
+      "publishedAt": "2026-10-14T18:36:19+09:00",
+      "author": {
+        "handle": "yorimichi412",
+        "name": "阿久津　音　最後の添乗員｜不適切な寄り道412件特設サイト",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/323385828/profile_f94e8e1ce3980c796e06d7fc7ead185e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/324315562/rectangle_large_type_2_fcc93c8fa126038f9f6c7fa5f8c98c9b.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ときわ公園",
+        "カクヨム",
+        "不適切な寄り道412件",
+        "宇部市",
+        "山口県",
+        "旅漫画",
+        "最後の添乗員",
+        "深夜バス",
+        "石炭記念館",
+        "記事で塗る日本地図",
+        "野外彫刻"
+      ],
+      "prefectures": [
+        "35"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-20T00:51:35Z",
+      "isMember": false
+    },
+    {
+      "key": "n5f50a51004e7",
+      "url": "https://note.com/yorimichi412/n/n5f50a51004e7",
+      "title": "桜は見たのに、もう一か所？下道にこだわる添乗員の狙い｜福島県福島市 #013",
+      "publishedAt": "2026-10-14T14:05:29+09:00",
+      "author": {
+        "handle": "yorimichi412",
+        "name": "阿久津　音　最後の添乗員｜不適切な寄り道412件特設サイト",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/323385828/profile_f94e8e1ce3980c796e06d7fc7ead185e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/324240998/rectangle_large_type_2_95cc9d47ec4f6d5a7b62da59449380d6.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "へたれガンダム",
+        "三春滝桜",
+        "不適切な寄り道412件",
+        "旅漫画",
+        "最後の添乗員",
+        "桜",
+        "漫画",
+        "珍スポット",
+        "福島市",
+        "福島県",
+        "穴場スポット",
+        "花見山",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "07"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-20T00:51:35Z",
+      "isMember": false
+    },
+    {
+      "key": "n859d42e52a5b",
+      "url": "https://note.com/yorimichi412/n/n859d42e52a5b",
+      "title": "天狗と幽霊が門番？！「絶対城」まである不思議な公園｜東京都中野区 #012",
+      "publishedAt": "2026-10-14T13:46:12+09:00",
+      "author": {
+        "handle": "yorimichi412",
+        "name": "阿久津　音　最後の添乗員｜不適切な寄り道412件特設サイト",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/323385828/profile_f94e8e1ce3980c796e06d7fc7ead185e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/324237427/rectangle_large_type_2_32c2f6064e1f767f18a21f0c0912ce10.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "カクヨム",
+        "不適切な寄り道412件",
+        "中野区",
+        "哲学堂公園",
+        "国内旅行",
+        "旅漫画",
+        "最後の添乗員",
+        "東京都",
+        "珍スポット",
+        "穴場スポット",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-20T00:51:35Z",
+      "isMember": false
+    },
+    {
+      "key": "nf3b5f649bdfa",
+      "url": "https://note.com/yorimichi412/n/nf3b5f649bdfa",
+      "title": "道路中央に巨大杉!。切ると祟られる？木を避ける不思議道｜福井県越前町 #011",
+      "publishedAt": "2026-10-14T13:22:35+09:00",
+      "author": {
+        "handle": "yorimichi412",
+        "name": "阿久津　音　最後の添乗員｜不適切な寄り道412件特設サイト",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/323385828/profile_f94e8e1ce3980c796e06d7fc7ead185e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/324229553/rectangle_large_type_2_0a6d7e1484728b45f2954c49500c23d6.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "カクヨム",
+        "不適切な寄り道412件",
+        "千足杉",
+        "寄り道",
+        "旅漫画",
+        "旅行",
+        "最後の添乗員",
+        "珍スポット",
+        "福井県",
+        "記事で塗る日本地図",
+        "越前焼",
+        "越前町"
+      ],
+      "prefectures": [
+        "18"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-20T00:51:35Z",
+      "isMember": false
+    },
+    {
       "key": "n1bb8d8f6685a",
       "url": "https://note.com/nokori49/n/n1bb8d8f6685a",
       "title": "ブランコの下は拭かない",
@@ -11299,13 +11482,19 @@
     "n9208548e7949": "2026-12-19T15:49:01Z",
     "n6300ffcd2df1": "2026-12-19T15:49:01Z",
     "n9659013685cf": "2026-12-19T15:49:01Z",
-    "n64ac76538d54": "2026-12-19T15:49:01Z"
+    "n64ac76538d54": "2026-12-19T15:49:01Z",
+    "n9ff72aada705": "2026-12-20T00:51:35Z",
+    "n83087bc413f7": "2026-12-20T00:51:35Z",
+    "na60ed57afdf8": "2026-12-20T00:51:35Z",
+    "n5f50a51004e7": "2026-12-20T00:51:35Z",
+    "n859d42e52a5b": "2026-12-20T00:51:35Z",
+    "nf3b5f649bdfa": "2026-12-20T00:51:35Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 8,
-    "discoveredArticles": 366,
-    "checkedArticles": 366,
+    "discoveredArticles": 372,
+    "checkedArticles": 372,
     "failedArticles": 0
   },
   "history": [
@@ -19732,14 +19921,66 @@
         "46": 8,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-20T00:51:35Z",
+      "counts": {
+        "01": 18,
+        "02": 5,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 8,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 10,
+        "16": 23,
+        "17": 2,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 12,
+        "22": 7,
+        "23": 26,
+        "24": 3,
+        "25": 6,
+        "26": 27,
+        "27": 16,
+        "28": 15,
+        "29": 9,
+        "30": 2,
+        "31": 3,
+        "32": 18,
+        "33": 11,
+        "34": 10,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 4,
+        "39": 3,
+        "40": 14,
+        "41": 2,
+        "42": 4,
+        "43": 8,
+        "44": 4,
+        "45": 3,
+        "46": 8,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-19T21:51:58.491Z",
+    "checkedAt": "2026-12-20T00:51:36.309Z",
     "source": {
-      "snapshotId": "72682ee1-017d-41f3-ab5d-04d850c4b55f",
-      "capturedAt": 1797630589069
+      "snapshotId": "2c655aea-db90-4ead-83d7-f6e5ac9866a4",
+      "capturedAt": 1797717446699
     }
   }
 }
