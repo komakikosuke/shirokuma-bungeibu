@@ -16,8 +16,8 @@ on:
       - "twenty-credits/app.js"
       - "tests/test_twenty_playback.mjs"
   schedule:
-    # GitHub Actions uses UTC. 15:07 UTC = Wednesday 00:07 JST.
-    - cron: "7 15 * * 2"
+    # GitHub Actions uses UTC. Wednesday 18:07 UTC = Thursday 03:07 JST.
+    - cron: "7 18 * * 3"
   pull_request:
     paths:
       - "scripts/extract-20char.py"
@@ -115,7 +115,7 @@ jobs:
           python-version: "3.12"
       - name: Install isolated extraction dependency
         run: python -m pip install -r scripts/requirements-20char.txt
-      - name: Set Tuesday 19:00–24:00 JST window
+      - name: Set JST window for the Tuesday event (through Wednesday from Dec 22)
         id: window
         env:
           REQUESTED_DATE: ${{ inputs.event_date }}
@@ -131,9 +131,13 @@ jobs:
             exit 2
           fi
           echo "event_date=$event_date" >> "$GITHUB_OUTPUT"
-          echo "since=${event_date}T19:00:00+09:00" >> "$GITHUB_OUTPUT"
-          next_day="$(date -d "$event_date +1 day" +%F)"
-          echo "until=${next_day}T00:00:00+09:00" >> "$GITHUB_OUTPUT"
+          PYTHONPATH=scripts python - "$event_date" <<'PYTHON' >> "$GITHUB_OUTPUT"
+          import sys
+          from build_twenty_credits import event_window
+          since, until = event_window(sys.argv[1])
+          print(f"since={since.isoformat()}")
+          print(f"until={until.isoformat()}")
+          PYTHON
       - name: Extract #20字小説 candidates
         run: >-
           python scripts/extract-20char.py

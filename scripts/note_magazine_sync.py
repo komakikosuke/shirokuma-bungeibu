@@ -5,13 +5,13 @@ Requires macOS, Safari signed into the owner's note account, and Safari's
 Develop > Allow JavaScript from Apple Events option. No private note API used.
 Featured works keep the original baseline-on-first-run behavior. Writing-room
 works are backfilled (five per run) when that channel is initialized.
-End-roll works wait only for Wednesday 21:00 JST; no announcement is required.
+End-roll works wait only for Thursday 04:00 JST; no announcement is required.
 They are added in batches of at most 50 per rolling hour, with public magazine
 reconciliation and persistent progress across runs and Mac restarts.
 
 Keyboard Maestro: Execute Shell Script: /usr/bin/python3 /PATH/note_magazine_sync.py
 Cron trigger: 20 1,7,13,19 * * * (JST when macOS timezone is Asia/Tokyo).
---install-endroll installs the additional Wednesday launchd schedule on your Mac.
+--install-endroll installs the five-minute end-roll checks on your Mac.
 --check-endroll only reads public data; it never opens Safari or changes state.
 """
 import argparse
@@ -73,6 +73,10 @@ def timestamp(value):
         return None
 
 
+# Keep historical feeds and their release times unchanged.
+EXTENDED_EVENT = '2026-12-22'
+
+
 def validate_endroll(data):
     """Accept only the real, already published Tuesday end-roll dataset."""
     if (not isinstance(data, dict) or data.get('version') != 1
@@ -87,12 +91,14 @@ def validate_endroll(data):
     if day.weekday() != 1 or day.isoformat() != event_date:
         raise RuntimeError('End-roll event must be a Tuesday')
     since = datetime.combine(day, clock_time(19), JST)
-    until = datetime.combine(day + timedelta(days=1), clock_time(0), JST)
-    release = datetime.combine(day + timedelta(days=1), clock_time(21), JST)
+    extended = event_date >= EXTENDED_EVENT
+    cutoff_day = day + timedelta(days=2 if extended else 1)
+    until = datetime.combine(cutoff_day, clock_time(0), JST)
+    release = datetime.combine(cutoff_day, clock_time(4 if extended else 21), JST)
     if data.get('sourceWindow') != {'since': since.isoformat(), 'until': until.isoformat()}:
         # Existing archives used a Tuesday 21:00 cutoff before the expansion.
         legacy_until = datetime.combine(day, clock_time(21), JST)
-        if data.get('sourceWindow') != {'since': since.isoformat(), 'until': legacy_until.isoformat()}:
+        if extended or data.get('sourceWindow') != {'since': since.isoformat(), 'until': legacy_until.isoformat()}:
             raise RuntimeError('Unexpected end-roll submission window')
         until = legacy_until
     works = {}
@@ -119,11 +125,12 @@ def load_endroll_feed(now=None, fetch=public_json):
     if now.tzinfo is None:
         raise RuntimeError('An explicit timezone is required')
     event_date, release, works = validate_endroll(fetch(ENDROLL_FEED))
+    trigger = 'thursday_04' if event_date >= EXTENDED_EVENT else 'wednesday_21'
     result = {'eventDate': event_date, 'releaseAt': release.isoformat(),
               'workCount': len(works), 'magazineUrl': ENDROLL_MAGAZINE,
-              'releaseTrigger': 'wednesday_21_jst', 'announcement': None, 'works': {}}
+              'releaseTrigger': trigger + '_jst', 'announcement': None, 'works': {}}
     if now < release:
-        return dict(result, status='waiting_for_wednesday_21')
+        return dict(result, status='waiting_for_' + trigger)
     if now >= release + timedelta(days=7):
         return dict(result, status='stale_endroll')
     magazine = fetch('https://note.com/api/v1/magazines/m47893b257d5a').get('data')
@@ -510,7 +517,7 @@ def prepare_channels(endroll_only=False):
                                        max_per_run=MAX_ADDITIONS_PER_HOUR)
             reconcile_endroll(channel, load_endroll_magazine_keys())
             channel['state'].update(eventDate=release['eventDate'], releaseAt=release['releaseAt'],
-                                    releaseTrigger='wednesday_21_jst', announcement=None)
+                                    releaseTrigger=release['releaseTrigger'], announcement=None)
             save_state(channel['state'], ENDROLL_STATE_FILE)
             channels.append(channel)
     except Exception as error:
@@ -603,7 +610,7 @@ def diagnose_featured():
 
 def agent_config(script_path):
     # launchd calendar fields use the Mac's local timezone. Installation verifies JST.
-    # Recheck hourly capacity and unfinished work even after Wednesday night.
+    # Recheck hourly capacity and unfinished work after the release time.
     times = [{'Minute': minute} for minute in range(0, 60, 5)]
     return {'Label': AGENT_LABEL,
             'ProgramArguments': ['/usr/bin/python3', str(script_path), '--endroll-only'],
@@ -646,7 +653,7 @@ def install_endroll_agent(start_paused=False):
                                 stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=15)
     if registered.returncode:
         raise RuntimeError('Could not register end-roll schedule: ' + registered.stderr.strip()[:400])
-    log('INSTALLED: Wednesday 21:00 JST release; max 50 articles per rolling hour; checks every 5 minutes; Safari error circuit breaker enabled'
+    log('INSTALLED: Thursday 04:00 JST release; max 50 articles per rolling hour; checks every 5 minutes; Safari error circuit breaker enabled'
         + ('; PAUSED for diagnosis' if start_paused else ''))
 
 
@@ -797,7 +804,7 @@ if __name__=='__main__':
     mode.add_argument('--featured-only',action='store_true',help='Run only featured articles; preserve the initial baseline and five-work limit')
     mode.add_argument('--diagnose-featured',action='store_true',help='Read featured state, logs and public membership without operating Safari or writing state')
     mode.add_argument('--check-endroll',action='store_true',help='Read-only release and work-count check')
-    mode.add_argument('--install-endroll',action='store_true',help='Install Wednesday 21:00 scheduling on macOS')
+    mode.add_argument('--install-endroll',action='store_true',help='Install Thursday 04:00 scheduling on macOS')
     mode.add_argument('--repair-endroll',action='store_true',help='Update the Mac code, pause Safari retries and print logs; does not open windows')
     mode.add_argument('--diagnose-endroll',action='store_true',help='Print local logs and public release state without operating Safari')
     parser.add_argument('--resume-safari',action='store_true',help='Explicitly retry once after a paused Safari failure')

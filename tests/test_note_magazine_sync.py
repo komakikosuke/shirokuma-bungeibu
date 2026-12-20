@@ -1,4 +1,4 @@
-"""Offline checks for Wednesday release gating and resumable magazine additions."""
+"""Offline checks for weekly release gating and resumable magazine additions."""
 import copy
 from datetime import datetime, timedelta
 import importlib.util
@@ -65,6 +65,38 @@ class PublicData:
 
 
 class ReleaseTests(unittest.TestCase):
+    def test_extended_window_releases_thursday_at_04_jst(self):
+        data = feed(2)
+        data['eventDate'] = '2026-12-22'
+        data['sourceWindow'] = {'since': '2026-12-22T19:00:00+09:00',
+                                'until': '2026-12-24T00:00:00+09:00'}
+        data['works'][0]['publishedAt'] = data['sourceWindow']['since']
+        data['works'][1]['publishedAt'] = '2026-12-23T23:59:59.999+09:00'
+        release = datetime.fromisoformat('2026-12-24T04:00:00+09:00')
+        public = PublicData(data)
+        for at in (release - timedelta(hours=7), release - timedelta(microseconds=1)):
+            result = sync.load_endroll_feed(at, public)
+            self.assertEqual(result['status'], 'waiting_for_thursday_04')
+            self.assertEqual(result['works'], {})
+        self.assertEqual(public.calls, [sync.ENDROLL_FEED] * 2)
+        for at in (release, release + timedelta(minutes=15)):
+            result = sync.load_endroll_feed(at, public)
+            self.assertEqual(result['status'], 'released')
+            self.assertEqual(result['releaseAt'], release.isoformat())
+            self.assertEqual(result['releaseTrigger'], 'thursday_04_jst')
+            self.assertEqual(len(result['works']), 2)
+        self.assertEqual(sync.load_endroll_feed(release + timedelta(days=7), public)['status'], 'stale_endroll')
+        for at in ('2026-12-22T18:59:59+09:00', data['sourceWindow']['until']):
+            invalid = copy.deepcopy(data)
+            invalid['works'][0]['publishedAt'] = at
+            with self.assertRaises(RuntimeError):
+                sync.validate_endroll(invalid)
+        for until in ('2026-12-23T00:00:00+09:00', '2026-12-22T21:00:00+09:00'):
+            invalid = copy.deepcopy(data)
+            invalid['sourceWindow']['until'] = until
+            with self.assertRaisesRegex(RuntimeError, 'Unexpected end-roll submission window'):
+                sync.validate_endroll(invalid)
+
     def test_exactly_21_releases_without_fetching_an_author_feed_or_article(self):
         public = PublicData(listed=False)
         result = sync.load_endroll_feed(RELEASE, public)

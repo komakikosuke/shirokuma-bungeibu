@@ -73,6 +73,23 @@ class EndrollBuilderTests(unittest.TestCase):
         self.assertEqual(status["status"], "ready")
         self.assertEqual((status["membershipCount"], status["clubCount"]), (1, 2))
 
+    def test_through_wednesday_from_december_22(self):
+        since = "2026-12-22T19:00:00+09:00"
+        until = "2026-12-24T00:00:00+09:00"
+        rows = [work("na0", "early", "2026-12-22T18:59:59.999+09:00"),
+                work("na1", "first", since),
+                work("na2", "wed", "2026-12-23T00:00:00+09:00"),
+                work("na3", "last", "2026-12-23T23:59:59.999+09:00"),
+                work("na4", "late", until)]
+        data, status = build_documents(extraction(rows, since=since, until=until), set(), "2026-12-22")
+        self.assertEqual([w["key"] for w in data["works"]], ["na1", "na2", "na3"])
+        self.assertEqual(status["sourceWindow"], {"since": since, "until": until})
+        self.assertEqual(event_window("2026-12-15")[1], datetime(2026, 12, 16, tzinfo=JST))
+        self.assertEqual(event_window("2027-01-05")[1], datetime(2027, 1, 7, tzinfo=JST))
+        with self.assertRaisesRegex(ValueError, "抽出期間"):
+            build_documents(extraction(rows, since=since, until="2026-12-23T00:00:00+09:00"),
+                            set(), "2026-12-22")
+
     def test_empty_result_keeps_entrance_closed(self):
         document, status = build_documents(extraction([]), set(), "2026-11-17")
         self.assertEqual(document["pageStatus"], "empty")
