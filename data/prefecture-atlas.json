@@ -1,8 +1,36 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-20T06:55:26Z",
+  "generatedAt": "2026-12-20T09:57:40Z",
   "articles": [
+    {
+      "key": "nc96fd54128a9",
+      "url": "https://note.com/temari_korokoro/n/nc96fd54128a9",
+      "title": "とっとっと？【漫画】",
+      "publishedAt": "2026-12-20T17:38:42+09:00",
+      "author": {
+        "handle": "temari_korokoro",
+        "name": "てまり",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/296534050/profile_c2542f01794c656aaf7ed0f1ba0daece.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/352704153/rectangle_large_type_2_57c050b540bf697738168741bfea431d.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "noteで読めるマンガ",
+        "オリジナルキャラクター",
+        "メリクリ",
+        "漫画",
+        "白咲学園クリスマス",
+        "福岡県",
+        "筑後弁",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "40"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-20T09:57:40Z",
+      "isMember": false
+    },
     {
       "key": "nbbeadd43b26a",
       "url": "https://note.com/lively_quail4924/n/nbbeadd43b26a",
@@ -11519,13 +11547,14 @@
     "n5f50a51004e7": "2026-12-20T00:51:35Z",
     "n859d42e52a5b": "2026-12-20T00:51:35Z",
     "nf3b5f649bdfa": "2026-12-20T00:51:35Z",
-    "nbbeadd43b26a": "2026-12-20T03:48:15Z"
+    "nbbeadd43b26a": "2026-12-20T03:48:15Z",
+    "nc96fd54128a9": "2026-12-20T09:57:40Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 8,
-    "discoveredArticles": 373,
-    "checkedArticles": 373,
+    "discoveredArticles": 374,
+    "checkedArticles": 374,
     "failedArticles": 0
   },
   "history": [
@@ -20108,11 +20137,63 @@
         "46": 8,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-20T09:57:40Z",
+      "counts": {
+        "01": 18,
+        "02": 5,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 8,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 10,
+        "16": 23,
+        "17": 2,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 12,
+        "22": 7,
+        "23": 26,
+        "24": 3,
+        "25": 6,
+        "26": 27,
+        "27": 16,
+        "28": 15,
+        "29": 9,
+        "30": 2,
+        "31": 3,
+        "32": 18,
+        "33": 11,
+        "34": 10,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 3,
+        "40": 15,
+        "41": 2,
+        "42": 4,
+        "43": 8,
+        "44": 4,
+        "45": 3,
+        "46": 8,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-20T06:55:27.442Z",
+    "checkedAt": "2026-12-20T09:57:41.397Z",
     "source": {
       "snapshotId": "2c655aea-db90-4ead-83d7-f6e5ac9866a4",
       "capturedAt": 1797717446699
