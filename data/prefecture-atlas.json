@@ -1,8 +1,56 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-20T12:58:28Z",
+  "generatedAt": "2026-12-20T15:53:49Z",
   "articles": [
+    {
+      "key": "n2f3e87427761",
+      "url": "https://note.com/kaoruhiko01kyoto/n/n2f3e87427761",
+      "title": "【大阪・1219】　さあ、太陽をよんでこい、忘れていた歌を思い出させてくれた朝の空、",
+      "publishedAt": "2026-12-20T23:59:39+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/352264416/rectangle_large_type_2_46a6ae88ec6bdbff008af9aefb6db1ce.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "大阪",
+        "大阪の夜明け",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-20T15:53:49Z",
+      "isMember": false
+    },
+    {
+      "key": "n818a3de00799",
+      "url": "https://note.com/proper_hyena2422/n/n818a3de00799",
+      "title": "明日香、午後四時四十四分の影と四十四個の柚子",
+      "publishedAt": "2026-12-20T22:02:05+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/352861833/rectangle_large_type_2_8878ffac47a2f904d7703abe50dd2fd9.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ヒューマンドラマ",
+        "奈良県",
+        "明日香村",
+        "短編小説",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "29"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-20T15:53:49Z",
+      "isMember": false
+    },
     {
       "key": "n35b44077be72",
       "url": "https://note.com/tt_poyo3216/n/n35b44077be72",
@@ -11574,13 +11622,15 @@
     "nf3b5f649bdfa": "2026-12-20T00:51:35Z",
     "nbbeadd43b26a": "2026-12-20T03:48:15Z",
     "nc96fd54128a9": "2026-12-20T09:57:40Z",
-    "n35b44077be72": "2026-12-20T12:58:28Z"
+    "n35b44077be72": "2026-12-20T12:58:28Z",
+    "n2f3e87427761": "2026-12-20T15:53:49Z",
+    "n818a3de00799": "2026-12-20T15:53:49Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 8,
-    "discoveredArticles": 375,
-    "checkedArticles": 375,
+    "discoveredArticles": 377,
+    "checkedArticles": 377,
     "failedArticles": 0
   },
   "history": [
@@ -20267,11 +20317,63 @@
         "46": 8,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-20T15:53:49Z",
+      "counts": {
+        "01": 18,
+        "02": 5,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 8,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 10,
+        "16": 23,
+        "17": 2,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 12,
+        "22": 7,
+        "23": 26,
+        "24": 3,
+        "25": 6,
+        "26": 27,
+        "27": 17,
+        "28": 15,
+        "29": 10,
+        "30": 2,
+        "31": 3,
+        "32": 18,
+        "33": 11,
+        "34": 10,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 3,
+        "40": 16,
+        "41": 2,
+        "42": 4,
+        "43": 8,
+        "44": 4,
+        "45": 3,
+        "46": 8,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-20T12:58:29.850Z",
+    "checkedAt": "2026-12-20T15:53:50.583Z",
     "source": {
       "snapshotId": "2c655aea-db90-4ead-83d7-f6e5ac9866a4",
       "capturedAt": 1797717446699
