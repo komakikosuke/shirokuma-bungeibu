@@ -55,7 +55,7 @@
     },
     "alive_donkey4888": {
       "name": "ある家族のその後",
-      "checkedAt": "2026-12-17T01:54:04Z"
+      "checkedAt": "2026-12-20T09:42:33Z"
     },
     "amano_akari": {
       "name": "雨野灯里｜エッセイ",
@@ -551,7 +551,7 @@
     },
     "mofu_oka": {
       "name": "もふもふの丘",
-      "checkedAt": "2026-12-17T01:54:04Z"
+      "checkedAt": "2026-12-20T09:42:33Z"
     },
     "mogurabooks": {
       "name": "もぐら",
@@ -564,6 +564,10 @@
     "morion_202609": {
       "name": "もりおん",
       "checkedAt": "2026-12-19T09:36:29Z"
+    },
+    "motumaru": {
+      "name": "もっつ",
+      "checkedAt": "2026-12-20T09:42:33Z"
     },
     "mrq3": {
       "name": "Mr.Q｜ゆるテキスト考現学",
@@ -580,6 +584,10 @@
     "n_sumiya": {
       "name": "住谷 ねこ",
       "checkedAt": "2026-12-17T10:28:30Z"
+    },
+    "nagai_kokoichi": {
+      "name": "シン・ながいコーチのここいちnote",
+      "checkedAt": "2026-12-20T09:42:33Z"
     },
     "nagomikun": {
       "name": "nagomikun",
@@ -834,5 +842,5 @@
       "checkedAt": "2026-12-19T09:36:29Z"
     }
   },
-  "updatedAt": "2026-12-19T23:58:56Z"
+  "updatedAt": "2026-12-20T09:42:33Z"
 }
