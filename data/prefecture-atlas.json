@@ -1,12 +1,76 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-21T09:55:42Z",
+  "generatedAt": "2026-12-21T12:57:06Z",
   "articles": [
+    {
+      "key": "nef03e07ee552",
+      "url": "https://note.com/powerslam/n/nef03e07ee552",
+      "title": "【#記事で塗る日本地図】もう一度食べたい長崎県五島列島の地獄炊き",
+      "publishedAt": "2026-12-21T19:14:44+09:00",
+      "author": {
+        "handle": "powerslam",
+        "name": "ふるやのもり",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/20773462/profile_f4ff53cf1cd9a9d2add736881e934228.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/352935633/rectangle_large_type_2_ac35e450cf144f3e860c85e1b6b42510.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "あご出汁",
+        "うどん",
+        "わたしの旅行記",
+        "エッセイ",
+        "ハウステンボス",
+        "五島列島",
+        "佐世保バーガー",
+        "元祖長浜屋",
+        "地獄炊き",
+        "稲佐山",
+        "西海橋",
+        "記事で塗る日本地図",
+        "長崎県"
+      ],
+      "prefectures": [
+        "42"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T12:57:06Z",
+      "isMember": false
+    },
+    {
+      "key": "n484661e1cb56",
+      "url": "https://note.com/nokori49/n/n484661e1cb56",
+      "title": "きときとのうちに食べられ",
+      "publishedAt": "2026-12-21T18:58:15+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/353307965/rectangle_large_type_2_8dd6b46d3e6da87cc533a6cabb3b10c7.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "きときと",
+        "シロエビ",
+        "ブリ",
+        "二毛猫",
+        "家族の食卓",
+        "富山",
+        "富山弁",
+        "富山湾",
+        "富山県",
+        "日常の幸せ",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "16"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T12:57:06Z",
+      "isMember": false
+    },
     {
       "key": "na8794e919659",
       "url": "https://note.com/kaoruhiko01kyoto/n/na8794e919659",
-      "title": "【京便り・1219】　地元のお気に入りは、ミスド北大路、",
+      "title": "【京便り・1219】　オールドファッションとコーヒーがお気に入り、ミスド北大路、",
       "publishedAt": "2026-12-21T16:58:45+09:00",
       "author": {
         "handle": "kaoruhiko01kyoto",
@@ -4819,7 +4883,7 @@
         "帰り道のイルミネーション",
         "拝啓文芸部",
         "掌編",
-        "短編",
+        "短編小説",
         "記事で塗る日本地図"
       ],
       "prefectures": [
@@ -12615,13 +12679,15 @@
     "n6cf655d34d41": "2026-12-21T06:50:59Z",
     "n372b98b56248": "2026-12-21T06:50:59Z",
     "n38ed89e94c95": "2026-12-21T06:50:59Z",
-    "na8794e919659": "2026-12-21T09:55:42Z"
+    "na8794e919659": "2026-12-21T09:55:42Z",
+    "nef03e07ee552": "2026-12-21T12:57:06Z",
+    "n484661e1cb56": "2026-12-21T12:57:06Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 9,
-    "discoveredArticles": 407,
-    "checkedArticles": 407,
+    "discoveredArticles": 409,
+    "checkedArticles": 409,
     "failedArticles": 0
   },
   "history": [
@@ -21672,11 +21738,63 @@
         "46": 8,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-21T12:57:06Z",
+      "counts": {
+        "01": 18,
+        "02": 5,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 36,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 10,
+        "16": 24,
+        "17": 2,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 12,
+        "22": 7,
+        "23": 26,
+        "24": 3,
+        "25": 6,
+        "26": 28,
+        "27": 17,
+        "28": 16,
+        "29": 10,
+        "30": 2,
+        "31": 3,
+        "32": 18,
+        "33": 11,
+        "34": 10,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 3,
+        "40": 16,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 4,
+        "45": 3,
+        "46": 8,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-21T09:55:43.440Z",
+    "checkedAt": "2026-12-21T12:57:07.388Z",
     "source": {
       "snapshotId": "26f2e084-d707-4029-8a3c-963478496060",
       "capturedAt": 1797803895888
