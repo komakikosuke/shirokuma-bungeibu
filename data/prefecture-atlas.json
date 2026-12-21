@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-21T03:55:09Z",
+  "generatedAt": "2026-12-21T06:50:59Z",
   "articles": [
     {
       "key": "n2f45c635f952",
@@ -5072,7 +5072,7 @@
     {
       "key": "n7fbdc30606fe",
       "url": "https://note.com/nokori49/n/n7fbdc30606fe",
-      "title": "しずくと、葉っぱの舟 ――三国川にまつわる小さなお話――",
+      "title": "しずくと、葉っぱの舟 --三国川にまつわる小さなお話--",
       "publishedAt": "2026-12-05T01:49:29+09:00",
       "author": {
         "handle": "nokori49",
@@ -5834,6 +5834,36 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-03T15:47:00Z",
+      "isMember": false
+    },
+    {
+      "key": "n6b7b737008cc",
+      "url": "https://note.com/legit_yak2542/n/n6b7b737008cc",
+      "title": "大型二種合宿免許【最終回】— 帯広で学科試験を受けてきました",
+      "publishedAt": "2026-12-03T21:58:05+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/344258047/rectangle_large_type_2_7ce7e02b8a963827b9c63c4fb33fbf54.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "さくらんぼ校",
+        "マツキドライビングスクール",
+        "免許取得",
+        "北海道ドライブ",
+        "合宿免許",
+        "大型二種免許",
+        "学科試験",
+        "山形県",
+        "帯広",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
       "isMember": false
     },
     {
@@ -7085,6 +7115,68 @@
       "isMember": false
     },
     {
+      "key": "n3e4ad8fac5f5",
+      "url": "https://note.com/legit_yak2542/n/n3e4ad8fac5f5",
+      "title": "【50代の大型二種合宿免許】⑬-2卒業後の東北旅。温泉、わんこそば170杯、そして北海道へ｜最終章",
+      "publishedAt": "2026-11-30T20:23:29+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/342860733/rectangle_large_type_2_f827fd45fe068f731f5e3f5e653da950.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "さくらんぼ校",
+        "たんや善治郎",
+        "マツキドライビングスクール",
+        "乳頭温泉",
+        "合宿免許",
+        "大型二種",
+        "大型二種免許",
+        "大沢温泉",
+        "太平洋フェリー",
+        "山形県",
+        "温泉巡り",
+        "記事で塗る日本地図",
+        "鶴の湯"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n5f4557af6695",
+      "url": "https://note.com/legit_yak2542/n/n5f4557af6695",
+      "title": "【合宿免許徹底解剖】13日間で分かった、入校前の不安と疑問徹底解消",
+      "publishedAt": "2026-11-30T17:45:05+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/342790212/rectangle_large_type_2_8e63668a4a275404473a6492509355b9.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "さくらんぼ校",
+        "セカンドキャリア",
+        "マツキドライビングスクール",
+        "合宿免許",
+        "大型二種免許",
+        "大型二種合宿免許",
+        "山形県",
+        "記事で塗る日本地図",
+        "運転免許"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": true,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
       "key": "na0ab89a98aba",
       "url": "https://note.com/geogeist/n/na0ab89a98aba",
       "title": "山の記録｜継鹿尾箒・紅葉奇譚",
@@ -7123,6 +7215,37 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-14T12:50:51Z",
+      "isMember": false
+    },
+    {
+      "key": "n681496cae2ee",
+      "url": "https://note.com/legit_yak2542/n/n681496cae2ee",
+      "title": "【50代の大型二種合宿免許】⑬-1｜卒業検定に合格！3人で挑んだ最終日と、13日間の合宿を振り返って",
+      "publishedAt": "2026-11-26T23:41:09+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "",
+      "tags": [
+        "50代からの挑戦",
+        "50代の資格取得",
+        "さくらんぼ校",
+        "マツキドライビングスクール",
+        "卒業検定",
+        "合宿免許",
+        "大型二種免許",
+        "山形県",
+        "記事で塗る日本地図",
+        "資格取得",
+        "運転免許"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
       "isMember": false
     },
     {
@@ -7278,6 +7401,73 @@
       "isMember": false
     },
     {
+      "key": "n67cbf53bc88d",
+      "url": "https://note.com/legit_yak2542/n/n67cbf53bc88d",
+      "title": "【50代の大型二種合宿免許】⑫-2｜卒検前日、山形最後の温泉巡りとまさかの夕食トラブル",
+      "publishedAt": "2026-11-23T05:06:42+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/339477633/rectangle_large_type_2_4f39c35288f3d3430a26e5a26a5ee135.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代からの挑戦",
+        "かみのやま温泉",
+        "さくらんぼ校",
+        "なの花温泉田田",
+        "セカンドキャリア",
+        "マツキドライビングスクール",
+        "共同浴場",
+        "冷たい肉そば",
+        "合宿免許",
+        "大型二種免許",
+        "山形温泉",
+        "山形県",
+        "温泉巡り",
+        "湯田川温泉",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n0e4d717611f3",
+      "url": "https://note.com/legit_yak2542/n/n0e4d717611f3",
+      "title": "【50代の大型二種合宿免許】⑫-1卒業検定前日、雪の山形で最後の総仕上げ",
+      "publishedAt": "2026-11-23T04:21:08+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/339478305/rectangle_large_type_2_ddcfd60a998c66504c76807d1f10d1cb.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代からの挑戦",
+        "さくらんぼ校",
+        "セカンドキャリア",
+        "マツキドライビングスクール",
+        "卒業検定",
+        "合宿免許",
+        "大型二種免許",
+        "大型二種合宿",
+        "山形県",
+        "教習日記",
+        "記事で塗る日本地図",
+        "資格取得"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
       "key": "n8e4a0100d083",
       "url": "https://note.com/nokori49/n/n8e4a0100d083",
       "title": "娘のいる町から",
@@ -7318,6 +7508,41 @@
       "isMember": false
     },
     {
+      "key": "n1801b8e3c2f0",
+      "url": "https://note.com/legit_yak2542/n/n1801b8e3c2f0",
+      "title": "【50代の大型二種合宿免許】⑪-1｜卒検コースをお客様と走る、大雪の中での総合練習",
+      "publishedAt": "2026-11-21T21:49:31+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/338944278/rectangle_large_type_2_51e284257b9b8a036916dc68973085d9.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代からの資格取得",
+        "50代の挑戦",
+        "さくらんぼ校",
+        "マツキドライビングスクール",
+        "卒業検定",
+        "合宿免許",
+        "合宿免許生活",
+        "大型二種",
+        "大型二種免許",
+        "安全運転",
+        "山形生活",
+        "山形県",
+        "記事で塗る日本地図",
+        "路上教習",
+        "雪道運転"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
       "key": "neb8f7565645c",
       "url": "https://note.com/shitamichitabito/n/neb8f7565645c",
       "title": "魔女っ娘ミレイの名古屋名所案内《13》【うなぎの西本】最後の一杯には秘密がある！？名古屋名物ひつまぶし♪",
@@ -7347,6 +7572,74 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-12T15:51:47Z",
+      "isMember": false
+    },
+    {
+      "key": "n8c02e2fac511",
+      "url": "https://note.com/legit_yak2542/n/n8c02e2fac511",
+      "title": "【50代の大型二種合宿免許】⑩-2｜道の駅巡りと山形名物冷たい肉そば、そして初雪",
+      "publishedAt": "2026-11-21T08:07:04+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/338664346/rectangle_large_type_2_bd2f1427bb72ba4bfd737cf88902b865.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代からの資格取得",
+        "50代の挑戦",
+        "ぐっと山形",
+        "さくらんぼ校",
+        "マツキドライビングスクール",
+        "一寸亭",
+        "冷たい肉そば",
+        "初雪",
+        "合宿免許",
+        "合宿免許生活",
+        "大型二種免許",
+        "大型二種取得",
+        "山形のお土産",
+        "山形県",
+        "肉そば",
+        "記事で塗る日本地図",
+        "道の駅天童温泉"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n66beefd9e4d2",
+      "url": "https://note.com/legit_yak2542/n/n66beefd9e4d2",
+      "title": "​1. 【50代の大型二種合宿免許】⑩-1｜まさかの雪と暗闇の路上教習！卒検前の総合練習と適性検査のリアルな結果",
+      "publishedAt": "2026-11-21T00:28:25+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/338601058/rectangle_large_type_2_bfe050dcd48fa2ce00647ae25129c54d.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代からの資格取得",
+        "50代の挑戦",
+        "さくらんぼ校",
+        "マツキドライビングスクール",
+        "合宿免許",
+        "合宿免許生活",
+        "大型二種",
+        "大型二種免許",
+        "山形県",
+        "記事で塗る日本地図",
+        "路上教習"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
       "isMember": false
     },
     {
@@ -7387,6 +7680,108 @@
       "isMember": false
     },
     {
+      "key": "n602c88fb1a22",
+      "url": "https://note.com/legit_yak2542/n/n602c88fb1a22",
+      "title": "【50代の大型二種合宿免許】⑨-1｜救命講習4時間！胸骨圧迫とAED、卒検に向けた総合練習",
+      "publishedAt": "2026-11-20T07:30:05+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/338253173/rectangle_large_type_2_511334030e9eedb4a2af9e43eda76bae.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代からの資格取得",
+        "50代の挑戦",
+        "AED",
+        "さくらんぼ校",
+        "マツキドライビングスクール",
+        "合宿免許",
+        "合宿免許生活",
+        "大型二種",
+        "大型二種免許",
+        "山形生活",
+        "山形県",
+        "救命講習",
+        "記事で塗る日本地図",
+        "路上教習"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n3f294b203d76",
+      "url": "https://note.com/legit_yak2542/n/n3f294b203d76",
+      "title": "【50代の大型二種合宿免許】⑧-2｜450円で3つの源泉！寒河江でお土産探しと温泉道10湯目達成",
+      "publishedAt": "2026-11-19T07:44:52+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/337863945/rectangle_large_type_2_5ab027ecab505d602a68569c54bb082f.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代の挑戦",
+        "さくらんぼ校",
+        "ゆーチェリー",
+        "チェリーランドさがえ",
+        "マツキドライビングスクール",
+        "大型二種免許",
+        "寒河江",
+        "山形温泉",
+        "山形温泉道",
+        "山形県",
+        "日帰り温泉",
+        "温泉巡り",
+        "記事で塗る日本地図",
+        "道の駅巡り",
+        "露天風呂"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n89f35004785d",
+      "url": "https://note.com/legit_yak2542/n/n89f35004785d",
+      "title": "【50代の大型二種合宿免許】⑧-1｜路上教習3時間でどっと疲れた！救命講習も始まり、教習は山場",
+      "publishedAt": "2026-11-19T07:05:58+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/337781168/rectangle_large_type_2_2579a90c43ddcf93f9bd92bba24fc160.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代からの資格取得",
+        "50代の挑戦",
+        "さくらんぼ校",
+        "マツキドライビングスクール",
+        "合宿免許",
+        "合宿免許生活",
+        "大型二種",
+        "大型二種免許",
+        "山形県",
+        "救命講習",
+        "記事で塗る日本地図",
+        "資格取得",
+        "路上教習"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
       "key": "nca52b90a06ec",
       "url": "https://note.com/nokori49/n/nca52b90a06ec",
       "title": "不思議の国のVichy",
@@ -7424,7 +7819,7 @@
     {
       "key": "n1c1e23cf0f4b",
       "url": "https://note.com/nokori49/n/n1c1e23cf0f4b",
-      "title": "この子  ――水の個性を、酒に残す",
+      "title": "この子 --水の個性を、酒に残す",
       "publishedAt": "2026-11-18T19:33:38+09:00",
       "author": {
         "handle": "nokori49",
@@ -7485,6 +7880,175 @@
       "isMember": false
     },
     {
+      "key": "n94305103f76a",
+      "url": "https://note.com/legit_yak2542/n/n94305103f76a",
+      "title": "【50代の大型二種合宿免許】⑦-2｜仮免合格を仲間と祝杯！天童でマグロと山形名物を楽しむ夜",
+      "publishedAt": "2026-11-18T07:38:02+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "",
+      "tags": [
+        "50代からの挑戦",
+        "50代の資格取得",
+        "さくらんぼ校",
+        "セカンドキャリア",
+        "マグロ番長",
+        "マツキドライビングスクール",
+        "仮免合格",
+        "合宿免許",
+        "大型二種免許",
+        "大型二種合宿免許",
+        "天童市",
+        "山形グルメ",
+        "山形県",
+        "芋煮",
+        "記事で塗る日本地図",
+        "道の駅巡り"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n87bfc1e5a4b9",
+      "url": "https://note.com/legit_yak2542/n/n87bfc1e5a4b9",
+      "title": "【50代の大型二種合宿免許】⑦-1｜修了検定に合格！初めての路上教習は想像以上に怖かった",
+      "publishedAt": "2026-11-18T07:06:53+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/337455935/rectangle_large_type_2_30fb5acdbff1fc75aae0ded3b058f0fc.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代からの挑戦",
+        "50代の資格取得",
+        "さくらんぼ校",
+        "セカンドキャリア",
+        "マツキドライビングスクール",
+        "仮免許",
+        "修了検定",
+        "合宿免許",
+        "大型二種免許",
+        "大型二種合宿免許",
+        "山形県",
+        "記事で塗る日本地図",
+        "路上教習",
+        "運転免許"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n4332ac655152",
+      "url": "https://note.com/legit_yak2542/n/n4332ac655152",
+      "title": "【合宿免許の宿舎生活】テレビも冷蔵庫もない13日間｜50代の大型二種合宿・番外編",
+      "publishedAt": "2026-11-17T16:47:22+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/337232153/rectangle_large_type_2_5e48fda16bbb05c1d0d216727c223a6b.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代からの挑戦",
+        "さくらんぼ校",
+        "セカンドキャリア",
+        "マツキドライビングスクール",
+        "合宿免許",
+        "合宿生活",
+        "大型二種免許",
+        "山形県",
+        "記事で塗る日本地図",
+        "資格取得",
+        "運転免許"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n1be69743a95e",
+      "url": "https://note.com/legit_yak2542/n/n1be69743a95e",
+      "title": "【50代の大型二種合宿免許】⑥-2｜銀山温泉のガス灯に感動！そして山形のサウナ文化にびっくり",
+      "publishedAt": "2026-11-16T22:53:10+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/336972495/rectangle_large_type_2_717b4c59b2733d50ade5bf673d5a1dbc.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代からの挑戦",
+        "さくらんぼ校",
+        "しろがね湯",
+        "クアハウス碁点",
+        "サウナ",
+        "セカンドキャリア",
+        "マツキドライビングスクール",
+        "合宿免許",
+        "大型二種免許",
+        "山形県",
+        "日帰り温泉",
+        "温泉巡り",
+        "記事で塗る日本地図",
+        "銀山温泉"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n8fa6063f9fe6",
+      "url": "https://note.com/legit_yak2542/n/n8fa6063f9fe6",
+      "title": "【50代の大型二種合宿免許】⑥-1｜みきわめ通過！でも、坂道発進には不安が残る",
+      "publishedAt": "2026-11-16T19:26:26+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/336977212/rectangle_large_type_2_39a3d50c1c03319142c0d35bcc479148.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代からの挑戦",
+        "さくらんぼ校",
+        "みきわめ",
+        "セカンドキャリア",
+        "マツキドライビングスクール",
+        "修了検定",
+        "合宿免許",
+        "合宿生活",
+        "坂道発進",
+        "大型二種免許",
+        "山形県",
+        "記事で塗る日本地図",
+        "資格取得",
+        "運転免許"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
       "key": "n0cd048608c52",
       "url": "https://note.com/nokori49/n/n0cd048608c52",
       "title": "初冬の皇国晴",
@@ -7520,6 +8084,70 @@
       "isMember": false
     },
     {
+      "key": "n4bde67b7a728",
+      "url": "https://note.com/legit_yak2542/n/n4bde67b7a728",
+      "title": "【50代の大型二種合宿免許】⑤-2｜朝9時に教習終了！福島・山形へ温泉とグルメの欲張り旅",
+      "publishedAt": "2026-11-16T07:17:43+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/336602507/rectangle_large_type_2_20ba143a94697b014ed949632decfe6a.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代からの挑戦",
+        "ご当地グルメ",
+        "セカンドキャリア",
+        "合宿免許",
+        "大型二種免許",
+        "山形旅行",
+        "山形県",
+        "日帰り温泉",
+        "東北旅行",
+        "温泉巡り",
+        "福島旅行",
+        "米沢牛",
+        "記事で塗る日本地図",
+        "道の駅巡り"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "nfaa4b9e0724e",
+      "url": "https://note.com/legit_yak2542/n/nfaa4b9e0724e",
+      "title": "【50代の大型二種合宿免許】⑤-1｜苦手だった隘路と坂道発進に手応え！合宿5日目の教習",
+      "publishedAt": "2026-11-15T23:35:57+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/336589153/rectangle_large_type_2_1e57f54cfae4e96ce85610f08eb70926.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代の挑戦",
+        "セカンドキャリア",
+        "合宿免許",
+        "坂道発進",
+        "大型二種",
+        "大型二種免許",
+        "山形県",
+        "記事で塗る日本地図",
+        "資格取得",
+        "隘路"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
       "key": "n693b1cac78ab",
       "url": "https://note.com/nokori49/n/n693b1cac78ab",
       "title": "朝を仕込む",
@@ -7551,6 +8179,74 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-08T09:54:00Z",
+      "isMember": false
+    },
+    {
+      "key": "nae16a67c71b9",
+      "url": "https://note.com/legit_yak2542/n/nae16a67c71b9",
+      "title": "【50代の大型二種合宿免許】④-2｜朝9時に教習終了！宮城・山形で温泉とご当地グルメを満喫",
+      "publishedAt": "2026-11-14T22:09:48+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/336117581/rectangle_large_type_2_e8ddd01cbcd608f93b151ee873650ea4.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代の挑戦",
+        "合宿免許",
+        "大型二種免許",
+        "宮城観光",
+        "山形県",
+        "山形観光",
+        "東鳴子温泉",
+        "栗だんご",
+        "混浴温泉",
+        "温泉巡り",
+        "記事で塗る日本地図",
+        "赤倉温泉",
+        "高友旅館",
+        "鳴子峡",
+        "鳴子温泉"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n5f6ffee5721f",
+      "url": "https://note.com/legit_yak2542/n/n5f6ffee5721f",
+      "title": "【50代の大型二種合宿免許】④-1｜鋭角に7回挑戦！初めての脱輪と、少し見えてきた大型車の難しさ",
+      "publishedAt": "2026-11-14T21:39:26+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/336107140/rectangle_large_type_2_4df9befd215543dfbd63b1aa96ccfaad.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代の挑戦",
+        "さくらんぼ校",
+        "セカンドキャリア",
+        "マツキドライビングスクール",
+        "合宿免許",
+        "大型二種免許",
+        "大型免許",
+        "山形県",
+        "技能教習",
+        "自動車学校",
+        "記事で塗る日本地図",
+        "資格取得",
+        "鋭角"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
       "isMember": false
     },
     {
@@ -7640,6 +8336,129 @@
       "isMember": false
     },
     {
+      "key": "n0106cc3b1d8e",
+      "url": "https://note.com/legit_yak2542/n/n0106cc3b1d8e",
+      "title": "【山形・蔵王温泉】午後だけで4湯巡り！｜50代の大型二種合宿免許③-2",
+      "publishedAt": "2026-11-13T21:55:25+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/335717077/rectangle_large_type_2_57b81ee068d2973fb08d5093533a39c1.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代の挑戦",
+        "やまがた温泉道",
+        "共同浴場",
+        "合宿免許",
+        "大型二種免許",
+        "山形県",
+        "山形観光",
+        "温泉巡り",
+        "蔵王大露天風呂",
+        "蔵王温泉",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n2732b5b14770",
+      "url": "https://note.com/legit_yak2542/n/n2732b5b14770",
+      "title": "【50代の大型二種合宿免許】③-1｜縦列駐車は成功！でも左バックに大苦戦。合宿3日目のリアル",
+      "publishedAt": "2026-11-13T21:49:25+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/335712734/rectangle_large_type_2_ddeed3d6baea029405ed49bf0c87c203.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代の挑戦",
+        "さくらんぼ校",
+        "セカンドキャリア",
+        "マツキドライビングスクール",
+        "合宿免許",
+        "大型二種免許",
+        "大型免許",
+        "山形県",
+        "自動車学校",
+        "記事で塗る日本地図",
+        "資格取得"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n53618d15525c",
+      "url": "https://note.com/legit_yak2542/n/n53618d15525c",
+      "title": "【50代の大型二種合宿免許】②-2｜教習2日目。坂道発進に苦戦！そして適性検査へ",
+      "publishedAt": "2026-11-12T21:21:24+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/335449120/rectangle_large_type_2_292da1a79ce58b397aac948b2c020c57.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代の挑戦",
+        "さくらんぼ校",
+        "マツキドライビングスクール",
+        "合宿免許",
+        "坂道発進",
+        "大型二種",
+        "大型二種免許",
+        "山形県",
+        "記事で塗る日本地図",
+        "運転適性検査"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n8838f3b2c3b4",
+      "url": "https://note.com/legit_yak2542/n/n8838f3b2c3b4",
+      "title": "【50代の大型二種合宿免許】②-1｜さくらんぼ校の施設と食事を写真で紹介！",
+      "publishedAt": "2026-11-12T21:14:15+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "",
+      "tags": [
+        "50代の挑戦",
+        "さくらんぼ校",
+        "マツキドライビングスクール",
+        "合宿免許",
+        "合宿生活",
+        "大型二種",
+        "大型二種免許",
+        "山形県",
+        "教習所",
+        "記事で塗る日本地図",
+        "食事"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
       "key": "n11e827d4637a",
       "url": "https://note.com/major_mint194/n/n11e827d4637a",
       "title": "エクストリーム参拝｜札所2番 真福寺",
@@ -7668,6 +8487,66 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-01T15:52:51Z",
+      "isMember": false
+    },
+    {
+      "key": "n6cf655d34d41",
+      "url": "https://note.com/legit_yak2542/n/n6cf655d34d41",
+      "title": "【50代の大型二種合宿免許】①-2｜初めてのバス運転！内輪差に大苦戦",
+      "publishedAt": "2026-11-12T10:37:25+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/335115564/rectangle_large_type_2_e4f8d01c2cbbd03935ecdea4dbd95f98.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代からの挑戦",
+        "さくらんぼ校",
+        "マツキドライビングスクール",
+        "合宿免許",
+        "大型バス",
+        "大型二種",
+        "大型二種免許",
+        "山形県",
+        "記事で塗る日本地図",
+        "資格取得",
+        "運転免許"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
+      "isMember": false
+    },
+    {
+      "key": "n372b98b56248",
+      "url": "https://note.com/legit_yak2542/n/n372b98b56248",
+      "title": "【50代の大型二種合宿免許】①-1｜入校初日、教習所と宿舎の第一印象",
+      "publishedAt": "2026-11-12T07:38:52+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/335055969/rectangle_large_type_2_ec0990f07a5ad8774ddd7ca1ba5a3fb9.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "50代の挑戦",
+        "さくらんぼ校",
+        "フォレストさくら",
+        "マツキドライビングスクール",
+        "合宿免許",
+        "大型二種免許",
+        "山形県",
+        "記事で塗る日本地図",
+        "資格取得"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
       "isMember": false
     },
     {
@@ -7722,6 +8601,33 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-12T00:57:27Z",
+      "isMember": false
+    },
+    {
+      "key": "n38ed89e94c95",
+      "url": "https://note.com/legit_yak2542/n/n38ed89e94c95",
+      "title": "【50代の大型二種合宿免許】序章　　さくらんぼ校入校前の準備と不安",
+      "publishedAt": "2026-11-11T09:02:04+09:00",
+      "author": {
+        "handle": "legit_yak2542",
+        "name": "なっつ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/334733999/profile_4934bf6b7c34b2ffa321386822508871.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/334724919/rectangle_large_type_2_4a47532da512eb205700b3912df4cd1c.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "さくらんぼ校",
+        "マツキドライビングスクール",
+        "合宿免許",
+        "大型二種",
+        "大型二種免許",
+        "山形県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-21T06:50:59Z",
       "isMember": false
     },
     {
@@ -11656,13 +12562,41 @@
     "n35b44077be72": "2026-12-20T12:58:28Z",
     "n2f3e87427761": "2026-12-20T15:53:49Z",
     "n818a3de00799": "2026-12-20T15:53:49Z",
-    "n2f45c635f952": "2026-12-21T00:51:33Z"
+    "n2f45c635f952": "2026-12-21T00:51:33Z",
+    "n6b7b737008cc": "2026-12-21T06:50:59Z",
+    "n3e4ad8fac5f5": "2026-12-21T06:50:59Z",
+    "n5f4557af6695": "2026-12-21T06:50:59Z",
+    "n681496cae2ee": "2026-12-21T06:50:59Z",
+    "n67cbf53bc88d": "2026-12-21T06:50:59Z",
+    "n0e4d717611f3": "2026-12-21T06:50:59Z",
+    "n1801b8e3c2f0": "2026-12-21T06:50:59Z",
+    "n8c02e2fac511": "2026-12-21T06:50:59Z",
+    "n66beefd9e4d2": "2026-12-21T06:50:59Z",
+    "n602c88fb1a22": "2026-12-21T06:50:59Z",
+    "n3f294b203d76": "2026-12-21T06:50:59Z",
+    "n89f35004785d": "2026-12-21T06:50:59Z",
+    "n94305103f76a": "2026-12-21T06:50:59Z",
+    "n87bfc1e5a4b9": "2026-12-21T06:50:59Z",
+    "n4332ac655152": "2026-12-21T06:50:59Z",
+    "n1be69743a95e": "2026-12-21T06:50:59Z",
+    "n8fa6063f9fe6": "2026-12-21T06:50:59Z",
+    "n4bde67b7a728": "2026-12-21T06:50:59Z",
+    "nfaa4b9e0724e": "2026-12-21T06:50:59Z",
+    "nae16a67c71b9": "2026-12-21T06:50:59Z",
+    "n5f6ffee5721f": "2026-12-21T06:50:59Z",
+    "n0106cc3b1d8e": "2026-12-21T06:50:59Z",
+    "n2732b5b14770": "2026-12-21T06:50:59Z",
+    "n53618d15525c": "2026-12-21T06:50:59Z",
+    "n8838f3b2c3b4": "2026-12-21T06:50:59Z",
+    "n6cf655d34d41": "2026-12-21T06:50:59Z",
+    "n372b98b56248": "2026-12-21T06:50:59Z",
+    "n38ed89e94c95": "2026-12-21T06:50:59Z"
   },
   "sync": {
     "status": "ok",
-    "scannedPages": 8,
-    "discoveredArticles": 378,
-    "checkedArticles": 378,
+    "scannedPages": 9,
+    "discoveredArticles": 406,
+    "checkedArticles": 406,
     "failedArticles": 0
   },
   "history": [
@@ -20609,11 +21543,63 @@
         "46": 8,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-21T06:50:59Z",
+      "counts": {
+        "01": 18,
+        "02": 5,
+        "03": 6,
+        "04": 5,
+        "05": 6,
+        "06": 36,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 10,
+        "16": 23,
+        "17": 2,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 12,
+        "22": 7,
+        "23": 26,
+        "24": 3,
+        "25": 6,
+        "26": 27,
+        "27": 17,
+        "28": 16,
+        "29": 10,
+        "30": 2,
+        "31": 3,
+        "32": 18,
+        "33": 11,
+        "34": 10,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 3,
+        "40": 16,
+        "41": 2,
+        "42": 4,
+        "43": 8,
+        "44": 4,
+        "45": 3,
+        "46": 8,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-21T03:55:10.965Z",
+    "checkedAt": "2026-12-21T06:51:00.157Z",
     "source": {
       "snapshotId": "26f2e084-d707-4029-8a3c-963478496060",
       "capturedAt": 1797803895888
