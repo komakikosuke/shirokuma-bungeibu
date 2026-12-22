@@ -1,8 +1,70 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-22T09:48:37Z",
+  "generatedAt": "2026-12-22T12:55:23Z",
   "articles": [
+    {
+      "key": "ne9809c131b30",
+      "url": "https://note.com/soratuki_japan/n/ne9809c131b30",
+      "title": "神武天皇の東征① 日向を出て16年、難波で兄の五瀬命が矢を受けた",
+      "publishedAt": "2026-12-22T20:00:00+09:00",
+      "author": {
+        "handle": "soratuki_japan",
+        "name": "そらつき|Japanese Myths, Yokai & Traditions",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/318811347/profile_e2e526d4840b8b201a955793c9c2933f.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/353170911/rectangle_large_type_2_3feb565e1153a61d5de10fbd4d3cbcd0.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "古事記",
+        "和歌山県",
+        "大分県",
+        "大阪府",
+        "宮崎県",
+        "岡山県",
+        "広島県",
+        "神武東征",
+        "福岡県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "27",
+        "30",
+        "33",
+        "34",
+        "40",
+        "44",
+        "45"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-22T12:55:23Z",
+      "isMember": false
+    },
+    {
+      "key": "na4c4c15c9b77",
+      "url": "https://note.com/nice_nerine137/n/na4c4c15c9b77",
+      "title": "北海道の秋は、私の冬",
+      "publishedAt": "2026-12-22T20:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/314868299/rectangle_large_type_2_e9a47ddc93c96ba3b23aded4eb497bc1.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "とむとむの内省日記",
+        "ツアー",
+        "北海道",
+        "北海道旅行",
+        "服装",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-22T12:55:23Z",
+      "isMember": false
+    },
     {
       "key": "n3fabe9da09e1",
       "url": "https://note.com/nokori49/n/n3fabe9da09e1",
@@ -4141,34 +4203,6 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-08T06:56:14Z",
-      "isMember": false
-    },
-    {
-      "key": "ncd87d47a5a2a",
-      "url": "https://note.com/fair_spirea6167/n/ncd87d47a5a2a",
-      "title": "敵の多い男(短編小説)",
-      "publishedAt": "2026-12-08T14:16:57+09:00",
-      "author": {
-        "handle": "fair_spirea6167",
-        "name": "空中文庫",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/346510371/profile_fee8fa650ccd40fa537f99a559472189.jpg?fit=bounds&format=jpeg&quality=85&width=330"
-      },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/351899949/rectangle_large_type_2_e0a219133b51b4ff2192f4fef33eba78.png?fit=bounds&quality=85&width=1280",
-      "tags": [
-        "京都府",
-        "坂本龍馬",
-        "大政奉還",
-        "幕府",
-        "新撰組",
-        "歴史小説",
-        "短編小説",
-        "記事で塗る日本地図"
-      ],
-      "prefectures": [
-        "26"
-      ],
-      "isPaid": false,
-      "firstCollectedAt": "2026-12-10T03:49:55Z",
       "isMember": false
     },
     {
@@ -13230,13 +13264,15 @@
     "ncf5767851c1d": "2026-12-22T03:53:29Z",
     "n3fabe9da09e1": "2026-12-22T09:48:37Z",
     "na5a2f00f57e0": "2026-12-22T09:48:37Z",
-    "naf278ae5ae98": "2026-12-22T09:48:37Z"
+    "naf278ae5ae98": "2026-12-22T09:48:37Z",
+    "ne9809c131b30": "2026-12-22T12:55:23Z",
+    "na4c4c15c9b77": "2026-12-22T12:55:23Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 9,
-    "discoveredArticles": 426,
-    "checkedArticles": 426,
+    "discoveredArticles": 427,
+    "checkedArticles": 428,
     "failedArticles": 0
   },
   "history": [
@@ -22703,11 +22739,63 @@
         "46": 8,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-22T12:55:23Z",
+      "counts": {
+        "01": 20,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 38,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 11,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 12,
+        "22": 7,
+        "23": 27,
+        "24": 4,
+        "25": 6,
+        "26": 28,
+        "27": 19,
+        "28": 17,
+        "29": 10,
+        "30": 3,
+        "31": 3,
+        "32": 18,
+        "33": 13,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 3,
+        "40": 17,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-22T09:48:38.783Z",
+    "checkedAt": "2026-12-22T12:55:24.168Z",
     "source": {
       "snapshotId": "951f89ad-6bd2-4f2e-bc0d-f539f38e5647",
       "capturedAt": 1797890358510
