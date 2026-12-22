@@ -1,8 +1,101 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-22T06:57:40Z",
+  "generatedAt": "2026-12-22T09:48:37Z",
   "articles": [
+    {
+      "key": "n3fabe9da09e1",
+      "url": "https://note.com/nokori49/n/n3fabe9da09e1",
+      "title": "皇国晴の精霊たち 4｜名前のない水",
+      "publishedAt": "2026-12-22T18:08:03+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/353818042/rectangle_large_type_2_19d6b1030f1c476b51a80549dd81092b.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ファンタジー",
+        "二毛猫",
+        "創作",
+        "夢の皇国晴",
+        "富山",
+        "富山県",
+        "小説",
+        "幻想文学",
+        "生地",
+        "皇国晴",
+        "皇国晴の精霊たち",
+        "皇国晴酒造",
+        "短編小説",
+        "精霊",
+        "記事で塗る日本地図",
+        "黒部",
+        "黒部市"
+      ],
+      "prefectures": [
+        "16"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-22T09:48:37Z",
+      "isMember": false
+    },
+    {
+      "key": "na5a2f00f57e0",
+      "url": "https://note.com/kaoruhiko01kyoto/n/na5a2f00f57e0",
+      "title": "【大阪難波・1218】 Osaka Minamiとなった、大阪日本橋の黒門市場、",
+      "publishedAt": "2026-12-22T17:00:38+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/349730944/rectangle_large_type_2_9354ae8b9063d9204c5a6b6a28e8f14c.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "大阪人の美しい台所",
+        "大阪府",
+        "記事で塗る日本地図",
+        "関東煮"
+      ],
+      "prefectures": [
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-22T09:48:37Z",
+      "isMember": false
+    },
+    {
+      "key": "naf278ae5ae98",
+      "url": "https://note.com/tanpenzakkaten/n/naf278ae5ae98",
+      "title": "#記事で塗る日本地図 | 最初の一組 | お題:山形県",
+      "publishedAt": "2026-12-22T16:33:08+09:00",
+      "author": {
+        "handle": "tanpenzakkaten",
+        "name": "短編雑貨店",
+        "avatarUrl": ""
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/353774687/rectangle_large_type_2_7a4bc299afcd6bec49dfebb394101e77.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ハートフル",
+        "創作",
+        "友情",
+        "天童市",
+        "将棋小説",
+        "将棋駒",
+        "小説",
+        "山形県",
+        "日常系",
+        "現代小説",
+        "短編小説",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-22T09:48:37Z",
+      "isMember": false
+    },
     {
       "key": "ncf5767851c1d",
       "url": "https://note.com/fujiko_bimoji/n/ncf5767851c1d",
@@ -616,7 +709,7 @@
     {
       "key": "nde859469256e",
       "url": "https://note.com/nokori49/n/nde859469256e",
-      "title": "皇国晴の精霊たち 3 --水は、帰り道を覚えている",
+      "title": "皇国晴の精霊たち 3｜水は、帰り道を覚えている",
       "publishedAt": "2026-12-19T22:45:47+09:00",
       "author": {
         "handle": "nokori49",
@@ -2077,7 +2170,7 @@
     {
       "key": "nf6699add8e90",
       "url": "https://note.com/nokori49/n/nf6699add8e90",
-      "title": "皇国晴の精霊たち 2 --海に浮かぶ、帰り道",
+      "title": "皇国晴の精霊たち 2｜海に浮かぶ、帰り道",
       "publishedAt": "2026-12-13T20:19:11+09:00",
       "author": {
         "handle": "nokori49",
@@ -8171,7 +8264,7 @@
     {
       "key": "n3be64d19dcc7",
       "url": "https://note.com/nokori49/n/n3be64d19dcc7",
-      "title": "皇国晴の精霊たち 1 --皇国晴の水",
+      "title": "皇国晴の精霊たち 1｜皇国晴の水",
       "publishedAt": "2026-11-20T21:05:00+09:00",
       "author": {
         "handle": "nokori49",
@@ -13134,13 +13227,16 @@
     "nc5478b4e86dc": "2026-12-21T15:49:41Z",
     "n686227b15f6d": "2026-12-21T15:49:41Z",
     "n4da9a0ae809f": "2026-12-22T00:56:21Z",
-    "ncf5767851c1d": "2026-12-22T03:53:29Z"
+    "ncf5767851c1d": "2026-12-22T03:53:29Z",
+    "n3fabe9da09e1": "2026-12-22T09:48:37Z",
+    "na5a2f00f57e0": "2026-12-22T09:48:37Z",
+    "naf278ae5ae98": "2026-12-22T09:48:37Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 9,
-    "discoveredArticles": 423,
-    "checkedArticles": 423,
+    "discoveredArticles": 426,
+    "checkedArticles": 426,
     "failedArticles": 0
   },
   "history": [
@@ -22555,11 +22651,63 @@
         "46": 8,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-22T09:48:37Z",
+      "counts": {
+        "01": 19,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 38,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 11,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 12,
+        "22": 7,
+        "23": 27,
+        "24": 4,
+        "25": 6,
+        "26": 29,
+        "27": 18,
+        "28": 17,
+        "29": 10,
+        "30": 2,
+        "31": 3,
+        "32": 18,
+        "33": 12,
+        "34": 11,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 3,
+        "40": 16,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 4,
+        "45": 3,
+        "46": 8,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-22T06:57:42.302Z",
+    "checkedAt": "2026-12-22T09:48:38.783Z",
     "source": {
       "snapshotId": "951f89ad-6bd2-4f2e-bc0d-f539f38e5647",
       "capturedAt": 1797890358510
