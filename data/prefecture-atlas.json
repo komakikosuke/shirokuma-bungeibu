@@ -1,8 +1,33 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-21T21:55:04Z",
+  "generatedAt": "2026-12-22T00:56:21Z",
   "articles": [
+    {
+      "key": "n4da9a0ae809f",
+      "url": "https://note.com/tt_poyo3216/n/n4da9a0ae809f",
+      "title": "お伊勢参り",
+      "publishedAt": "2026-12-22T07:05:15+09:00",
+      "author": {
+        "handle": "tt_poyo3216",
+        "name": "タイセイ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/276604004/profile_eec6e11485fe03262c98c79753726feb.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/352880800/rectangle_large_type_2_3da63316c9df16ca3bda6394918a61ac.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "お伊勢参り",
+        "三重県",
+        "伊勢神宮",
+        "旅の記録",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "24"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-22T00:56:21Z",
+      "isMember": false
+    },
     {
       "key": "n6d7f240503d6",
       "url": "https://note.com/arimaroku/n/n6d7f240503d6",
@@ -13065,13 +13090,14 @@
     "n8f4fecefbcae": "2026-12-21T15:49:41Z",
     "n60a9103ebf69": "2026-12-21T15:49:41Z",
     "nc5478b4e86dc": "2026-12-21T15:49:41Z",
-    "n686227b15f6d": "2026-12-21T15:49:41Z"
+    "n686227b15f6d": "2026-12-21T15:49:41Z",
+    "n4da9a0ae809f": "2026-12-22T00:56:21Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 9,
-    "discoveredArticles": 421,
-    "checkedArticles": 421,
+    "discoveredArticles": 422,
+    "checkedArticles": 422,
     "failedArticles": 0
   },
   "history": [
@@ -22330,14 +22356,66 @@
         "46": 8,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-22T00:56:21Z",
+      "counts": {
+        "01": 19,
+        "02": 5,
+        "03": 7,
+        "04": 5,
+        "05": 6,
+        "06": 37,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 11,
+        "16": 24,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 12,
+        "22": 7,
+        "23": 27,
+        "24": 4,
+        "25": 6,
+        "26": 29,
+        "27": 17,
+        "28": 17,
+        "29": 10,
+        "30": 2,
+        "31": 3,
+        "32": 18,
+        "33": 12,
+        "34": 11,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 3,
+        "40": 16,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 4,
+        "45": 3,
+        "46": 8,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-21T21:55:05.947Z",
+    "checkedAt": "2026-12-22T00:56:22.683Z",
     "source": {
-      "snapshotId": "26f2e084-d707-4029-8a3c-963478496060",
-      "capturedAt": 1797803895888
+      "snapshotId": "951f89ad-6bd2-4f2e-bc0d-f539f38e5647",
+      "capturedAt": 1797890358510
     }
   }
 }
