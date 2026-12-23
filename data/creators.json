@@ -123,7 +123,7 @@
     },
     "bitplayer": {
       "name": "bitplayer",
-      "checkedAt": "2026-12-19T23:58:56Z"
+      "checkedAt": "2026-12-23T01:41:58Z"
     },
     "bright_eel4402": {
       "name": "なつき",
@@ -315,7 +315,7 @@
     },
     "hokora_hokora11": {
       "name": "雲宿ほこら",
-      "checkedAt": "2026-12-19T23:58:56Z"
+      "checkedAt": "2026-12-23T01:41:58Z"
     },
     "hon_to_toshokan": {
       "name": "本棚の館長",
@@ -347,7 +347,7 @@
     },
     "ishikororobo": {
       "name": "印度亜派(赦された？)",
-      "checkedAt": "2026-12-19T23:58:56Z"
+      "checkedAt": "2026-12-23T01:41:58Z"
     },
     "ito_tsumug": {
       "name": "いと",
@@ -521,6 +521,10 @@
       "name": "道のはしっこ＠",
       "checkedAt": "2026-12-21T22:43:35Z"
     },
+    "maya_seikanza": {
+      "name": "サキ丸",
+      "checkedAt": "2026-12-23T01:41:58Z"
+    },
     "mei_0520": {
       "name": "さつき（冬バージョン）",
       "checkedAt": "2026-12-22T10:43:12Z"
@@ -667,7 +671,7 @@
     },
     "rainyday60": {
       "name": "くろねこ",
-      "checkedAt": "2026-12-19T23:58:56Z"
+      "checkedAt": "2026-12-23T01:41:58Z"
     },
     "rapid_bear6183": {
       "name": "ミツコ",
@@ -791,15 +795,19 @@
     },
     "tonari0606": {
       "name": "遠鳴",
-      "checkedAt": "2026-12-19T23:58:56Z"
+      "checkedAt": "2026-12-23T01:41:58Z"
     },
     "totokuro_45": {
       "name": "ととくろ",
-      "checkedAt": "2026-12-19T23:58:56Z"
+      "checkedAt": "2026-12-23T01:41:58Z"
     },
     "tsuru8key": {
       "name": "つる　｜　音楽家",
       "checkedAt": "2026-12-22T10:43:12Z"
+    },
+    "tubaki2022": {
+      "name": "桜庭リュウ",
+      "checkedAt": "2026-12-23T01:41:58Z"
     },
     "tuskioka_mikiko": {
       "name": "つきのおか みきこ",
@@ -870,5 +878,5 @@
       "checkedAt": "2026-12-22T10:43:12Z"
     }
   },
-  "updatedAt": "2026-12-22T21:00:10Z"
+  "updatedAt": "2026-12-23T01:41:58Z"
 }
