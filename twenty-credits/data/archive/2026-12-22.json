@@ -7,7 +7,7 @@
     "since": "2026-12-22T19:00:00+09:00",
     "until": "2026-12-24T00:00:00+09:00"
   },
-  "generatedAt": "2026-12-23T19:15:51Z",
+  "generatedAt": "2026-12-23T23:03:34Z",
   "countRule": "extended-grapheme-clusters:regex-2024.11.6:unicode-16.0",
   "sourceSummary": {
     "checked": 248,
@@ -2738,7 +2738,7 @@
       "handle": "charm_fennel4901",
       "creditGroup": "club",
       "sourceType": "extracted",
-      "title": "20字小説　恋愛6",
+      "title": "20字小説　恋愛6 チェンソーとボム",
       "publishedAt": "2026-12-23T17:39:38+09:00",
       "url": "https://note.com/charm_fennel4901/n/n7f492359029c"
     },
@@ -2840,7 +2840,7 @@
     },
     {
       "key": "n39b81e53c7f3",
-      "text": "君が僕の世界を変えた さあ 君を奪いに行くよ",
+      "text": "君が僕の世界を変えた 今宵 君を奪いに行くよ",
       "charCount": 20,
       "authorName": "ばよさん",
       "handle": "calm_toucan9872",
@@ -2851,7 +2851,7 @@
       "url": "https://note.com/calm_toucan9872/n/n39b81e53c7f3",
       "sourceLines": [
         "君が僕の世界を変えた",
-        "さあ",
+        "今宵",
         "君を奪いに行くよ"
       ]
     },
@@ -2905,7 +2905,7 @@
     }
   ],
   "membershipSource": {
-    "snapshotId": "1a1c28f3-e744-45bb-a65b-accfaf5eca85",
-    "capturedAt": 1797976813804
+    "snapshotId": "200dc3e9-9286-4ea9-b465-42c9ff06dd7e",
+    "capturedAt": 1798063263242
   }
 }
