@@ -1,8 +1,48 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-22T21:54:36Z",
+  "generatedAt": "2026-12-23T00:53:10Z",
   "articles": [
+    {
+      "key": "n909dcae5ddcd",
+      "url": "https://note.com/geogeist/n/n909dcae5ddcd",
+      "title": "山の記録｜甘南備の三上山",
+      "publishedAt": "2026-12-23T07:06:14+09:00",
+      "author": {
+        "handle": "geogeist",
+        "name": "わたくさす｜あるきにすと",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/307242968/profile_dd925015859bfc97a9bbff9d46a2aee0.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/347179442/rectangle_large_type_2_def348b8ec0af1596552e0720c4618aa.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "わたくさす節",
+        "イワナシ",
+        "チャート",
+        "フィールドノート",
+        "三上山",
+        "光る君へ",
+        "地形",
+        "山の信仰",
+        "山の記録",
+        "山歩き",
+        "御上神社",
+        "推し岩",
+        "推し活",
+        "文学的実験",
+        "文芸",
+        "滋賀県",
+        "田中澄江",
+        "花の百名山",
+        "花崗岩",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "25"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-23T00:53:10Z",
+      "isMember": false
+    },
     {
       "key": "n2cc3d7d2f2fd",
       "url": "https://note.com/proper_hyena2422/n/n2cc3d7d2f2fd",
@@ -13292,13 +13332,14 @@
     "naf278ae5ae98": "2026-12-22T09:48:37Z",
     "ne9809c131b30": "2026-12-22T12:55:23Z",
     "na4c4c15c9b77": "2026-12-22T12:55:23Z",
-    "n2cc3d7d2f2fd": "2026-12-22T15:49:22Z"
+    "n2cc3d7d2f2fd": "2026-12-22T15:49:22Z",
+    "n909dcae5ddcd": "2026-12-23T00:53:10Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 9,
-    "discoveredArticles": 428,
-    "checkedArticles": 428,
+    "discoveredArticles": 429,
+    "checkedArticles": 429,
     "failedArticles": 0
   },
   "history": [
@@ -22973,14 +23014,66 @@
         "46": 8,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-23T00:53:10Z",
+      "counts": {
+        "01": 20,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 38,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 12,
+        "22": 7,
+        "23": 27,
+        "24": 4,
+        "25": 7,
+        "26": 28,
+        "27": 19,
+        "28": 17,
+        "29": 10,
+        "30": 3,
+        "31": 3,
+        "32": 18,
+        "33": 13,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 3,
+        "40": 17,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 4
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-22T21:54:37.604Z",
+    "checkedAt": "2026-12-23T00:53:11.786Z",
     "source": {
-      "snapshotId": "951f89ad-6bd2-4f2e-bc0d-f539f38e5647",
-      "capturedAt": 1797890358510
+      "snapshotId": "1a1c28f3-e744-45bb-a65b-accfaf5eca85",
+      "capturedAt": 1797976813804
     }
   }
 }
