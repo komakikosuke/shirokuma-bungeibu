@@ -1,8 +1,84 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-23T12:50:18Z",
+  "generatedAt": "2026-12-23T15:52:20Z",
   "articles": [
+    {
+      "key": "n2ab7f44da6fc",
+      "url": "https://note.com/kaoruhiko01kyoto/n/n2ab7f44da6fc",
+      "title": "【大阪・1217】 ホテル朝食の新スタンダード、「Osaka Breakfast」 ②、",
+      "publishedAt": "2026-12-24T00:19:07+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/353940015/rectangle_large_type_2_937afa6496fcfb4f9ad22f41a0f4f1f7.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ホテル朝食ビュッフェ",
+        "大阪じゅーちゅ",
+        "大阪名物",
+        "大阪府",
+        "牛スジ味噌煮込み",
+        "肉吸い",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-23T15:52:20Z",
+      "isMember": false
+    },
+    {
+      "key": "n201679452663",
+      "url": "https://note.com/kaoruhiko01kyoto/n/n201679452663",
+      "title": "【大阪・1217】 ホテル朝食の新スタンダード、「Osaka Breakfast」 ①、",
+      "publishedAt": "2026-12-23T23:32:19+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/351780582/rectangle_large_type_2_81003213b7c7b68544034fdb12cd6602.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "Citadines",
+        "大阪スタイル朝食",
+        "大阪府",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "27"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-23T15:52:20Z",
+      "isMember": false
+    },
+    {
+      "key": "nc7b73605510e",
+      "url": "https://note.com/proper_hyena2422/n/nc7b73605510e",
+      "title": "那覇、午後六時十二分のシーサーと二十八個の黒糖ドーナツ",
+      "publishedAt": "2026-12-23T21:52:46+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/354479669/rectangle_large_type_2_785c2af491d0218962f7d31c9a583997.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ハートウォーミング",
+        "沖縄県",
+        "短編小説",
+        "記事で塗る日本地図",
+        "那覇"
+      ],
+      "prefectures": [
+        "47"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-23T15:52:20Z",
+      "isMember": false
+    },
     {
       "key": "n6f1d42331fcd",
       "url": "https://note.com/shitamichitabito/n/n6f1d42331fcd",
@@ -23,6 +99,8 @@
         "城巡り",
         "天下布武",
         "娘と私と時々旦那",
+        "尾張",
+        "尾張幕府",
         "岐阜城",
         "岐阜県",
         "岐阜観光",
@@ -12218,6 +12296,7 @@
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/307088349/rectangle_large_type_2_b6568c717800843bbebb26f4b37b3750.png?fit=bounds&quality=85&width=1280",
       "tags": [
+        "TBSドラマ",
         "ドラマ青い鳥",
         "佐野史郎",
         "信濃境",
@@ -12230,6 +12309,7 @@
         "豊川悦司",
         "長野県",
         "青い鳥",
+        "駅長さん",
         "鳥澤りこ"
       ],
       "prefectures": [
@@ -13382,13 +13462,16 @@
     "na4c4c15c9b77": "2026-12-22T12:55:23Z",
     "n2cc3d7d2f2fd": "2026-12-22T15:49:22Z",
     "n909dcae5ddcd": "2026-12-23T00:53:10Z",
-    "n6f1d42331fcd": "2026-12-23T09:55:57Z"
+    "n6f1d42331fcd": "2026-12-23T09:55:57Z",
+    "n2ab7f44da6fc": "2026-12-23T15:52:20Z",
+    "n201679452663": "2026-12-23T15:52:20Z",
+    "nc7b73605510e": "2026-12-23T15:52:20Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 9,
-    "discoveredArticles": 430,
-    "checkedArticles": 430,
+    "discoveredArticles": 433,
+    "checkedArticles": 433,
     "failedArticles": 0
   },
   "history": [
@@ -23323,11 +23406,63 @@
         "46": 8,
         "47": 4
       }
+    },
+    {
+      "at": "2026-12-23T15:52:20Z",
+      "counts": {
+        "01": 20,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 38,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 7,
+        "23": 27,
+        "24": 4,
+        "25": 7,
+        "26": 28,
+        "27": 21,
+        "28": 17,
+        "29": 10,
+        "30": 3,
+        "31": 3,
+        "32": 18,
+        "33": 13,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 3,
+        "40": 17,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-23T12:50:19.325Z",
+    "checkedAt": "2026-12-23T15:52:21.464Z",
     "source": {
       "snapshotId": "1a1c28f3-e744-45bb-a65b-accfaf5eca85",
       "capturedAt": 1797976813804
