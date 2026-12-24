@@ -1,8 +1,33 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-24T12:54:30Z",
+  "generatedAt": "2026-12-24T15:56:04Z",
   "articles": [
+    {
+      "key": "nb92fb1475fe8",
+      "url": "https://note.com/proper_hyena2422/n/nb92fb1475fe8",
+      "title": "高知、午後九時二十九分の藁焼きと二十九枚目の伝票",
+      "publishedAt": "2026-12-24T21:54:54+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/355029367/rectangle_large_type_2_b616b4d797464e27168b041970f2734a.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ミステリー",
+        "短編小説",
+        "記事で塗る日本地図",
+        "高知",
+        "高知県"
+      ],
+      "prefectures": [
+        "39"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-24T15:56:04Z",
+      "isMember": false
+    },
     {
       "key": "n6bf9545c1dd8",
       "url": "https://note.com/cheeky_crane346/n/n6bf9545c1dd8",
@@ -13525,13 +13550,14 @@
     "n201679452663": "2026-12-23T15:52:20Z",
     "nc7b73605510e": "2026-12-23T15:52:20Z",
     "nb7a8f727c6c5": "2026-12-24T00:56:14Z",
-    "n6bf9545c1dd8": "2026-12-24T12:54:30Z"
+    "n6bf9545c1dd8": "2026-12-24T12:54:30Z",
+    "nb92fb1475fe8": "2026-12-24T15:56:04Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 9,
-    "discoveredArticles": 435,
-    "checkedArticles": 435,
+    "discoveredArticles": 436,
+    "checkedArticles": 436,
     "failedArticles": 0
   },
   "history": [
@@ -23882,11 +23908,63 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-24T15:56:04Z",
+      "counts": {
+        "01": 20,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 38,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 7,
+        "23": 28,
+        "24": 4,
+        "25": 7,
+        "26": 28,
+        "27": 22,
+        "28": 17,
+        "29": 10,
+        "30": 3,
+        "31": 3,
+        "32": 18,
+        "33": 13,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 4,
+        "40": 17,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-24T12:54:30.875Z",
+    "checkedAt": "2026-12-24T15:56:05.040Z",
     "source": {
       "snapshotId": "200dc3e9-9286-4ea9-b465-42c9ff06dd7e",
       "capturedAt": 1798063263242
