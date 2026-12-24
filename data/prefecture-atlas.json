@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-24T18:56:08Z",
+  "generatedAt": "2026-12-24T21:55:17Z",
   "articles": [
     {
       "key": "nb92fb1475fe8",
@@ -1218,38 +1218,6 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-19T03:55:54Z",
-      "isMember": false
-    },
-    {
-      "key": "n60a9103ebf69",
-      "url": "https://note.com/furarin_kanko/n/n60a9103ebf69",
-      "title": "初めての岡山・倉敷1泊2日モデルコース｜後楽園と美観地区を1日1街で分けて回る",
-      "publishedAt": "2026-12-19T06:28:44+09:00",
-      "author": {
-        "handle": "furarin_kanko",
-        "name": "ふらりん観光",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/351829248/profile_0f0b6b60f3ec2fa0466e87c289885aaf.jpg?fit=bounds&format=jpeg&quality=85&width=330"
-      },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/352090862/rectangle_large_type_2_5bfa0aad23bb7e91191442e438d66c8a.png?fit=bounds&quality=85&width=1280",
-      "tags": [
-        "1泊2日",
-        "2泊3日",
-        "グルメ",
-        "倉敷",
-        "倉敷美観地区",
-        "国内旅行",
-        "岡山",
-        "岡山県",
-        "後楽園",
-        "旅行",
-        "旅行プラン",
-        "記事で塗る日本地図"
-      ],
-      "prefectures": [
-        "33"
-      ],
-      "isPaid": true,
-      "firstCollectedAt": "2026-12-21T15:49:41Z",
       "isMember": false
     },
     {
@@ -2802,6 +2770,34 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-12T12:51:34Z",
+      "isMember": false
+    },
+    {
+      "key": "n508401e525b1",
+      "url": "https://note.com/nice_nerine137/n/n508401e525b1",
+      "title": "小学校の記憶シリーズ【番外編】凧揚げ大会",
+      "publishedAt": "2026-12-12T20:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/314139844/rectangle_large_type_2_131f3e8e7e7a07917e9ab1ce55f4f893.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "冬休み",
+        "凧揚げ",
+        "家族の思い出",
+        "小学校の思い出",
+        "小学校の記憶シリーズ",
+        "島根県",
+        "浜田市",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-24T21:55:17Z",
       "isMember": false
     },
     {
@@ -13520,7 +13516,8 @@
     "nc7b73605510e": "2026-12-23T15:52:20Z",
     "nb7a8f727c6c5": "2026-12-24T00:56:14Z",
     "n6bf9545c1dd8": "2026-12-24T12:54:30Z",
-    "nb92fb1475fe8": "2026-12-24T15:56:04Z"
+    "nb92fb1475fe8": "2026-12-24T15:56:04Z",
+    "n508401e525b1": "2026-12-24T21:55:17Z"
   },
   "sync": {
     "status": "ok",
@@ -23981,11 +23978,63 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-24T21:55:17Z",
+      "counts": {
+        "01": 20,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 38,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 7,
+        "23": 28,
+        "24": 4,
+        "25": 7,
+        "26": 28,
+        "27": 22,
+        "28": 17,
+        "29": 10,
+        "30": 3,
+        "31": 3,
+        "32": 19,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 4,
+        "40": 17,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-24T18:56:09.733Z",
+    "checkedAt": "2026-12-24T21:55:18.559Z",
     "source": {
       "snapshotId": "200dc3e9-9286-4ea9-b465-42c9ff06dd7e",
       "capturedAt": 1798063263242
