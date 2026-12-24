@@ -1,8 +1,41 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-23T21:54:55Z",
+  "generatedAt": "2026-12-24T00:56:14Z",
   "articles": [
+    {
+      "key": "nb7a8f727c6c5",
+      "url": "https://note.com/geogeist/n/nb7a8f727c6c5",
+      "title": "山の記録｜本宮山、天馬の翼とともに",
+      "publishedAt": "2026-12-24T07:13:22+09:00",
+      "author": {
+        "handle": "geogeist",
+        "name": "わたくさす｜あるきにすと",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/307242968/profile_dd925015859bfc97a9bbff9d46a2aee0.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/354548953/rectangle_large_type_2_9d02709413489fc1f6fab315e26b7afe.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "あわい",
+        "わたくさす節",
+        "トナカイ",
+        "ナイキ",
+        "ペガサス",
+        "山の信仰",
+        "山の記録",
+        "愛知県",
+        "文学的実験",
+        "本宮山",
+        "砥鹿神社",
+        "記事で塗る日本地図",
+        "鹿"
+      ],
+      "prefectures": [
+        "23"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-24T00:56:14Z",
+      "isMember": false
+    },
     {
       "key": "n2ab7f44da6fc",
       "url": "https://note.com/kaoruhiko01kyoto/n/n2ab7f44da6fc",
@@ -13465,13 +13498,14 @@
     "n6f1d42331fcd": "2026-12-23T09:55:57Z",
     "n2ab7f44da6fc": "2026-12-23T15:52:20Z",
     "n201679452663": "2026-12-23T15:52:20Z",
-    "nc7b73605510e": "2026-12-23T15:52:20Z"
+    "nc7b73605510e": "2026-12-23T15:52:20Z",
+    "nb7a8f727c6c5": "2026-12-24T00:56:14Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 9,
-    "discoveredArticles": 433,
-    "checkedArticles": 433,
+    "discoveredArticles": 434,
+    "checkedArticles": 434,
     "failedArticles": 0
   },
   "history": [
@@ -23562,14 +23596,66 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-24T00:56:14Z",
+      "counts": {
+        "01": 20,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 38,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 7,
+        "23": 28,
+        "24": 4,
+        "25": 7,
+        "26": 28,
+        "27": 21,
+        "28": 17,
+        "29": 10,
+        "30": 3,
+        "31": 3,
+        "32": 18,
+        "33": 13,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 3,
+        "40": 17,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-23T21:54:56.467Z",
+    "checkedAt": "2026-12-24T00:56:15.775Z",
     "source": {
-      "snapshotId": "1a1c28f3-e744-45bb-a65b-accfaf5eca85",
-      "capturedAt": 1797976813804
+      "snapshotId": "200dc3e9-9286-4ea9-b465-42c9ff06dd7e",
+      "capturedAt": 1798063263242
     }
   }
 }
