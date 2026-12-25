@@ -1,8 +1,43 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-25T06:51:40Z",
+  "generatedAt": "2026-12-25T09:54:21Z",
   "articles": [
+    {
+      "key": "n935fe825a9d0",
+      "url": "https://note.com/shitamichitabito/n/n935fe825a9d0",
+      "title": "『お伊勢参り（内宮）』～お札としめ縄、わが家オススメのビーフカレー～",
+      "publishedAt": "2026-12-25T17:30:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/353420237/rectangle_large_type_2_ef9a906264d9278a993d679a7a5de0e0.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "おかげ横丁",
+        "おはらい町",
+        "お伊勢参り",
+        "カップジュビー",
+        "ビーフカレー",
+        "三重県",
+        "伊勢神宮",
+        "伊勢神宮内宮",
+        "初詣",
+        "娘と私と時々旦那",
+        "宇治橋",
+        "年末参拝",
+        "猿田彦神宮",
+        "記事で塗る日本地図",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "24"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-25T09:54:21Z",
+      "isMember": false
+    },
     {
       "key": "nb92fb1475fe8",
       "url": "https://note.com/proper_hyena2422/n/nb92fb1475fe8",
@@ -13517,13 +13552,14 @@
     "nb7a8f727c6c5": "2026-12-24T00:56:14Z",
     "n6bf9545c1dd8": "2026-12-24T12:54:30Z",
     "nb92fb1475fe8": "2026-12-24T15:56:04Z",
-    "n508401e525b1": "2026-12-24T21:55:17Z"
+    "n508401e525b1": "2026-12-24T21:55:17Z",
+    "n935fe825a9d0": "2026-12-25T09:54:21Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 9,
-    "discoveredArticles": 435,
-    "checkedArticles": 435,
+    "discoveredArticles": 436,
+    "checkedArticles": 436,
     "failedArticles": 0
   },
   "history": [
@@ -24186,11 +24222,63 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-25T09:54:21Z",
+      "counts": {
+        "01": 20,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 38,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 7,
+        "23": 28,
+        "24": 5,
+        "25": 7,
+        "26": 28,
+        "27": 22,
+        "28": 17,
+        "29": 10,
+        "30": 3,
+        "31": 3,
+        "32": 19,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 4,
+        "40": 17,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-25T06:51:41.563Z",
+    "checkedAt": "2026-12-25T09:54:21.994Z",
     "source": {
       "snapshotId": "f4fea4e3-f7ea-4bf9-b9a3-df4fbe03e034",
       "capturedAt": 1798149716739
