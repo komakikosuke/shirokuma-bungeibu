@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-25T15:57:25Z",
+  "generatedAt": "2026-12-25T18:56:48Z",
   "articles": [
     {
       "key": "n7596ee628d57",
@@ -1157,37 +1157,6 @@
       "isMember": false
     },
     {
-      "key": "n357051c50587",
-      "url": "https://note.com/furarin_kanko/n/n357051c50587",
-      "title": "札幌1泊2日モデルコース｜初めてでも味噌ラーメンとジンギスカンを外さず、歩ける中心部から回る（2泊3日は小樽へ）",
-      "publishedAt": "2026-12-20T02:39:32+09:00",
-      "author": {
-        "handle": "furarin_kanko",
-        "name": "ふらりん観光",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/351829248/profile_0f0b6b60f3ec2fa0466e87c289885aaf.jpg?fit=bounds&format=jpeg&quality=85&width=330"
-      },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/352378960/rectangle_large_type_2_a763b967419e68fcac47834d38e580a8.png?fit=bounds&quality=85&width=1280",
-      "tags": [
-        "1泊2日",
-        "モデルコース",
-        "北海道",
-        "北海道グルメ",
-        "北海道旅行",
-        "味噌ラーメン",
-        "小樽",
-        "旅行",
-        "札幌",
-        "札幌グルメ",
-        "記事で塗る日本地図"
-      ],
-      "prefectures": [
-        "01"
-      ],
-      "isPaid": true,
-      "firstCollectedAt": "2026-12-21T15:49:41Z",
-      "isMember": false
-    },
-    {
       "key": "n4f456a4e89d5",
       "url": "https://note.com/temari_korokoro/n/n4f456a4e89d5",
       "title": "記事で塗る日本地図③｜漫画",
@@ -2065,7 +2034,7 @@
       "author": {
         "handle": "serene_yarrow436",
         "name": "ポールミセス",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/352187376/profile_d1bc6d3905bf6a10163275e6ad312606.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355705628/profile_4d1c24807a5b8368295dd9baa3286b16.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/350567155/rectangle_large_type_2_4cffb06dd4e7e418fa979983e9767098.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -2367,7 +2336,7 @@
       "author": {
         "handle": "serene_yarrow436",
         "name": "ポールミセス",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/352187376/profile_d1bc6d3905bf6a10163275e6ad312606.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355705628/profile_4d1c24807a5b8368295dd9baa3286b16.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/349910580/rectangle_large_type_2_25b862ef14ff4befdf3965a66c33ceba.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -6487,7 +6456,7 @@
       "author": {
         "handle": "serene_yarrow436",
         "name": "ポールミセス",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/352187376/profile_d1bc6d3905bf6a10163275e6ad312606.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355705628/profile_4d1c24807a5b8368295dd9baa3286b16.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/344675936/rectangle_large_type_2_faccfda62ffb122b8432b89051d2a64e.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -13702,7 +13671,7 @@
   "sync": {
     "status": "ok",
     "scannedPages": 9,
-    "discoveredArticles": 441,
+    "discoveredArticles": 440,
     "checkedArticles": 441,
     "failedArticles": 0
   },
@@ -24522,11 +24491,63 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-25T18:56:48Z",
+      "counts": {
+        "01": 19,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 7,
+        "23": 28,
+        "24": 5,
+        "25": 7,
+        "26": 30,
+        "27": 22,
+        "28": 17,
+        "29": 11,
+        "30": 4,
+        "31": 3,
+        "32": 19,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 4,
+        "40": 18,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-25T15:57:27.092Z",
+    "checkedAt": "2026-12-25T18:56:49.891Z",
     "source": {
       "snapshotId": "f4fea4e3-f7ea-4bf9-b9a3-df4fbe03e034",
       "capturedAt": 1798149716739
