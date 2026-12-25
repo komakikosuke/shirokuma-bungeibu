@@ -1,12 +1,61 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-25T12:52:28Z",
+  "generatedAt": "2026-12-25T15:57:25Z",
   "articles": [
+    {
+      "key": "n7596ee628d57",
+      "url": "https://note.com/kaoruhiko01kyoto/n/n7596ee628d57",
+      "title": "【下鴨便り・1225】 イブもアンティで、",
+      "publishedAt": "2026-12-25T23:59:16+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/355629617/rectangle_large_type_2_b831d970965fcc5cef8f659955734b0d.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "アンティシェンエ",
+        "スーパーコールドムーン",
+        "京都府",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-25T15:57:25Z",
+      "isMember": false
+    },
+    {
+      "key": "na4c92c1f20f2",
+      "url": "https://note.com/proper_hyena2422/n/na4c92c1f20f2",
+      "title": "銀山温泉、午後五時三十分のガス灯と三十個目の雪だるま",
+      "publishedAt": "2026-12-25T21:53:04+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/355610368/rectangle_large_type_2_cd700bbc5b064adbeae329264d36bfa2.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ファンタジー",
+        "山形県",
+        "短編小説",
+        "記事で塗る日本地図",
+        "銀山温泉"
+      ],
+      "prefectures": [
+        "06"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-25T15:57:25Z",
+      "isMember": false
+    },
     {
       "key": "n2a1af0d3152e",
       "url": "https://note.com/lovely_holly6925/n/n2a1af0d3152e",
-      "title": "光の街・博多",
+      "title": "光の街・博多(#記事で塗る日本地図)",
       "publishedAt": "2026-12-25T20:14:50+09:00",
       "author": {
         "handle": "lovely_holly6925",
@@ -4117,6 +4166,8 @@
         "モキュメンタリーホラー",
         "大学",
         "大学生",
+        "怖い話",
+        "怪談",
         "振り返りnote",
         "毎日note",
         "生成AI",
@@ -5560,7 +5611,7 @@
       "author": {
         "handle": "nikonikowahaha7",
         "name": "妻🔰｜主婦になった元教師",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/344306615/profile_d71f2a86e59519424c7af95856ed9ba7.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355653261/profile_d9e1889953462a258c93c217bbd537b3.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/342301683/rectangle_large_type_2_d80a5e33985bbcf77d92f63a733bac2c.jpg?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -13644,13 +13695,15 @@
     "n935fe825a9d0": "2026-12-25T09:54:21Z",
     "n2a1af0d3152e": "2026-12-25T12:52:28Z",
     "n6e5db53627e6": "2026-12-25T12:52:28Z",
-    "n1ee4028c25fb": "2026-12-25T12:52:28Z"
+    "n1ee4028c25fb": "2026-12-25T12:52:28Z",
+    "n7596ee628d57": "2026-12-25T15:57:25Z",
+    "na4c92c1f20f2": "2026-12-25T15:57:25Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 9,
-    "discoveredArticles": 439,
-    "checkedArticles": 439,
+    "discoveredArticles": 441,
+    "checkedArticles": 441,
     "failedArticles": 0
   },
   "history": [
@@ -24417,11 +24470,63 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-25T15:57:25Z",
+      "counts": {
+        "01": 20,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 7,
+        "23": 28,
+        "24": 5,
+        "25": 7,
+        "26": 30,
+        "27": 22,
+        "28": 17,
+        "29": 11,
+        "30": 4,
+        "31": 3,
+        "32": 19,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 4,
+        "40": 18,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-25T12:52:29.531Z",
+    "checkedAt": "2026-12-25T15:57:27.092Z",
     "source": {
       "snapshotId": "f4fea4e3-f7ea-4bf9-b9a3-df4fbe03e034",
       "capturedAt": 1798149716739
