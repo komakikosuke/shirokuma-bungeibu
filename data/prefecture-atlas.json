@@ -1,8 +1,96 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-25T09:54:21Z",
+  "generatedAt": "2026-12-25T12:52:28Z",
   "articles": [
+    {
+      "key": "n2a1af0d3152e",
+      "url": "https://note.com/lovely_holly6925/n/n2a1af0d3152e",
+      "title": "光の街・博多",
+      "publishedAt": "2026-12-25T20:14:50+09:00",
+      "author": {
+        "handle": "lovely_holly6925",
+        "name": "ロッキー",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/338304623/profile_aa0dd2e32f4dc33951df9910007812aa.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/355553974/rectangle_large_type_2_16f5ac63edb5c5b6527667ed05308e2c.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "博多",
+        "博多駅前広場",
+        "福岡県",
+        "記事で塗る日本地図",
+        "風物詩"
+      ],
+      "prefectures": [
+        "40"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-25T12:52:28Z",
+      "isMember": false
+    },
+    {
+      "key": "n6e5db53627e6",
+      "url": "https://note.com/inae_midoriyama/n/n6e5db53627e6",
+      "title": "短編小説｜キタニ・キタスギと語らない選者",
+      "publishedAt": "2026-12-25T20:00:14+09:00",
+      "author": {
+        "handle": "inae_midoriyama",
+        "name": "緑山イナエ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/267244806/profile_5a8cde079e579054d668e9e1e2db4fac.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/355278164/rectangle_large_type_2_9d8531783f09b9025f5c5890c956ad53.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "わたしを離さないで",
+        "カズオ・イシグロ",
+        "クローン",
+        "京都",
+        "京都キタ短編文学賞",
+        "京都府",
+        "北山杉",
+        "台杉",
+        "短編小説",
+        "落選供養",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-25T12:52:28Z",
+      "isMember": false
+    },
+    {
+      "key": "n1ee4028c25fb",
+      "url": "https://note.com/soratuki_japan/n/n1ee4028c25fb",
+      "title": "神武天皇の東征② 熊野で倒れた一行を救った、夢の太刀と八咫烏",
+      "publishedAt": "2026-12-25T20:00:00+09:00",
+      "author": {
+        "handle": "soratuki_japan",
+        "name": "そらつき|Japanese Myths, Yokai & Traditions",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/318811347/profile_e2e526d4840b8b201a955793c9c2933f.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/355167362/rectangle_large_type_2_cca0649cc4fb488f64e91b078c551080.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "八咫烏",
+        "古事記",
+        "和歌山県",
+        "奈良県",
+        "布都御魂",
+        "熊野",
+        "石上神宮",
+        "神武天皇",
+        "神武東征",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "29",
+        "30"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-25T12:52:28Z",
+      "isMember": false
+    },
     {
       "key": "n935fe825a9d0",
       "url": "https://note.com/shitamichitabito/n/n935fe825a9d0",
@@ -13553,13 +13641,16 @@
     "n6bf9545c1dd8": "2026-12-24T12:54:30Z",
     "nb92fb1475fe8": "2026-12-24T15:56:04Z",
     "n508401e525b1": "2026-12-24T21:55:17Z",
-    "n935fe825a9d0": "2026-12-25T09:54:21Z"
+    "n935fe825a9d0": "2026-12-25T09:54:21Z",
+    "n2a1af0d3152e": "2026-12-25T12:52:28Z",
+    "n6e5db53627e6": "2026-12-25T12:52:28Z",
+    "n1ee4028c25fb": "2026-12-25T12:52:28Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 9,
-    "discoveredArticles": 436,
-    "checkedArticles": 436,
+    "discoveredArticles": 439,
+    "checkedArticles": 439,
     "failedArticles": 0
   },
   "history": [
@@ -24274,11 +24365,63 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-25T12:52:28Z",
+      "counts": {
+        "01": 20,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 38,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 7,
+        "23": 28,
+        "24": 5,
+        "25": 7,
+        "26": 29,
+        "27": 22,
+        "28": 17,
+        "29": 11,
+        "30": 4,
+        "31": 3,
+        "32": 19,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 4,
+        "40": 18,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-25T09:54:21.994Z",
+    "checkedAt": "2026-12-25T12:52:29.531Z",
     "source": {
       "snapshotId": "f4fea4e3-f7ea-4bf9-b9a3-df4fbe03e034",
       "capturedAt": 1798149716739
