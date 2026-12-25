@@ -149,6 +149,10 @@
       "name": "はっぱ64",
       "checkedAt": "2026-12-25T11:01:14Z"
     },
+    "charm_fennel4901": {
+      "name": "土下座",
+      "checkedAt": "2026-12-25T20:49:42Z"
+    },
     "chiiisuperwoman": {
       "name": "望久 - nock -",
       "checkedAt": "2026-12-23T20:52:24Z"
@@ -473,6 +477,10 @@
       "name": "三州 連環",
       "checkedAt": "2026-12-24T22:44:16Z"
     },
+    "light_echium245": {
+      "name": "夢鳴き",
+      "checkedAt": "2026-12-25T20:49:42Z"
+    },
     "light_tucan2442": {
       "name": "のある",
       "checkedAt": "2026-12-23T20:52:24Z"
@@ -709,6 +717,10 @@
       "name": "サバチー",
       "checkedAt": "2026-12-24T22:44:16Z"
     },
+    "sachi_shimada": {
+      "name": "にわとこ",
+      "checkedAt": "2026-12-25T20:49:42Z"
+    },
     "sakurasou_novel": {
       "name": "桜草",
       "checkedAt": "2026-12-23T20:52:24Z"
@@ -894,5 +906,5 @@
       "checkedAt": "2026-12-25T11:01:14Z"
     }
   },
-  "updatedAt": "2026-12-25T11:01:14Z"
+  "updatedAt": "2026-12-25T20:49:42Z"
 }
