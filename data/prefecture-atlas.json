@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-25T03:54:24Z",
+  "generatedAt": "2026-12-25T06:51:40Z",
   "articles": [
     {
       "key": "nb92fb1475fe8",
@@ -5531,7 +5531,7 @@
       "author": {
         "handle": "blackcat0803",
         "name": "くろねこ",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/352148782/profile_99609146ee5122fc30c259eec398b79b.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355377257/profile_adccff49281ec56b7d74c2a90a40f6e2.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "",
       "tags": [
@@ -24134,11 +24134,63 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-25T06:51:40Z",
+      "counts": {
+        "01": 20,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 38,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 7,
+        "23": 28,
+        "24": 4,
+        "25": 7,
+        "26": 28,
+        "27": 22,
+        "28": 17,
+        "29": 10,
+        "30": 3,
+        "31": 3,
+        "32": 19,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 4,
+        "40": 17,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-25T03:54:25.429Z",
+    "checkedAt": "2026-12-25T06:51:41.563Z",
     "source": {
       "snapshotId": "f4fea4e3-f7ea-4bf9-b9a3-df4fbe03e034",
       "capturedAt": 1798149716739
