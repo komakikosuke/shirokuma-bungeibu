@@ -1,8 +1,83 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-26T00:54:57Z",
+  "generatedAt": "2026-12-26T03:54:16Z",
   "articles": [
+    {
+      "key": "nd195094c8e90",
+      "url": "https://note.com/nice_nerine137/n/nd195094c8e90",
+      "title": "桜のトンネルと、雲南市の寄り道スポット│記事で塗る日本地図・島根県・雲南市",
+      "publishedAt": "2026-12-26T12:00:00+09:00",
+      "author": {
+        "handle": "nice_nerine137",
+        "name": "とむとむ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/226840863/profile_ae458c58f9440f7fa91465b8a1e02f56.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/346558953/rectangle_large_type_2_aa80d94e18e1c8441b6c2f0d0c96e745.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "とむとむの内省日記",
+        "島根県",
+        "巨大迷路",
+        "桜まつり",
+        "滝",
+        "記事で塗る日本地図",
+        "雲南市"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-26T03:54:16Z",
+      "isMember": false
+    },
+    {
+      "key": "n1284d855211b",
+      "url": "https://note.com/shitamichitabito/n/n1284d855211b",
+      "title": "『伊賀上野』～築城の名手・藤堂高虎と忍者の里～りこみこの歴史探訪～娘と私と時々旦那～",
+      "publishedAt": "2026-12-26T11:30:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/352113797/rectangle_large_type_2_76a31d4eb5a80b0706f58e0a0d45d765.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ねこ忍者もなか",
+        "りこみこ",
+        "三重県",
+        "伊賀上野",
+        "伊賀上野城",
+        "伊賀土産",
+        "伊賀市",
+        "伊賀忍者",
+        "伊賀者",
+        "城下町",
+        "城巡り",
+        "天正伊賀の乱",
+        "娘と私と時々旦那",
+        "徳川家康",
+        "忍者",
+        "忍者市駅",
+        "戦国時代",
+        "日本の城",
+        "松尾芭蕉",
+        "歴史探訪",
+        "母娘旅",
+        "浅井長政",
+        "白鳳城",
+        "神社",
+        "菅原神社",
+        "藤堂高虎",
+        "記事で塗る日本地図",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "24"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-26T03:54:16Z",
+      "isMember": false
+    },
     {
       "key": "nbba4fdc8cb17",
       "url": "https://note.com/shiny_tucan5771/n/nbba4fdc8cb17",
@@ -12384,7 +12459,7 @@
       "author": {
         "handle": "tasty_zebra496",
         "name": "旅行と読書が好きな旅読家 神京聖司",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/349660360/profile_71b87ec38962caebcfcf183b8caa73a9.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355894694/profile_3b6f146f2db061b866cde3e67b37d165.jpg?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/308911201/rectangle_large_type_2_2a63cc4a35c190e91c22e5b6d40ca365.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -13699,13 +13774,15 @@
     "n1ee4028c25fb": "2026-12-25T12:52:28Z",
     "n7596ee628d57": "2026-12-25T15:57:25Z",
     "na4c92c1f20f2": "2026-12-25T15:57:25Z",
-    "nbba4fdc8cb17": "2026-12-25T21:57:02Z"
+    "nbba4fdc8cb17": "2026-12-25T21:57:02Z",
+    "nd195094c8e90": "2026-12-26T03:54:16Z",
+    "n1284d855211b": "2026-12-26T03:54:16Z"
   },
   "sync": {
     "status": "ok",
-    "scannedPages": 9,
-    "discoveredArticles": 441,
-    "checkedArticles": 441,
+    "scannedPages": 10,
+    "discoveredArticles": 443,
+    "checkedArticles": 443,
     "failedArticles": 0
   },
   "history": [
@@ -24680,11 +24757,63 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-26T03:54:16Z",
+      "counts": {
+        "01": 19,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 8,
+        "23": 28,
+        "24": 6,
+        "25": 7,
+        "26": 30,
+        "27": 22,
+        "28": 17,
+        "29": 11,
+        "30": 4,
+        "31": 3,
+        "32": 20,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 4,
+        "40": 18,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-26T00:54:59.205Z",
+    "checkedAt": "2026-12-26T03:54:17.958Z",
     "source": {
       "snapshotId": "c189f906-86f3-4703-a3aa-cea6e4cc4666",
       "capturedAt": 1798236169221
