@@ -1,8 +1,33 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-26T12:55:52Z",
+  "generatedAt": "2026-12-26T16:01:05Z",
   "articles": [
+    {
+      "key": "nf7918538710c",
+      "url": "https://note.com/proper_hyena2422/n/nf7918538710c",
+      "title": "大津、午後四時三十一分の湖風と三十一個のミカン",
+      "publishedAt": "2026-12-26T21:56:37+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/356188803/rectangle_large_type_2_528a6970e0dcd146da00d7ce4711fed7.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "滋賀県",
+        "琵琶湖",
+        "短編小説",
+        "記事で塗る日本地図",
+        "青春"
+      ],
+      "prefectures": [
+        "25"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-26T16:01:05Z",
+      "isMember": false
+    },
     {
       "key": "nd195094c8e90",
       "url": "https://note.com/nice_nerine137/n/nd195094c8e90",
@@ -13776,13 +13801,14 @@
     "na4c92c1f20f2": "2026-12-25T15:57:25Z",
     "nbba4fdc8cb17": "2026-12-25T21:57:02Z",
     "nd195094c8e90": "2026-12-26T03:54:16Z",
-    "n1284d855211b": "2026-12-26T03:54:16Z"
+    "n1284d855211b": "2026-12-26T03:54:16Z",
+    "nf7918538710c": "2026-12-26T16:01:05Z"
   },
   "sync": {
     "status": "ok",
-    "scannedPages": 9,
-    "discoveredArticles": 443,
-    "checkedArticles": 443,
+    "scannedPages": 10,
+    "discoveredArticles": 444,
+    "checkedArticles": 444,
     "failedArticles": 0
   },
   "history": [
@@ -24965,11 +24991,63 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-26T16:01:05Z",
+      "counts": {
+        "01": 19,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 8,
+        "23": 28,
+        "24": 6,
+        "25": 8,
+        "26": 30,
+        "27": 22,
+        "28": 17,
+        "29": 11,
+        "30": 4,
+        "31": 3,
+        "32": 20,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 4,
+        "40": 18,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-26T12:55:53.513Z",
+    "checkedAt": "2026-12-26T16:01:06.478Z",
     "source": {
       "snapshotId": "c189f906-86f3-4703-a3aa-cea6e4cc4666",
       "capturedAt": 1798236169221
