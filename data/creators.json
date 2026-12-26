@@ -123,7 +123,7 @@
     },
     "bitplayer": {
       "name": "bitplayer",
-      "checkedAt": "2026-12-23T01:41:58Z"
+      "checkedAt": "2026-12-26T10:33:25Z"
     },
     "bright_eel4402": {
       "name": "なつき",
@@ -331,7 +331,7 @@
     },
     "hokora_hokora11": {
       "name": "雲宿ほこら",
-      "checkedAt": "2026-12-23T01:41:58Z"
+      "checkedAt": "2026-12-26T10:33:25Z"
     },
     "hon_to_toshokan": {
       "name": "本棚の館長",
@@ -362,8 +362,8 @@
       "checkedAt": "2026-12-24T22:44:16Z"
     },
     "ishikororobo": {
-      "name": "印度亜派(赦された？)",
-      "checkedAt": "2026-12-23T01:41:58Z"
+      "name": "印度亜派（Credens_justitiam）",
+      "checkedAt": "2026-12-26T10:33:25Z"
     },
     "ito_tsumug": {
       "name": "いと",
@@ -543,7 +543,7 @@
     },
     "maya_seikanza": {
       "name": "サキ丸",
-      "checkedAt": "2026-12-23T01:41:58Z"
+      "checkedAt": "2026-12-26T10:33:25Z"
     },
     "mei_0520": {
       "name": "さつき（冬バージョン）",
@@ -657,6 +657,10 @@
       "name": "二毛猫",
       "checkedAt": "2026-12-24T22:44:16Z"
     },
+    "nozomi_creations": {
+      "name": "野澄",
+      "checkedAt": "2026-12-26T10:33:25Z"
+    },
     "oki_13": {
       "name": "麦ちひろ",
       "checkedAt": "2026-12-23T20:52:24Z"
@@ -691,7 +695,7 @@
     },
     "rainyday60": {
       "name": "くろねこ",
-      "checkedAt": "2026-12-23T01:41:58Z"
+      "checkedAt": "2026-12-26T10:33:25Z"
     },
     "rapid_bear6183": {
       "name": "ミツコ",
@@ -819,11 +823,11 @@
     },
     "tonari0606": {
       "name": "遠鳴",
-      "checkedAt": "2026-12-23T01:41:58Z"
+      "checkedAt": "2026-12-26T10:33:25Z"
     },
     "totokuro_45": {
       "name": "ととくろ",
-      "checkedAt": "2026-12-23T01:41:58Z"
+      "checkedAt": "2026-12-26T10:33:25Z"
     },
     "tsuru8key": {
       "name": "つる　｜　音楽家",
@@ -831,7 +835,7 @@
     },
     "tubaki2022": {
       "name": "桜庭リュウ",
-      "checkedAt": "2026-12-23T01:41:58Z"
+      "checkedAt": "2026-12-26T10:33:25Z"
     },
     "tuskioka_mikiko": {
       "name": "つきのおか みきこ",
@@ -906,5 +910,5 @@
       "checkedAt": "2026-12-25T11:01:14Z"
     }
   },
-  "updatedAt": "2026-12-26T01:41:27Z"
+  "updatedAt": "2026-12-26T10:33:25Z"
 }
