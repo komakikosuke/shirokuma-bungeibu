@@ -125,6 +125,10 @@
       "name": "bitplayer",
       "checkedAt": "2026-12-26T10:33:25Z"
     },
+    "black_mezame": {
+      "name": "モルアゥナ♥ブラック目醒ラボ",
+      "checkedAt": "2026-12-27T19:58:20Z"
+    },
     "bright_eel4402": {
       "name": "なつき",
       "checkedAt": "2026-12-24T22:44:16Z"
@@ -769,6 +773,10 @@
       "name": "白鉛筆",
       "checkedAt": "2026-12-27T01:00:15Z"
     },
+    "shizukubunko": {
+      "name": "しずく文庫",
+      "checkedAt": "2026-12-27T19:58:20Z"
+    },
     "sisaku_neko": {
       "name": "猫っぽい何か。",
       "checkedAt": "2026-12-24T22:44:16Z"
@@ -918,5 +926,5 @@
       "checkedAt": "2026-12-25T11:01:14Z"
     }
   },
-  "updatedAt": "2026-12-27T10:40:40Z"
+  "updatedAt": "2026-12-27T19:58:20Z"
 }
