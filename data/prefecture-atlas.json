@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-27T06:56:01Z",
+  "generatedAt": "2026-12-27T09:51:42Z",
   "articles": [
     {
       "key": "nf7918538710c",
@@ -1222,38 +1222,6 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-20T00:51:35Z",
-      "isMember": false
-    },
-    {
-      "key": "ncd1a39c2da80",
-      "url": "https://note.com/furarin_kanko/n/ncd1a39c2da80",
-      "title": "名古屋1泊2日モデルコース｜初めてでも名古屋めし全部食べる順番、大須・名古屋城・熱田神宮（2泊3日はジブリパークへ）",
-      "publishedAt": "2026-12-20T06:50:48+09:00",
-      "author": {
-        "handle": "furarin_kanko",
-        "name": "ふらりん観光",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/351829248/profile_0f0b6b60f3ec2fa0466e87c289885aaf.jpg?fit=bounds&format=jpeg&quality=85&width=330"
-      },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/352409156/rectangle_large_type_2_7b61b7831d5a9cbba8fa04e5505a4582.png?fit=bounds&quality=85&width=1280",
-      "tags": [
-        "1泊2日",
-        "ひつまぶし",
-        "ジブリパーク",
-        "モデルコース",
-        "名古屋めし",
-        "名古屋グルメ",
-        "名古屋旅行",
-        "大須",
-        "愛知県",
-        "旅行プラン",
-        "熱田神宮",
-        "記事で塗る日本地図"
-      ],
-      "prefectures": [
-        "23"
-      ],
-      "isPaid": true,
-      "firstCollectedAt": "2026-12-21T15:49:41Z",
       "isMember": false
     },
     {
@@ -13775,7 +13743,7 @@
   "sync": {
     "status": "ok",
     "scannedPages": 9,
-    "discoveredArticles": 443,
+    "discoveredArticles": 442,
     "checkedArticles": 443,
     "failedArticles": 0
   },
@@ -25271,11 +25239,63 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-27T09:51:42Z",
+      "counts": {
+        "01": 19,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 8,
+        "23": 27,
+        "24": 6,
+        "25": 8,
+        "26": 30,
+        "27": 22,
+        "28": 17,
+        "29": 11,
+        "30": 4,
+        "31": 3,
+        "32": 20,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 4,
+        "40": 18,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-27T06:56:02.718Z",
+    "checkedAt": "2026-12-27T09:51:43.549Z",
     "source": {
       "snapshotId": "ff8a460e-9244-4f7a-81f5-4223d945a20b",
       "capturedAt": 1798322623347
