@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-27T15:56:35Z",
+  "generatedAt": "2026-12-27T18:54:30Z",
   "articles": [
     {
       "key": "n349cbcb14adc",
@@ -51,6 +51,202 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-27T15:56:35Z",
+      "isMember": false
+    },
+    {
+      "key": "nb5069fb24c1e",
+      "url": "https://note.com/elmo_seto1999/n/nb5069fb24c1e",
+      "title": "『軽バンのベッドで呼吸する』【第6話】",
+      "publishedAt": "2026-12-27T11:05:20+09:00",
+      "author": {
+        "handle": "elmo_seto1999",
+        "name": "瀬戸エルモ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355789134/profile_1cc33ecd2f6ef5ad27354c5dae658353.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/356445549/rectangle_large_type_2_78258ec2e23b41aa3f45cb2f5746f720.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ADHD",
+        "ローカリズム",
+        "北海道",
+        "合理的配慮",
+        "地域資源",
+        "大人の発達障害",
+        "生きづらさ",
+        "私小説",
+        "記事で塗る日本地図",
+        "車中泊",
+        "軽バンのベッドで呼吸する"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-27T18:54:30Z",
+      "isMember": false
+    },
+    {
+      "key": "n37c8a55fa29d",
+      "url": "https://note.com/elmo_seto1999/n/n37c8a55fa29d",
+      "title": "『軽バンのベッドで呼吸する』【第5話】",
+      "publishedAt": "2026-12-27T10:52:18+09:00",
+      "author": {
+        "handle": "elmo_seto1999",
+        "name": "瀬戸エルモ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355789134/profile_1cc33ecd2f6ef5ad27354c5dae658353.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/356437493/rectangle_large_type_2_eec69eb41aaa38c6e43780f9bf338b60.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ADHD",
+        "ありのまま",
+        "サーフィン",
+        "スローライフ",
+        "セイコーマート",
+        "北海道",
+        "大人の発達障害",
+        "生きづらさ",
+        "私小説",
+        "記事で塗る日本地図",
+        "車中泊",
+        "軽バンのベッドで呼吸する"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-27T18:54:30Z",
+      "isMember": false
+    },
+    {
+      "key": "nfa35baa774e9",
+      "url": "https://note.com/elmo_seto1999/n/nfa35baa774e9",
+      "title": "『軽バンのベッドで呼吸する』【第4話】",
+      "publishedAt": "2026-12-27T01:02:31+09:00",
+      "author": {
+        "handle": "elmo_seto1999",
+        "name": "瀬戸エルモ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355789134/profile_1cc33ecd2f6ef5ad27354c5dae658353.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/356271140/rectangle_large_type_2_76939c1cf6c69b204b5d087ba581b57f.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "2e",
+        "ADHD",
+        "WAIS",
+        "北海道",
+        "大人の発達障害",
+        "感覚過敏",
+        "生きづらさ",
+        "発達凸凹",
+        "私小説",
+        "記事で塗る日本地図",
+        "車中泊",
+        "軽バンのベッドで呼吸する",
+        "過集中"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-27T18:54:30Z",
+      "isMember": false
+    },
+    {
+      "key": "ne5b34b079832",
+      "url": "https://note.com/elmo_seto1999/n/ne5b34b079832",
+      "title": "『軽バンのベッドで呼吸する』【第3話】",
+      "publishedAt": "2026-12-26T23:06:39+09:00",
+      "author": {
+        "handle": "elmo_seto1999",
+        "name": "瀬戸エルモ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355789134/profile_1cc33ecd2f6ef5ad27354c5dae658353.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/355964300/rectangle_large_type_2_da0dd4a143847b01564f7c07f3a99b97.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ADHD",
+        "サーフィン移住",
+        "ファーストペンギン",
+        "北海道",
+        "地方移住",
+        "大人の発達障害",
+        "生きづらさ",
+        "発達凸凹",
+        "私小説",
+        "移住",
+        "記事で塗る日本地図",
+        "車中泊",
+        "軽バン",
+        "軽バンのベッドで呼吸する",
+        "高知県"
+      ],
+      "prefectures": [
+        "01",
+        "39"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-27T18:54:30Z",
+      "isMember": false
+    },
+    {
+      "key": "n9e67ce3e802c",
+      "url": "https://note.com/elmo_seto1999/n/n9e67ce3e802c",
+      "title": "『軽バンのベッドで呼吸する』【第2話】",
+      "publishedAt": "2026-12-26T22:38:50+09:00",
+      "author": {
+        "handle": "elmo_seto1999",
+        "name": "瀬戸エルモ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355789134/profile_1cc33ecd2f6ef5ad27354c5dae658353.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/355957343/rectangle_large_type_2_71ee462239177d708e5df1d36cc7c9e6.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ADHD",
+        "ふつう",
+        "グリーフケア",
+        "北海道",
+        "大人の発達障害",
+        "擬態",
+        "生きづらさ",
+        "私小説",
+        "記事で塗る日本地図",
+        "車中泊",
+        "軽バンのベッドで呼吸する"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-27T18:54:30Z",
+      "isMember": false
+    },
+    {
+      "key": "n6e8dd4364c4e",
+      "url": "https://note.com/elmo_seto1999/n/n6e8dd4364c4e",
+      "title": "『軽バンのベッドで呼吸する』【第1話】",
+      "publishedAt": "2026-12-26T22:21:21+09:00",
+      "author": {
+        "handle": "elmo_seto1999",
+        "name": "瀬戸エルモ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355789134/profile_1cc33ecd2f6ef5ad27354c5dae658353.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/355952471/rectangle_large_type_2_16f7555578a1134fe309ee31cf705580.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ADHD",
+        "グレーゾーン",
+        "サーフィン",
+        "北海道",
+        "大人の発達障害",
+        "生きづらさ",
+        "発達凸凹",
+        "私小説",
+        "記事で塗る日本地図",
+        "車中泊",
+        "軽バンのベッドで呼吸する",
+        "適応障害",
+        "高学歴発達障害"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-27T18:54:30Z",
       "isMember": false
     },
     {
@@ -13790,13 +13986,19 @@
     "n1284d855211b": "2026-12-26T03:54:16Z",
     "nf7918538710c": "2026-12-26T16:01:05Z",
     "n349cbcb14adc": "2026-12-27T15:56:35Z",
-    "n97cc5cd889ec": "2026-12-27T15:56:35Z"
+    "n97cc5cd889ec": "2026-12-27T15:56:35Z",
+    "nb5069fb24c1e": "2026-12-27T18:54:30Z",
+    "n37c8a55fa29d": "2026-12-27T18:54:30Z",
+    "nfa35baa774e9": "2026-12-27T18:54:30Z",
+    "ne5b34b079832": "2026-12-27T18:54:30Z",
+    "n9e67ce3e802c": "2026-12-27T18:54:30Z",
+    "n6e8dd4364c4e": "2026-12-27T18:54:30Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 444,
-    "checkedArticles": 444,
+    "discoveredArticles": 450,
+    "checkedArticles": 450,
     "failedArticles": 0
   },
   "history": [
@@ -25447,11 +25649,63 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-27T18:54:30Z",
+      "counts": {
+        "01": 25,
+        "02": 5,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 8,
+        "23": 27,
+        "24": 7,
+        "25": 8,
+        "26": 31,
+        "27": 22,
+        "28": 17,
+        "29": 11,
+        "30": 4,
+        "31": 3,
+        "32": 20,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 5,
+        "40": 18,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-27T15:56:36.160Z",
+    "checkedAt": "2026-12-27T18:54:31.370Z",
     "source": {
       "snapshotId": "ff8a460e-9244-4f7a-81f5-4223d945a20b",
       "capturedAt": 1798322623347
