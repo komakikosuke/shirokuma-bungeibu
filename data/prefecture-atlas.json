@@ -1,8 +1,46 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-28T06:55:08Z",
+  "generatedAt": "2026-12-28T09:49:23Z",
   "articles": [
+    {
+      "key": "nc7540d2f8904",
+      "url": "https://note.com/shitamichitabito/n/nc7540d2f8904",
+      "title": "築城450年！幻の安土城と織田信長の目指した天下　～娘と私と時々旦那～",
+      "publishedAt": "2026-12-28T17:30:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/356355011/rectangle_large_type_2_f7debfdc6dfa5550a5d3ad082787f728.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "りことみこ",
+        "信長の館",
+        "城巡り",
+        "天下布武",
+        "天下静謐",
+        "安土城",
+        "安土城築城450年",
+        "安土城考古博物館",
+        "安土城跡",
+        "戦国時代",
+        "日本の城",
+        "歴史探訪",
+        "滋賀県",
+        "織田信長",
+        "親子旅",
+        "記事で塗る日本地図",
+        "近江八幡市",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "25"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-28T09:49:23Z",
+      "isMember": false
+    },
     {
       "key": "n56b42f13a27d",
       "url": "https://note.com/3103sintan/n/n56b42f13a27d",
@@ -1209,38 +1247,6 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-21T09:55:42Z",
-      "isMember": false
-    },
-    {
-      "key": "n7cce33eb47ce",
-      "url": "https://note.com/furarin_kanko/n/n7cce33eb47ce",
-      "title": "神戸・有馬1泊2日モデルコース｜初めてでも北野異人館・南京町・有馬温泉を山側と海側に分けて回る（2泊3日は有馬泊と灘五郷へ）",
-      "publishedAt": "2026-12-21T10:22:24+09:00",
-      "author": {
-        "handle": "furarin_kanko",
-        "name": "ふらりん観光",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/351829248/profile_0f0b6b60f3ec2fa0466e87c289885aaf.jpg?fit=bounds&format=jpeg&quality=85&width=330"
-      },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/353065808/rectangle_large_type_2_2d67a99b07dfb7f42d2c4df771ef045c.png?fit=bounds&quality=85&width=1280",
-      "tags": [
-        "1泊2日",
-        "2泊3日",
-        "モデルコース",
-        "兵庫県",
-        "北野異人館",
-        "南京町",
-        "旅行プラン",
-        "有馬温泉",
-        "温泉旅行",
-        "神戸旅行",
-        "神戸観光",
-        "記事で塗る日本地図"
-      ],
-      "prefectures": [
-        "28"
-      ],
-      "isPaid": true,
-      "firstCollectedAt": "2026-12-21T15:49:41Z",
       "isMember": false
     },
     {
@@ -14018,13 +14024,14 @@
     "ne5b34b079832": "2026-12-27T18:54:30Z",
     "n9e67ce3e802c": "2026-12-27T18:54:30Z",
     "n6e8dd4364c4e": "2026-12-27T18:54:30Z",
-    "n56b42f13a27d": "2026-12-28T00:56:41Z"
+    "n56b42f13a27d": "2026-12-28T00:56:41Z",
+    "nc7540d2f8904": "2026-12-28T09:49:23Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
     "discoveredArticles": 451,
-    "checkedArticles": 451,
+    "checkedArticles": 452,
     "failedArticles": 0
   },
   "history": [
@@ -25935,11 +25942,63 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-28T09:49:23Z",
+      "counts": {
+        "01": 25,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 8,
+        "23": 27,
+        "24": 7,
+        "25": 9,
+        "26": 31,
+        "27": 22,
+        "28": 16,
+        "29": 11,
+        "30": 4,
+        "31": 3,
+        "32": 20,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 5,
+        "40": 18,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-28T06:55:09.949Z",
+    "checkedAt": "2026-12-28T09:49:24.880Z",
     "source": {
       "snapshotId": "3f3117c3-594e-49ee-b8e4-2bee9a06a910",
       "capturedAt": 1798409182228
