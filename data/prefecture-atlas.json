@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-28T15:54:35Z",
+  "generatedAt": "2026-12-28T18:54:48Z",
   "articles": [
     {
       "key": "n28575503f116",
@@ -41,13 +41,14 @@
       "imageUrl": "https://assets.st-note.com/production/uploads/images/357247900/rectangle_large_type_2_ff065f6a75f21aa227cebbcbd0011c8e.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
         "ADHD",
+        "キャンピングカー",
         "ピアサポート",
-        "ロードノベル",
         "北海道",
         "大人のADHD",
         "大人の発達障害",
         "生きづらさ",
         "私小説",
+        "網走",
         "記事で塗る日本地図",
         "車中泊",
         "軽バンのベッドで呼吸する"
@@ -1444,38 +1445,6 @@
       "isPaid": false,
       "firstCollectedAt": "2026-12-21T00:51:33Z",
       "isMember": true
-    },
-    {
-      "key": "n65bd680d6792",
-      "url": "https://note.com/furarin_kanko/n/n65bd680d6792",
-      "title": "金沢1泊2日モデルコース｜初めてでも兼六園・近江町市場・ひがし茶屋街を市場、庭園、町並みの順に回る（2泊3日は美術館と町並みを分ける）",
-      "publishedAt": "2026-12-21T06:29:31+09:00",
-      "author": {
-        "handle": "furarin_kanko",
-        "name": "ふらりん観光",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/351829248/profile_0f0b6b60f3ec2fa0466e87c289885aaf.jpg?fit=bounds&format=jpeg&quality=85&width=330"
-      },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/352993890/rectangle_large_type_2_82af89000cece20508941d773042c428.png?fit=bounds&quality=85&width=1280",
-      "tags": [
-        "1泊2日",
-        "2泊3日",
-        "ひがし茶屋街",
-        "モデルコース",
-        "兼六園",
-        "旅行プラン",
-        "石川県",
-        "記事で塗る日本地図",
-        "近江町市場",
-        "金沢21世紀美術館",
-        "金沢旅行",
-        "金沢観光"
-      ],
-      "prefectures": [
-        "17"
-      ],
-      "isPaid": true,
-      "firstCollectedAt": "2026-12-21T15:49:41Z",
-      "isMember": false
     },
     {
       "key": "n743a1fe464cd",
@@ -14201,7 +14170,7 @@
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 457,
+    "discoveredArticles": 456,
     "checkedArticles": 457,
     "failedArticles": 0
   },
@@ -26269,11 +26238,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-28T18:54:48Z",
+      "counts": {
+        "01": 26,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 8,
+        "23": 27,
+        "24": 7,
+        "25": 9,
+        "26": 31,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 20,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 5,
+        "40": 19,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 6,
+        "45": 5,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-28T15:54:37.149Z",
+    "checkedAt": "2026-12-28T18:54:49.718Z",
     "source": {
       "snapshotId": "3f3117c3-594e-49ee-b8e4-2bee9a06a910",
       "capturedAt": 1798409182228
