@@ -1,8 +1,33 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-27T21:54:49Z",
+  "generatedAt": "2026-12-28T00:56:41Z",
   "articles": [
+    {
+      "key": "n56b42f13a27d",
+      "url": "https://note.com/3103sintan/n/n56b42f13a27d",
+      "title": "青森県・弘前。冬の弘前公園と、batonのホットケーキ",
+      "publishedAt": "2026-12-28T07:55:38+09:00",
+      "author": {
+        "handle": "3103sintan",
+        "name": "くま（冬眠中）",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/64901012/profile_bf11016a2a1226aba64b20c22b25d87b.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/356950257/rectangle_large_type_2_5fc559cd326512fe89a1ef5b8377f454.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "冬の散歩",
+        "弘前",
+        "弘前公園",
+        "記事で塗る日本地図",
+        "青森県"
+      ],
+      "prefectures": [
+        "02"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-28T00:56:41Z",
+      "isMember": false
+    },
     {
       "key": "n349cbcb14adc",
       "url": "https://note.com/kaoruhiko01kyoto/n/n349cbcb14adc",
@@ -13992,13 +14017,14 @@
     "nfa35baa774e9": "2026-12-27T18:54:30Z",
     "ne5b34b079832": "2026-12-27T18:54:30Z",
     "n9e67ce3e802c": "2026-12-27T18:54:30Z",
-    "n6e8dd4364c4e": "2026-12-27T18:54:30Z"
+    "n6e8dd4364c4e": "2026-12-27T18:54:30Z",
+    "n56b42f13a27d": "2026-12-28T00:56:41Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 450,
-    "checkedArticles": 450,
+    "discoveredArticles": 451,
+    "checkedArticles": 451,
     "failedArticles": 0
   },
   "history": [
@@ -25753,14 +25779,66 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-28T00:56:41Z",
+      "counts": {
+        "01": 25,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 8,
+        "23": 27,
+        "24": 7,
+        "25": 8,
+        "26": 31,
+        "27": 22,
+        "28": 17,
+        "29": 11,
+        "30": 4,
+        "31": 3,
+        "32": 20,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 5,
+        "40": 18,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 5,
+        "45": 4,
+        "46": 8,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-27T21:54:50.899Z",
+    "checkedAt": "2026-12-28T00:56:42.699Z",
     "source": {
-      "snapshotId": "ff8a460e-9244-4f7a-81f5-4223d945a20b",
-      "capturedAt": 1798322623347
+      "snapshotId": "3f3117c3-594e-49ee-b8e4-2bee9a06a910",
+      "capturedAt": 1798409182228
     }
   }
 }
