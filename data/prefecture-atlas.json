@@ -1,8 +1,151 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-28T09:49:23Z",
+  "generatedAt": "2026-12-28T12:57:51Z",
   "articles": [
+    {
+      "key": "n889ed7864b6c",
+      "url": "https://note.com/elmo_seto1999/n/n889ed7864b6c",
+      "title": "『軽バンのベッドで呼吸する』【第10話】",
+      "publishedAt": "2026-12-28T20:25:27+09:00",
+      "author": {
+        "handle": "elmo_seto1999",
+        "name": "瀬戸エルモ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355789134/profile_1cc33ecd2f6ef5ad27354c5dae658353.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/357247900/rectangle_large_type_2_ff065f6a75f21aa227cebbcbd0011c8e.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ADHD",
+        "ピアサポート",
+        "北海道",
+        "大人のADHD",
+        "大人の発達障害",
+        "生きづらさ",
+        "私小説",
+        "記事で塗る日本地図",
+        "軽バンのベッドで呼吸する"
+      ],
+      "prefectures": [
+        "01"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-28T12:57:51Z",
+      "isMember": false
+    },
+    {
+      "key": "n0ba47c30cb7e",
+      "url": "https://note.com/nokori49/n/n0ba47c30cb7e",
+      "title": "欄間の舞踏会",
+      "publishedAt": "2026-12-28T20:03:52+09:00",
+      "author": {
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/355295868/rectangle_large_type_2_969cac12d0e23e05b97514f909b75de0.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "二毛猫",
+        "伝統工芸",
+        "富山",
+        "富山県",
+        "幻想小説",
+        "木彫刻",
+        "欄間",
+        "短編小説",
+        "童話",
+        "舞踏会",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "16"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-28T12:57:51Z",
+      "isMember": false
+    },
+    {
+      "key": "n5ba509197698",
+      "url": "https://note.com/soratuki55/n/n5ba509197698",
+      "title": "学び直しを始めたら、毎年訪ねる身近な場所が神話とつながった",
+      "publishedAt": "2026-12-28T20:00:06+09:00",
+      "author": {
+        "handle": "soratuki55",
+        "name": "そらつき",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/313615506/profile_7ef9c9978ec9b31494a0d32549475686.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/357274425/rectangle_large_type_2_43f2a251fe1d7c45614491cc4d676c80.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "今年の振り返り",
+        "学び直し",
+        "宮崎県",
+        "神話",
+        "福岡県",
+        "記事で塗る日本地図",
+        "鹿児島県"
+      ],
+      "prefectures": [
+        "40",
+        "45",
+        "46"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-28T12:57:51Z",
+      "isMember": false
+    },
+    {
+      "key": "n942cb3138edd",
+      "url": "https://note.com/soratuki_japan/n/n942cb3138edd",
+      "title": "神武天皇の東征③ 歌を合図に大和を平定し、橿原宮で天下を治めた",
+      "publishedAt": "2026-12-28T20:00:00+09:00",
+      "author": {
+        "handle": "soratuki_japan",
+        "name": "そらつき|Japanese Myths, Yokai & Traditions",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/318811347/profile_e2e526d4840b8b201a955793c9c2933f.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/357270378/rectangle_large_type_2_ae40ae2c5322dda24a26da28e50ece95.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "久米歌",
+        "古事記",
+        "大和",
+        "奈良県",
+        "日本書紀",
+        "橿原宮",
+        "橿原神宮",
+        "神武天皇",
+        "神武東征",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "29"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-28T12:57:51Z",
+      "isMember": false
+    },
+    {
+      "key": "ne436158f5908",
+      "url": "https://note.com/pikopiko_2026/n/ne436158f5908",
+      "title": "５県のポスターと黄色いアヒル#記事で塗る日本地図#PIKOPIKOPython小説",
+      "publishedAt": "2026-12-28T18:51:05+09:00",
+      "author": {
+        "handle": "pikopiko_2026",
+        "name": "PikoPikoぴこぴこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/333715792/profile_f7d41c9a70e2c17173f4a709405f0b97.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/357262414/rectangle_large_type_2_b44f34e4cb305401f7631c7e2143c13e.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "PIKOPIKOPython小説",
+        "シロクマ文芸部",
+        "大分県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "44"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-28T12:57:51Z",
+      "isMember": false
+    },
     {
       "key": "nc7540d2f8904",
       "url": "https://note.com/shitamichitabito/n/nc7540d2f8904",
@@ -133,11 +276,11 @@
         "北海道",
         "合理的配慮",
         "地域資源",
+        "大人のADHD",
         "大人の発達障害",
         "生きづらさ",
         "私小説",
         "記事で塗る日本地図",
-        "車中泊",
         "軽バンのベッドで呼吸する"
       ],
       "prefectures": [
@@ -161,15 +304,13 @@
       "tags": [
         "ADHD",
         "ありのまま",
-        "サーフィン",
-        "スローライフ",
         "セイコーマート",
         "北海道",
+        "大人のADHD",
         "大人の発達障害",
         "生きづらさ",
         "私小説",
         "記事で塗る日本地図",
-        "車中泊",
         "軽バンのベッドで呼吸する"
       ],
       "prefectures": [
@@ -195,13 +336,13 @@
         "ADHD",
         "WAIS",
         "北海道",
+        "大人のADHD",
         "大人の発達障害",
         "感覚過敏",
         "生きづらさ",
         "発達凸凹",
         "私小説",
         "記事で塗る日本地図",
-        "車中泊",
         "軽バンのベッドで呼吸する",
         "過集中"
       ],
@@ -229,14 +370,13 @@
         "ファーストペンギン",
         "北海道",
         "地方移住",
+        "大人のADHD",
         "大人の発達障害",
         "生きづらさ",
         "発達凸凹",
         "私小説",
         "移住",
         "記事で塗る日本地図",
-        "車中泊",
-        "軽バン",
         "軽バンのベッドで呼吸する",
         "高知県"
       ],
@@ -261,15 +401,14 @@
       "imageUrl": "https://assets.st-note.com/production/uploads/images/355957343/rectangle_large_type_2_71ee462239177d708e5df1d36cc7c9e6.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
         "ADHD",
-        "ふつう",
         "グリーフケア",
         "北海道",
+        "大人のADHD",
         "大人の発達障害",
         "擬態",
         "生きづらさ",
         "私小説",
         "記事で塗る日本地図",
-        "車中泊",
         "軽バンのベッドで呼吸する"
       ],
       "prefectures": [
@@ -295,12 +434,12 @@
         "グレーゾーン",
         "サーフィン",
         "北海道",
+        "大人のADHD",
         "大人の発達障害",
         "生きづらさ",
         "発達凸凹",
         "私小説",
         "記事で塗る日本地図",
-        "車中泊",
         "軽バンのベッドで呼吸する",
         "適応障害",
         "高学歴発達障害"
@@ -2379,7 +2518,7 @@
       "author": {
         "handle": "serene_yarrow436",
         "name": "ポールミセス",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355705628/profile_4d1c24807a5b8368295dd9baa3286b16.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/357322089/profile_d8dfbf64f971b7b65f92e263eaf3d005.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/350567155/rectangle_large_type_2_4cffb06dd4e7e418fa979983e9767098.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -2681,7 +2820,7 @@
       "author": {
         "handle": "serene_yarrow436",
         "name": "ポールミセス",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355705628/profile_4d1c24807a5b8368295dd9baa3286b16.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/357322089/profile_d8dfbf64f971b7b65f92e263eaf3d005.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/349910580/rectangle_large_type_2_25b862ef14ff4befdf3965a66c33ceba.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -6801,7 +6940,7 @@
       "author": {
         "handle": "serene_yarrow436",
         "name": "ポールミセス",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355705628/profile_4d1c24807a5b8368295dd9baa3286b16.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/357322089/profile_d8dfbf64f971b7b65f92e263eaf3d005.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/344675936/rectangle_large_type_2_faccfda62ffb122b8432b89051d2a64e.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -14025,13 +14164,18 @@
     "n9e67ce3e802c": "2026-12-27T18:54:30Z",
     "n6e8dd4364c4e": "2026-12-27T18:54:30Z",
     "n56b42f13a27d": "2026-12-28T00:56:41Z",
-    "nc7540d2f8904": "2026-12-28T09:49:23Z"
+    "nc7540d2f8904": "2026-12-28T09:49:23Z",
+    "n889ed7864b6c": "2026-12-28T12:57:51Z",
+    "n0ba47c30cb7e": "2026-12-28T12:57:51Z",
+    "n5ba509197698": "2026-12-28T12:57:51Z",
+    "n942cb3138edd": "2026-12-28T12:57:51Z",
+    "ne436158f5908": "2026-12-28T12:57:51Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 451,
-    "checkedArticles": 452,
+    "discoveredArticles": 456,
+    "checkedArticles": 456,
     "failedArticles": 0
   },
   "history": [
@@ -25994,11 +26138,63 @@
         "46": 8,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-28T12:57:51Z",
+      "counts": {
+        "01": 26,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 26,
+        "17": 3,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 8,
+        "23": 27,
+        "24": 7,
+        "25": 9,
+        "26": 31,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 4,
+        "31": 3,
+        "32": 20,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 5,
+        "40": 19,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 6,
+        "45": 5,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-28T09:49:24.880Z",
+    "checkedAt": "2026-12-28T12:57:52.166Z",
     "source": {
       "snapshotId": "3f3117c3-594e-49ee-b8e4-2bee9a06a910",
       "capturedAt": 1798409182228
