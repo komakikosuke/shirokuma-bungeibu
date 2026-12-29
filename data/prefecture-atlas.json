@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-28T21:57:29Z",
+  "generatedAt": "2026-12-29T00:48:17Z",
   "articles": [
     {
       "key": "n28575503f116",
@@ -2885,7 +2885,7 @@
       "author": {
         "handle": "nifty_pansy8793",
         "name": "あこがれ",
-        "avatarUrl": ""
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/357555254/profile_c6b001cb3f679c689f00be857d2a315e.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/349611940/rectangle_large_type_2_50d62105c6ba9d0a0df8d57938d4d36a.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -14138,7 +14138,7 @@
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 455,
+    "discoveredArticles": 456,
     "checkedArticles": 456,
     "failedArticles": 0
   },
@@ -26310,14 +26310,66 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-29T00:48:17Z",
+      "counts": {
+        "01": 26,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 13,
+        "22": 8,
+        "23": 27,
+        "24": 7,
+        "25": 9,
+        "26": 31,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 20,
+        "33": 12,
+        "34": 11,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 5,
+        "40": 19,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 6,
+        "45": 5,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-28T21:57:30.610Z",
+    "checkedAt": "2026-12-29T00:48:18.363Z",
     "source": {
-      "snapshotId": "3f3117c3-594e-49ee-b8e4-2bee9a06a910",
-      "capturedAt": 1798409182228
+      "snapshotId": "0685f814-6f2f-4dc1-ae68-8370e4dd1fd3",
+      "capturedAt": 1798495636567
     }
   }
 }
