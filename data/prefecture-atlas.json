@@ -1,8 +1,32 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-29T12:55:42Z",
+  "generatedAt": "2026-12-29T15:52:27Z",
   "articles": [
+    {
+      "key": "n4a365d2db701",
+      "url": "https://note.com/kaoruhiko01kyoto/n/n4a365d2db701",
+      "title": "【下鴨便り・1228】　ワサワサの音が聞こえてくる年の瀬の下鴨神社、",
+      "publishedAt": "2026-12-29T23:47:16+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/357354206/rectangle_large_type_2_b04aa6023eabcbcf0992b12f776b49c5.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "kyoto1000diary",
+        "ファン京都",
+        "京都府",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-29T15:52:27Z",
+      "isMember": false
+    },
     {
       "key": "n114a84dcbac2",
       "url": "https://note.com/proper_hyena2422/n/n114a84dcbac2",
@@ -14317,13 +14341,14 @@
     "n56ddf494e882": "2026-12-29T06:50:22Z",
     "n1eaf8a57bab3": "2026-12-29T06:50:22Z",
     "n114a84dcbac2": "2026-12-29T12:55:42Z",
-    "ndc78f3cf36a4": "2026-12-29T12:55:42Z"
+    "ndc78f3cf36a4": "2026-12-29T12:55:42Z",
+    "n4a365d2db701": "2026-12-29T15:52:27Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 461,
-    "checkedArticles": 461,
+    "discoveredArticles": 462,
+    "checkedArticles": 462,
     "failedArticles": 0
   },
   "history": [
@@ -26754,11 +26779,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-29T15:52:27Z",
+      "counts": {
+        "01": 27,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 14,
+        "22": 8,
+        "23": 29,
+        "24": 7,
+        "25": 9,
+        "26": 32,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 20,
+        "33": 12,
+        "34": 11,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 5,
+        "40": 19,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 6,
+        "45": 5,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-29T12:55:44.066Z",
+    "checkedAt": "2026-12-29T15:52:28.170Z",
     "source": {
       "snapshotId": "0685f814-6f2f-4dc1-ae68-8370e4dd1fd3",
       "capturedAt": 1798495636567
