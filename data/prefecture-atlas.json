@@ -1,8 +1,83 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-29T03:49:48Z",
+  "generatedAt": "2026-12-29T06:50:22Z",
   "articles": [
+    {
+      "key": "n000582f136eb",
+      "url": "https://note.com/elmo_seto1999/n/n000582f136eb",
+      "title": "『軽バンのベッドで呼吸する』【第11話】",
+      "publishedAt": "2026-12-29T13:33:27+09:00",
+      "author": {
+        "handle": "elmo_seto1999",
+        "name": "瀬戸エルモ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355789134/profile_1cc33ecd2f6ef5ad27354c5dae658353.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/357452553/rectangle_large_type_2_8803fcb960518f307a09df40d0991217.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ADHD",
+        "ナラティブセラピー",
+        "ピアノ",
+        "ライティングセラピー",
+        "北海道",
+        "大人のADHD",
+        "大人の発達障害",
+        "岐阜県",
+        "生きづらさ",
+        "私小説",
+        "記事で塗る日本地図",
+        "軽バンのベッドで呼吸する"
+      ],
+      "prefectures": [
+        "01",
+        "21"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-29T06:50:22Z",
+      "isMember": false
+    },
+    {
+      "key": "n56ddf494e882",
+      "url": "https://note.com/shitamichitabito/n/n56ddf494e882",
+      "title": "魔女っ娘ミレイの名古屋名所案内《15》【四間道（しけみち）】～年の瀬の名古屋、江戸時代の面影を残す町並みへ～2026年12月29日",
+      "publishedAt": "2026-12-29T12:00:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/357314322/rectangle_large_type_2_fb5d936cfb3b92243bce17b81f79bb43.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "五条橋",
+        "円頓寺",
+        "古民家カフェ",
+        "名古屋",
+        "名古屋散歩",
+        "名古屋観光",
+        "四間道",
+        "堀川",
+        "子守地蔵尊",
+        "屋根神様",
+        "年末年始",
+        "徳川家康",
+        "愛知県",
+        "歴史散策",
+        "浅間神社",
+        "清須越し",
+        "町並み保存地区",
+        "記事で塗る日本地図",
+        "那古野",
+        "魔女っ娘ミレイ",
+        "魔女っ娘ミレイの名古屋名所案内",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "23"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-29T06:50:22Z",
+      "isMember": false
+    },
     {
       "key": "n28575503f116",
       "url": "https://note.com/proper_hyena2422/n/n28575503f116",
@@ -235,6 +310,46 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-28T00:56:41Z",
+      "isMember": false
+    },
+    {
+      "key": "n1eaf8a57bab3",
+      "url": "https://note.com/shitamichitabito/n/n1eaf8a57bab3",
+      "title": "魔女っ娘ミレイの名古屋名所案内《14》🎍年末年始特別編🎍【柳橋中央市場🐟】",
+      "publishedAt": "2026-12-28T06:24:59+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/356836516/rectangle_large_type_2_03a641aca9c576b2a98fc23a26f509cd.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "お正月準備",
+        "マルナカ食品センター",
+        "名古屋の台所",
+        "名古屋の風物詩",
+        "名古屋グルメ",
+        "名古屋観光",
+        "名古屋駅",
+        "名駅",
+        "市場グルメ",
+        "年の瀬",
+        "年末年始",
+        "年末年始特別編",
+        "愛知県",
+        "東海の台所",
+        "柳橋中央市場",
+        "歳末大売出し",
+        "記事で塗る日本地図",
+        "魔女っ娘ミレイ",
+        "魔女っ娘ミレイの名古屋名所案内",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "23"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-29T06:50:22Z",
       "isMember": false
     },
     {
@@ -14133,13 +14248,16 @@
     "n5ba509197698": "2026-12-28T12:57:51Z",
     "n942cb3138edd": "2026-12-28T12:57:51Z",
     "ne436158f5908": "2026-12-28T12:57:51Z",
-    "n28575503f116": "2026-12-28T15:54:35Z"
+    "n28575503f116": "2026-12-28T15:54:35Z",
+    "n000582f136eb": "2026-12-29T06:50:22Z",
+    "n56ddf494e882": "2026-12-29T06:50:22Z",
+    "n1eaf8a57bab3": "2026-12-29T06:50:22Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 456,
-    "checkedArticles": 456,
+    "discoveredArticles": 459,
+    "checkedArticles": 459,
     "failedArticles": 0
   },
   "history": [
@@ -26414,11 +26532,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-29T06:50:22Z",
+      "counts": {
+        "01": 27,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 6,
+        "20": 9,
+        "21": 14,
+        "22": 8,
+        "23": 29,
+        "24": 7,
+        "25": 9,
+        "26": 31,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 20,
+        "33": 12,
+        "34": 11,
+        "35": 4,
+        "36": 2,
+        "37": 3,
+        "38": 5,
+        "39": 5,
+        "40": 19,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 6,
+        "45": 5,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-29T03:49:49.717Z",
+    "checkedAt": "2026-12-29T06:50:24.083Z",
     "source": {
       "snapshotId": "0685f814-6f2f-4dc1-ae68-8370e4dd1fd3",
       "capturedAt": 1798495636567
