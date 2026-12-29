@@ -1,8 +1,67 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-29T09:54:27Z",
+  "generatedAt": "2026-12-29T12:55:42Z",
   "articles": [
+    {
+      "key": "n114a84dcbac2",
+      "url": "https://note.com/proper_hyena2422/n/n114a84dcbac2",
+      "title": "高松、午前六時三十四分の釜揚げと三十四人目の常連",
+      "publishedAt": "2026-12-29T21:49:24+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/357958387/rectangle_large_type_2_0a475e4a17b7fe5509af20e7617c0d69.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "コメディ",
+        "短編小説",
+        "記事で塗る日本地図",
+        "香川県",
+        "高松"
+      ],
+      "prefectures": [
+        "37"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-29T12:55:42Z",
+      "isMember": false
+    },
+    {
+      "key": "ndc78f3cf36a4",
+      "url": "https://note.com/asahikobako/n/ndc78f3cf36a4",
+      "title": "ごめんよ、ほうとう（山梨県編）｜地図で塗る日本地図｜シロクマ文芸部",
+      "publishedAt": "2026-12-29T21:16:40+09:00",
+      "author": {
+        "handle": "asahikobako",
+        "name": "asahi",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/313511725/profile_a1c8013265dfbc9cbdbd5362eae4ef82.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/350938622/rectangle_large_type_2_b3153e6640719ad893d853d6d3ef2d9c.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "かぼちゃ",
+        "ご当地グルメ",
+        "ほうとう",
+        "わたしの旅行記",
+        "シロクマ文芸部",
+        "ワイナリー",
+        "ワイン",
+        "ワインカーヴ",
+        "勝沼",
+        "山梨県",
+        "甲府",
+        "記事で塗る日本地図",
+        "郷土料理",
+        "青春18きっぷ"
+      ],
+      "prefectures": [
+        "19"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-29T12:55:42Z",
+      "isMember": false
+    },
     {
       "key": "n000582f136eb",
       "url": "https://note.com/elmo_seto1999/n/n000582f136eb",
@@ -631,6 +690,7 @@
       "imageUrl": "https://assets.st-note.com/production/uploads/images/346558953/rectangle_large_type_2_aa80d94e18e1c8441b6c2f0d0c96e745.png?fit=bounds&quality=85&width=1280",
       "tags": [
         "とむとむの内省日記",
+        "ふるさとを語ろう",
         "島根県",
         "巨大迷路",
         "桜まつり",
@@ -2155,6 +2215,7 @@
       "imageUrl": "https://assets.st-note.com/production/uploads/images/346480854/rectangle_large_type_2_5b6fa7039f30f7394075b79427671b2d.png?fit=bounds&quality=85&width=1280",
       "tags": [
         "とむとむの内省日記",
+        "ふるさとを語ろう",
         "島根県",
         "島根県邑智郡美郷町",
         "桜の季節",
@@ -3854,6 +3915,7 @@
       "tags": [
         "AQUAS",
         "とむとむの内省日記",
+        "ふるさとを語ろう",
         "島根県",
         "有福温泉",
         "江津市",
@@ -4797,6 +4859,7 @@
       "tags": [
         "VIVANT",
         "とむとむの内省日記",
+        "ふるさとを語ろう",
         "島根県",
         "映画ロケ地",
         "浜田市",
@@ -5518,6 +5581,7 @@
       "imageUrl": "https://assets.st-note.com/production/uploads/images/346370162/rectangle_large_type_2_27fa5fcda24d4e75f5b48c649f45b249.png?fit=bounds&quality=85&width=1280",
       "tags": [
         "とむとむの内省日記",
+        "ふるさとを語ろう",
         "島根県",
         "浜田市",
         "温泉総選挙",
@@ -6776,7 +6840,7 @@
       "publishedAt": "2026-12-04T23:14:22+09:00",
       "author": {
         "handle": "nifty_oxalis5748",
-        "name": "TMさかな",
+        "name": "TMさかな｜™️🐟",
         "avatarUrl": "https://assets.st-note.com/production/uploads/images/203020939/profile_b54314548c767d73c70057d390ee4f37.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/344784555/rectangle_large_type_2_0b772c3d1514142298e4b92addc4c961.png?fit=bounds&quality=85&width=1280",
@@ -14251,13 +14315,15 @@
     "n28575503f116": "2026-12-28T15:54:35Z",
     "n000582f136eb": "2026-12-29T06:50:22Z",
     "n56ddf494e882": "2026-12-29T06:50:22Z",
-    "n1eaf8a57bab3": "2026-12-29T06:50:22Z"
+    "n1eaf8a57bab3": "2026-12-29T06:50:22Z",
+    "n114a84dcbac2": "2026-12-29T12:55:42Z",
+    "ndc78f3cf36a4": "2026-12-29T12:55:42Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 459,
-    "checkedArticles": 459,
+    "discoveredArticles": 461,
+    "checkedArticles": 461,
     "failedArticles": 0
   },
   "history": [
@@ -26636,11 +26702,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-29T12:55:42Z",
+      "counts": {
+        "01": 27,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 14,
+        "22": 8,
+        "23": 29,
+        "24": 7,
+        "25": 9,
+        "26": 31,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 20,
+        "33": 12,
+        "34": 11,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 5,
+        "40": 19,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 6,
+        "45": 5,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-29T09:54:29.257Z",
+    "checkedAt": "2026-12-29T12:55:44.066Z",
     "source": {
       "snapshotId": "0685f814-6f2f-4dc1-ae68-8370e4dd1fd3",
       "capturedAt": 1798495636567
