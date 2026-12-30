@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-30T12:57:56Z",
+  "generatedAt": "2026-12-30T15:50:01Z",
   "articles": [
     {
       "key": "n482aa895ea40",
@@ -313,6 +313,43 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-28T15:54:35Z",
+      "isMember": false
+    },
+    {
+      "key": "n299bf026458f",
+      "url": "https://note.com/akk_jp1974/n/n299bf026458f",
+      "title": "土湯温泉",
+      "publishedAt": "2026-12-28T21:31:39+09:00",
+      "author": {
+        "handle": "akk_jp1974",
+        "name": "心の旅人",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289542176/profile_8d4dd716c3fd0474550cf34517ea421d.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/357334500/rectangle_large_type_2_03851e4babc891a0b74e3cdd179ec741.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "どぶろく",
+        "どぶろく特区",
+        "まちおこし",
+        "わたしの旅行記",
+        "アルカリ泉",
+        "中之湯",
+        "公衆浴場",
+        "土湯温泉",
+        "地域活性化",
+        "奥土湯",
+        "年末旅行",
+        "温泉",
+        "温泉旅行",
+        "福島",
+        "福島県",
+        "街おこし",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "07"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-30T15:50:01Z",
       "isMember": false
     },
     {
@@ -1220,6 +1257,40 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-23T00:53:10Z",
+      "isMember": false
+    },
+    {
+      "key": "naa7fd0e016d4",
+      "url": "https://note.com/akk_jp1974/n/naa7fd0e016d4",
+      "title": "城東五区銭湯スタンプラリーとゆず湯",
+      "publishedAt": "2026-12-22T23:07:45+09:00",
+      "author": {
+        "handle": "akk_jp1974",
+        "name": "心の旅人",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289542176/profile_8d4dd716c3fd0474550cf34517ea421d.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/353963943/rectangle_large_type_2_cb6408c6e338f05938d394a3eb632757.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "2026年の振り返り",
+        "お風呂",
+        "ぽかぽか",
+        "ゆず湯",
+        "スタンプラリー",
+        "下町を沸かそう",
+        "冬の1コマ",
+        "冬至",
+        "城東五区銭湯スタンプラリー",
+        "年末",
+        "東京都",
+        "東京銭湯",
+        "記事で塗る日本地図",
+        "銭湯"
+      ],
+      "prefectures": [
+        "13"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-30T15:50:01Z",
       "isMember": false
     },
     {
@@ -3130,7 +3201,7 @@
     {
       "key": "ne2a1d4093074",
       "url": "https://note.com/nifty_pansy8793/n/ne2a1d4093074",
-      "title": "【毎週ショートショートnote】急性アルファベット中毒（429字）",
+      "title": "『急性アルファベット中毒』（429字）【毎週ショートショートnote】",
       "publishedAt": "2026-12-14T20:09:28+09:00",
       "author": {
         "handle": "nifty_pansy8793",
@@ -14399,13 +14470,15 @@
     "nc0d1daa33c3f": "2026-12-30T03:57:12Z",
     "nadc8e0374503": "2026-12-30T06:51:50Z",
     "n2acf0d6b1406": "2026-12-30T09:49:29Z",
-    "n482aa895ea40": "2026-12-30T12:57:56Z"
+    "n482aa895ea40": "2026-12-30T12:57:56Z",
+    "n299bf026458f": "2026-12-30T15:50:01Z",
+    "naa7fd0e016d4": "2026-12-30T15:50:01Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 464,
-    "checkedArticles": 464,
+    "discoveredArticles": 466,
+    "checkedArticles": 466,
     "failedArticles": 0
   },
   "history": [
@@ -27252,11 +27325,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-30T15:50:01Z",
+      "counts": {
+        "01": 22,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 6,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 12,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 14,
+        "22": 8,
+        "23": 30,
+        "24": 7,
+        "25": 9,
+        "26": 33,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 22,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 4,
+        "40": 19,
+        "41": 2,
+        "42": 6,
+        "43": 8,
+        "44": 6,
+        "45": 5,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-30T12:57:57.872Z",
+    "checkedAt": "2026-12-30T15:50:03.108Z",
     "source": {
       "snapshotId": "470492c9-cfaf-40b3-a5a7-4fa5aba1f418",
       "capturedAt": 1798582087983
