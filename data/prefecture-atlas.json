@@ -1,8 +1,40 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-29T21:52:01Z",
+  "generatedAt": "2026-12-30T00:55:30Z",
   "articles": [
+    {
+      "key": "n5062537b2cdd",
+      "url": "https://note.com/grand_slug6557/n/n5062537b2cdd",
+      "title": "旅先にて想う",
+      "publishedAt": "2026-12-30T07:00:42+09:00",
+      "author": {
+        "handle": "grand_slug6557",
+        "name": "カズノ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/278177670/profile_af3fec71530cc1433048e33615552695.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/355217864/rectangle_large_type_2_234e738343d5901ddec6335d3634c0b4.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シロクマ文芸部",
+        "夕日",
+        "夫婦",
+        "小説",
+        "島根県",
+        "島根県立美術館",
+        "掌編小説",
+        "旅行",
+        "松本竣介",
+        "松江",
+        "母娘",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-30T00:55:30Z",
+      "isMember": false
+    },
     {
       "key": "n4a365d2db701",
       "url": "https://note.com/kaoruhiko01kyoto/n/n4a365d2db701",
@@ -1502,6 +1534,34 @@
       "isMember": true
     },
     {
+      "key": "na0575de00ef5",
+      "url": "https://note.com/ponz_mama_60/n/na0575de00ef5",
+      "title": "「めおと日和」の舞台・広島の呉で、入船山記念館を歩く",
+      "publishedAt": "2026-12-21T22:25:29+09:00",
+      "author": {
+        "handle": "ponz_mama_60",
+        "name": "ぽんずママ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/193668102/profile_61019db3fe3a7eeb6d70645badcf2bcf.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/353384343/rectangle_large_type_2_c1991e38a373691376cd148e325d50c3.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "入船山記念館",
+        "呉",
+        "広島県",
+        "波うららかにめおと日和",
+        "洋館",
+        "紅葉",
+        "記事で塗る日本地図",
+        "金唐紙"
+      ],
+      "prefectures": [
+        "34"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-30T00:55:30Z",
+      "isMember": false
+    },
+    {
       "key": "naa9546d475f5",
       "url": "https://note.com/proper_hyena2422/n/naa9546d475f5",
       "title": "盛岡、わんこそば百二十六杯目の蓋",
@@ -2840,6 +2900,36 @@
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-15T18:51:48Z",
+      "isMember": false
+    },
+    {
+      "key": "nc98513e9952b",
+      "url": "https://note.com/ponz_mama_60/n/nc98513e9952b",
+      "title": "松江の夕陽と小泉八雲、そして西田千太郎〜ばけばけの世界〜",
+      "publishedAt": "2026-12-15T22:00:52+09:00",
+      "author": {
+        "handle": "ponz_mama_60",
+        "name": "ぽんずママ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/193668102/profile_61019db3fe3a7eeb6d70645badcf2bcf.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/349548500/rectangle_large_type_2_09e114c8818bd9719a1b53181f838022.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "シニア",
+        "夕陽",
+        "宍道湖",
+        "小泉八雲",
+        "島根県",
+        "旅日記",
+        "朝ドラばけばけ",
+        "松江",
+        "西田千太郎",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "32"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-30T00:55:30Z",
       "isMember": false
     },
     {
@@ -14342,13 +14432,16 @@
     "n1eaf8a57bab3": "2026-12-29T06:50:22Z",
     "n114a84dcbac2": "2026-12-29T12:55:42Z",
     "ndc78f3cf36a4": "2026-12-29T12:55:42Z",
-    "n4a365d2db701": "2026-12-29T15:52:27Z"
+    "n4a365d2db701": "2026-12-29T15:52:27Z",
+    "n5062537b2cdd": "2026-12-30T00:55:30Z",
+    "na0575de00ef5": "2026-12-30T00:55:30Z",
+    "nc98513e9952b": "2026-12-30T00:55:30Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 462,
-    "checkedArticles": 462,
+    "discoveredArticles": 465,
+    "checkedArticles": 465,
     "failedArticles": 0
   },
   "history": [
@@ -26935,14 +27028,66 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-30T00:55:30Z",
+      "counts": {
+        "01": 27,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 14,
+        "22": 8,
+        "23": 29,
+        "24": 7,
+        "25": 9,
+        "26": 32,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 22,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 5,
+        "40": 19,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 6,
+        "45": 5,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-29T21:52:03.116Z",
+    "checkedAt": "2026-12-30T00:55:31.442Z",
     "source": {
-      "snapshotId": "0685f814-6f2f-4dc1-ae68-8370e4dd1fd3",
-      "capturedAt": 1798495636567
+      "snapshotId": "470492c9-cfaf-40b3-a5a7-4fa5aba1f418",
+      "capturedAt": 1798582087983
     }
   }
 }
