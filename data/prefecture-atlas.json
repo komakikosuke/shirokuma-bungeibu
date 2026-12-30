@@ -1,8 +1,48 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-30T06:51:50Z",
+  "generatedAt": "2026-12-30T09:49:29Z",
   "articles": [
+    {
+      "key": "n2acf0d6b1406",
+      "url": "https://note.com/shitamichitabito/n/n2acf0d6b1406",
+      "title": "魔女っ娘ミレイの名古屋名所案内《16》【円頓寺商店街】 ～懐かしさと歴史に出会う街～",
+      "publishedAt": "2026-12-30T17:30:00+09:00",
+      "author": {
+        "handle": "shitamichitabito",
+        "name": "鳥澤りこ",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/279920288/profile_ed136c042c7fc482b59e87adea7d2044.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/357975570/rectangle_large_type_2_e76109c1c82a0009a50e82901a2e9f31.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "おもかる石",
+        "五条橋",
+        "円頓寺商店街",
+        "円頓寺本町商店街",
+        "名古屋の歴史",
+        "名古屋名所案内",
+        "名古屋城",
+        "名古屋散策",
+        "名古屋観光",
+        "四間道",
+        "多賀宮",
+        "愛知県",
+        "明道町",
+        "昭和レトロ",
+        "清須越し",
+        "菓子問屋街",
+        "記事で塗る日本地図",
+        "駄菓子",
+        "魔女っ娘ミレイ",
+        "鳥澤りこ"
+      ],
+      "prefectures": [
+        "23"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-30T09:49:29Z",
+      "isMember": false
+    },
     {
       "key": "nadc8e0374503",
       "url": "https://note.com/kaoruhiko01kyoto/n/nadc8e0374503",
@@ -14332,13 +14372,14 @@
     "na0575de00ef5": "2026-12-30T00:55:30Z",
     "nc98513e9952b": "2026-12-30T00:55:30Z",
     "nc0d1daa33c3f": "2026-12-30T03:57:12Z",
-    "nadc8e0374503": "2026-12-30T06:51:50Z"
+    "nadc8e0374503": "2026-12-30T06:51:50Z",
+    "n2acf0d6b1406": "2026-12-30T09:49:29Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 462,
-    "checkedArticles": 467,
+    "discoveredArticles": 463,
+    "checkedArticles": 463,
     "failedArticles": 0
   },
   "history": [
@@ -27081,11 +27122,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-30T09:49:29Z",
+      "counts": {
+        "01": 22,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 14,
+        "22": 8,
+        "23": 30,
+        "24": 7,
+        "25": 9,
+        "26": 33,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 22,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 4,
+        "40": 19,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 6,
+        "45": 5,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-30T06:51:51.478Z",
+    "checkedAt": "2026-12-30T09:49:30.247Z",
     "source": {
       "snapshotId": "470492c9-cfaf-40b3-a5a7-4fa5aba1f418",
       "capturedAt": 1798582087983
