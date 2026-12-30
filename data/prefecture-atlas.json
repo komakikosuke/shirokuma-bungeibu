@@ -1,8 +1,33 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-30T09:49:29Z",
+  "generatedAt": "2026-12-30T12:57:56Z",
   "articles": [
+    {
+      "key": "n482aa895ea40",
+      "url": "https://note.com/proper_hyena2422/n/n482aa895ea40",
+      "title": "長崎、午後十一時三十五分の除夜の鐘と三十五切れのカステラ",
+      "publishedAt": "2026-12-30T21:49:45+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/358585759/rectangle_large_type_2_b2b73d0a741efc5b9d6b743a2aa913af.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ハートウォーミング",
+        "短編小説",
+        "記事で塗る日本地図",
+        "長崎",
+        "長崎県"
+      ],
+      "prefectures": [
+        "42"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-30T12:57:56Z",
+      "isMember": false
+    },
     {
       "key": "n2acf0d6b1406",
       "url": "https://note.com/shitamichitabito/n/n2acf0d6b1406",
@@ -14373,13 +14398,14 @@
     "nc98513e9952b": "2026-12-30T00:55:30Z",
     "nc0d1daa33c3f": "2026-12-30T03:57:12Z",
     "nadc8e0374503": "2026-12-30T06:51:50Z",
-    "n2acf0d6b1406": "2026-12-30T09:49:29Z"
+    "n2acf0d6b1406": "2026-12-30T09:49:29Z",
+    "n482aa895ea40": "2026-12-30T12:57:56Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 463,
-    "checkedArticles": 463,
+    "discoveredArticles": 464,
+    "checkedArticles": 464,
     "failedArticles": 0
   },
   "history": [
@@ -27174,11 +27200,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-30T12:57:56Z",
+      "counts": {
+        "01": 22,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 14,
+        "22": 8,
+        "23": 30,
+        "24": 7,
+        "25": 9,
+        "26": 33,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 22,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 4,
+        "40": 19,
+        "41": 2,
+        "42": 6,
+        "43": 8,
+        "44": 6,
+        "45": 5,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-30T09:49:30.247Z",
+    "checkedAt": "2026-12-30T12:57:57.872Z",
     "source": {
       "snapshotId": "470492c9-cfaf-40b3-a5a7-4fa5aba1f418",
       "capturedAt": 1798582087983
