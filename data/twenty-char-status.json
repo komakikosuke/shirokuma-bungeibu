@@ -2,14 +2,14 @@
   "version": 1,
   "status": "ready",
   "eventDate": "2026-12-29",
-  "workCount": 209,
+  "workCount": 214,
   "membershipCount": 16,
-  "clubCount": 193,
+  "clubCount": 198,
   "sourceWindow": {
     "since": "2026-12-29T19:00:00+09:00",
     "until": "2026-12-31T00:00:00+09:00"
   },
-  "updatedAt": "2026-12-30T23:43:05Z",
+  "updatedAt": "2026-12-30T23:45:23Z",
   "membershipSource": {
     "snapshotId": "536c3365-4f90-4cc1-b586-acfcbaad0db7",
     "capturedAt": 1798668548290

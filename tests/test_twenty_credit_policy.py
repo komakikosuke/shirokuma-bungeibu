@@ -19,6 +19,17 @@ class TwentyCreditPolicyTests(unittest.TestCase):
             "charCount": 20, "exactly20": True,
         }
 
+    def test_quote_accepts_19_to_21_only_and_keeps_other_checks(self):
+        for size in range(18, 23):
+            reasons = ["first_line_quote"] + (["non_exact_length"] if size != 20 else [])
+            row = {**self.record, "reasonCodes": reasons, "charCount": size,
+                   "text": "あ" * size, "exactly20": size == 20}
+            self.assertEqual(eligible_work(row, self.since, self.until, set()) is not None,
+                             19 <= size <= 21)
+            for code in ("explanatory_first_line", "first_line_link", "hashtag_unverified"):
+                self.assertIsNone(eligible_work({**row, "reasonCodes": reasons + [code]},
+                                                self.since, self.until, set()))
+
     def test_twenty_character_heading_is_published(self):
         self.assertIsNotNone(eligible_work(self.record, self.since, self.until, set()))
 

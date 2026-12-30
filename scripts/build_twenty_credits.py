@@ -102,7 +102,7 @@ def eligible_work(record, since, until, members):
     reasons = record.get("reasonCodes")
     accepted = record.get("status") == "success" and reasons in ([], None)
     accepted_pending = (record.get("status") == "pending" and isinstance(reasons, list)
-                        and bool(reasons) and all(reason in ("first_line_heading", "non_exact_length")
+                        and bool(reasons) and all(reason in ("first_line_heading", "first_line_quote", "non_exact_length")
                                                  for reason in reasons))
     char_count = record.get("charCount")
     if (not (accepted or accepted_pending) or type(char_count) is not int

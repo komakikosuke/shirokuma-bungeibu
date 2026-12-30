@@ -232,7 +232,7 @@ class OpeningBodyParser(BodyParser):
             self.markers.append((tag, self.visible))
         if tag == "br" and not had_text:
             self._boundary()
-        if (tag in {"img", "hr", "iframe"} or "embedded-service" in attributes
+        if (tag in {"img", "hr", "iframe", "blockquote"} or "embedded-service" in attributes
                 or "embedded-content-key" in attributes):
             self._boundary()
 
@@ -246,7 +246,7 @@ class OpeningBodyParser(BodyParser):
         super().handle_endtag(tag)
         if marker is not None:
             del self.markers[marker:]
-        if empty_block and not ignored:
+        if (empty_block or tag == "blockquote") and not ignored:
             self._boundary()
 
     def handle_data(self, data):
@@ -440,7 +440,7 @@ def opening_story_lines(body, hashtag_names=()):
     parser.feed(body)
     lines, bounded = parser.opening_result()
     if (not bounded or not 2 <= len(lines) <= MAX_STORY_LINES or lines[0].text != first.text
-            or any(set(line.kinds) - {"heading"} for line in lines)):
+            or any(set(line.kinds) - {"heading", "quote"} for line in lines)):
         return first, ()
     joined = "".join(line.text for line in lines)
     if not 19 <= count_characters(joined) <= 21:

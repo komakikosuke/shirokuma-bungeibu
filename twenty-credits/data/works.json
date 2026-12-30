@@ -7,11 +7,11 @@
     "since": "2026-12-29T19:00:00+09:00",
     "until": "2026-12-31T00:00:00+09:00"
   },
-  "generatedAt": "2026-12-30T23:43:05Z",
+  "generatedAt": "2026-12-30T23:45:23Z",
   "countRule": "extended-grapheme-clusters:regex-2024.11.6:unicode-16.0",
   "sourceSummary": {
     "checked": 217,
-    "extracted": 209
+    "extracted": 214
   },
   "works": [
     {
@@ -775,6 +775,18 @@
       "url": "https://note.com/meina3/n/n0b23e6c30be1"
     },
     {
+      "key": "n70860539fb69",
+      "text": "今回は完璧と言い放った告白に敗れる坂本。",
+      "charCount": 20,
+      "authorName": "あくがれ（在処離れ）",
+      "handle": "sikiri_17",
+      "creditGroup": "club",
+      "sourceType": "extracted",
+      "title": "20字ミステリー小説　Sakamoto",
+      "publishedAt": "2026-12-29T20:00:42+09:00",
+      "url": "https://note.com/sikiri_17/n/n70860539fb69"
+    },
+    {
       "key": "n1359235716a5",
       "text": "この二十年間ずっと、夫の味噌汁だけ特濃。",
       "charCount": 20,
@@ -1073,6 +1085,18 @@
       "title": "20字ミステリー小説｜＃シロクマ文芸部",
       "publishedAt": "2026-12-29T20:05:05+09:00",
       "url": "https://note.com/mogurabooks/n/n2a8c93def457"
+    },
+    {
+      "key": "n35b24a58f375",
+      "text": "記憶は曖昧。つまり私という可能性もある。",
+      "charCount": 20,
+      "authorName": "歩行者ｂ",
+      "handle": "againstrike",
+      "creditGroup": "club",
+      "sourceType": "extracted",
+      "title": "20字小説12/29 シロクマ文芸部",
+      "publishedAt": "2026-12-29T20:05:44+09:00",
+      "url": "https://note.com/againstrike/n/n35b24a58f375"
     },
     {
       "key": "n0e479868c4a5",
@@ -2452,6 +2476,18 @@
       "url": "https://note.com/ideal_snipe1673/n/nc2be7b16f477"
     },
     {
+      "key": "nc33104d8b3e6",
+      "text": "犯人の指紋がべったり。未開封のポテチ袋。",
+      "charCount": 20,
+      "authorName": "和田 わたがし",
+      "handle": "wada_watagashi",
+      "creditGroup": "club",
+      "sourceType": "extracted",
+      "title": "完全犯罪の証拠｜20字ミステリー小説",
+      "publishedAt": "2026-12-30T19:11:47+09:00",
+      "url": "https://note.com/wada_watagashi/n/nc33104d8b3e6"
+    },
+    {
       "key": "n46a4476d1c63",
       "text": "「⋯密室殺人？どうして玄関に靴が二足？」",
       "charCount": 20,
@@ -2474,6 +2510,18 @@
       "title": "20字小説『ミステリー』",
       "publishedAt": "2026-12-30T19:28:35+09:00",
       "url": "https://note.com/shirostart/n/n78d93e1d0b4d"
+    },
+    {
+      "key": "n828a5f563bbb",
+      "text": "自分で小説を書き自分で読書感想文を書く。",
+      "charCount": 20,
+      "authorName": "みちばらん@話し言葉ライター",
+      "handle": "wnotebook",
+      "creditGroup": "club",
+      "sourceType": "extracted",
+      "title": "20字小説（自作品）の読書感想文📚イラストを説明する小説を書いた僕😿",
+      "publishedAt": "2026-12-30T19:30:00+09:00",
+      "url": "https://note.com/wnotebook/n/n828a5f563bbb"
     },
     {
       "key": "n91b3cf1defee",
@@ -2522,6 +2570,18 @@
       "title": "シロクマ文芸部　20字ミステリー小説",
       "publishedAt": "2026-12-30T20:00:07+09:00",
       "url": "https://note.com/clean_loris1804/n/n5f034aee37d8"
+    },
+    {
+      "key": "n94ced7821ea3",
+      "text": "運転手に礼、不審がる客、節目のチチバス。",
+      "charCount": 20,
+      "authorName": "甘海 ✳︎ 花",
+      "handle": "harumauma",
+      "creditGroup": "club",
+      "sourceType": "extracted",
+      "title": "「不審がる客」　＃20字ミステリー小説",
+      "publishedAt": "2026-12-30T20:04:14+09:00",
+      "url": "https://note.com/harumauma/n/n94ced7821ea3"
     },
     {
       "key": "n8f83f038397d",

@@ -299,6 +299,15 @@ class ExtractionTests(unittest.TestCase):
         row = extract(f"<script>説明</script><p hidden>説明</p><p style='display: none'>説明</p><p>{STORY}</p>")
         self.assertEqual((row["text"], row["status"]), (STORY, "success"))
 
+    def test_multiline_quote_is_one_story_until_quote_ends(self):
+        body = f"<blockquote><p>{STORY[:10]}</p><p>{STORY[10:]}</p></blockquote>"
+        row = extract(body + "<p>補足です</p>")
+        self.assertEqual(row["text"], STORY)
+        self.assertEqual(row["reasonCodes"], ["first_line_quote"])
+        for tail in (f"<p>{STORY[10:]}</p>", f"<blockquote>{STORY[10:]}</blockquote>"):
+            row = extract(f"<blockquote>{STORY[:10]}</blockquote>" + tail)
+            self.assertEqual(row["status"], "failed")
+
     def test_caption_quote_list_and_embed_are_reviewed_without_skipping(self):
         for wrapper, kind in [("<figure><figcaption>{}</figcaption></figure>", "caption"),
                               ("<blockquote><p>{}</p></blockquote>", "quote"),
