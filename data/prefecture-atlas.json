@@ -1,8 +1,34 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-30T03:57:12Z",
+  "generatedAt": "2026-12-30T06:51:50Z",
   "articles": [
+    {
+      "key": "nadc8e0374503",
+      "url": "https://note.com/kaoruhiko01kyoto/n/nadc8e0374503",
+      "title": "【京便り・1229】 帰省人と観光客と、枡形商店街の歳末、",
+      "publishedAt": "2026-12-30T12:52:47+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/357847887/rectangle_large_type_2_bc9524c935d74d74f5d4a831bbdb46af.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "2026年歳末",
+        "kyoto1000diary",
+        "ファン京都",
+        "京都府",
+        "帰省客",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-30T06:51:50Z",
+      "isMember": false
+    },
     {
       "key": "nc0d1daa33c3f",
       "url": "https://note.com/geogeist/n/nc0d1daa33c3f",
@@ -158,39 +184,6 @@
       "isMember": false
     },
     {
-      "key": "n000582f136eb",
-      "url": "https://note.com/elmo_seto1999/n/n000582f136eb",
-      "title": "『軽バンのベッドで呼吸する』【第11話】",
-      "publishedAt": "2026-12-29T13:33:27+09:00",
-      "author": {
-        "handle": "elmo_seto1999",
-        "name": "瀬戸エルモ",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355789134/profile_1cc33ecd2f6ef5ad27354c5dae658353.png?fit=bounds&format=jpeg&quality=85&width=330"
-      },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/357452553/rectangle_large_type_2_8803fcb960518f307a09df40d0991217.jpeg?fit=bounds&quality=85&width=1280",
-      "tags": [
-        "ADHD",
-        "ナラティブセラピー",
-        "ピアノ",
-        "ライティングセラピー",
-        "北海道",
-        "大人のADHD",
-        "大人の発達障害",
-        "岐阜県",
-        "生きづらさ",
-        "私小説",
-        "記事で塗る日本地図",
-        "軽バンのベッドで呼吸する"
-      ],
-      "prefectures": [
-        "01",
-        "21"
-      ],
-      "isPaid": false,
-      "firstCollectedAt": "2026-12-29T06:50:22Z",
-      "isMember": false
-    },
-    {
       "key": "n56ddf494e882",
       "url": "https://note.com/shitamichitabito/n/n56ddf494e882",
       "title": "魔女っ娘ミレイの名古屋名所案内《15》【四間道（しけみち）】～年の瀬の名古屋、江戸時代の面影を残す町並みへ～2026年12月29日",
@@ -273,13 +266,10 @@
         "キャンピングカー",
         "ピアサポート",
         "北海道",
-        "大人のADHD",
         "大人の発達障害",
         "生きづらさ",
         "私小説",
-        "網走",
         "記事で塗る日本地図",
-        "車中泊",
         "軽バンのベッドで呼吸する"
       ],
       "prefectures": [
@@ -569,11 +559,7 @@
       "imageUrl": "https://assets.st-note.com/production/uploads/images/356445549/rectangle_large_type_2_78258ec2e23b41aa3f45cb2f5746f720.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
         "ADHD",
-        "サーフィン",
-        "ローカル",
-        "出会い",
         "北海道",
-        "大人のADHD",
         "大人の発達障害",
         "室蘭",
         "生きづらさ",
@@ -583,102 +569,6 @@
       ],
       "prefectures": [
         "01"
-      ],
-      "isPaid": false,
-      "firstCollectedAt": "2026-12-27T18:54:30Z",
-      "isMember": false
-    },
-    {
-      "key": "n37c8a55fa29d",
-      "url": "https://note.com/elmo_seto1999/n/n37c8a55fa29d",
-      "title": "『軽バンのベッドで呼吸する』【第5話】",
-      "publishedAt": "2026-12-27T10:52:18+09:00",
-      "author": {
-        "handle": "elmo_seto1999",
-        "name": "瀬戸エルモ",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355789134/profile_1cc33ecd2f6ef5ad27354c5dae658353.png?fit=bounds&format=jpeg&quality=85&width=330"
-      },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/356437493/rectangle_large_type_2_eec69eb41aaa38c6e43780f9bf338b60.jpeg?fit=bounds&quality=85&width=1280",
-      "tags": [
-        "ADHD",
-        "ありのままの自分",
-        "セイコーマート",
-        "出会い",
-        "北海道",
-        "大人のADHD",
-        "大人の発達障害",
-        "生きづらさ",
-        "私小説",
-        "記事で塗る日本地図",
-        "軽バンのベッドで呼吸する"
-      ],
-      "prefectures": [
-        "01"
-      ],
-      "isPaid": false,
-      "firstCollectedAt": "2026-12-27T18:54:30Z",
-      "isMember": false
-    },
-    {
-      "key": "nfa35baa774e9",
-      "url": "https://note.com/elmo_seto1999/n/nfa35baa774e9",
-      "title": "『軽バンのベッドで呼吸する』【第4話】",
-      "publishedAt": "2026-12-27T01:02:31+09:00",
-      "author": {
-        "handle": "elmo_seto1999",
-        "name": "瀬戸エルモ",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355789134/profile_1cc33ecd2f6ef5ad27354c5dae658353.png?fit=bounds&format=jpeg&quality=85&width=330"
-      },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/356271140/rectangle_large_type_2_76939c1cf6c69b204b5d087ba581b57f.jpeg?fit=bounds&quality=85&width=1280",
-      "tags": [
-        "ADHD",
-        "WAIS",
-        "北海道",
-        "大人のADHD",
-        "大人の発達障害",
-        "感覚過敏",
-        "温泉",
-        "生きづらさ",
-        "私小説",
-        "記事で塗る日本地図",
-        "軽バンのベッドで呼吸する",
-        "適応障害"
-      ],
-      "prefectures": [
-        "01"
-      ],
-      "isPaid": false,
-      "firstCollectedAt": "2026-12-27T18:54:30Z",
-      "isMember": false
-    },
-    {
-      "key": "ne5b34b079832",
-      "url": "https://note.com/elmo_seto1999/n/ne5b34b079832",
-      "title": "『軽バンのベッドで呼吸する』【第3話】",
-      "publishedAt": "2026-12-26T23:06:39+09:00",
-      "author": {
-        "handle": "elmo_seto1999",
-        "name": "瀬戸エルモ",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355789134/profile_1cc33ecd2f6ef5ad27354c5dae658353.png?fit=bounds&format=jpeg&quality=85&width=330"
-      },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/355964300/rectangle_large_type_2_da0dd4a143847b01564f7c07f3a99b97.jpeg?fit=bounds&quality=85&width=1280",
-      "tags": [
-        "ADHD",
-        "ファーストペンギン",
-        "北海道",
-        "大人のADHD",
-        "大人の発達障害",
-        "生きづらさ",
-        "発達凸凹",
-        "私小説",
-        "移住",
-        "記事で塗る日本地図",
-        "軽バンのベッドで呼吸する",
-        "高知県"
-      ],
-      "prefectures": [
-        "01",
-        "39"
       ],
       "isPaid": false,
       "firstCollectedAt": "2026-12-27T18:54:30Z",
@@ -698,47 +588,13 @@
       "tags": [
         "ADHD",
         "グリーフケア",
-        "ナラティブ",
         "函館",
         "北海道",
-        "大人のADHD",
         "大人の発達障害",
         "生きづらさ",
         "私小説",
         "記事で塗る日本地図",
         "軽バンのベッドで呼吸する"
-      ],
-      "prefectures": [
-        "01"
-      ],
-      "isPaid": false,
-      "firstCollectedAt": "2026-12-27T18:54:30Z",
-      "isMember": false
-    },
-    {
-      "key": "n6e8dd4364c4e",
-      "url": "https://note.com/elmo_seto1999/n/n6e8dd4364c4e",
-      "title": "『軽バンのベッドで呼吸する』【第1話】",
-      "publishedAt": "2026-12-26T22:21:21+09:00",
-      "author": {
-        "handle": "elmo_seto1999",
-        "name": "瀬戸エルモ",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/355789134/profile_1cc33ecd2f6ef5ad27354c5dae658353.png?fit=bounds&format=jpeg&quality=85&width=330"
-      },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/355952471/rectangle_large_type_2_16f7555578a1134fe309ee31cf705580.jpeg?fit=bounds&quality=85&width=1280",
-      "tags": [
-        "ADHD",
-        "グレーゾーン",
-        "ロードトリップ",
-        "一人旅",
-        "北海道",
-        "大人のADHD",
-        "大人の発達障害",
-        "生きづらさ",
-        "私小説",
-        "記事で塗る日本地図",
-        "軽バンのベッドで呼吸する",
-        "適応障害"
       ],
       "prefectures": [
         "01"
@@ -14475,13 +14331,14 @@
     "n5062537b2cdd": "2026-12-30T00:55:30Z",
     "na0575de00ef5": "2026-12-30T00:55:30Z",
     "nc98513e9952b": "2026-12-30T00:55:30Z",
-    "nc0d1daa33c3f": "2026-12-30T03:57:12Z"
+    "nc0d1daa33c3f": "2026-12-30T03:57:12Z",
+    "nadc8e0374503": "2026-12-30T06:51:50Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 466,
-    "checkedArticles": 466,
+    "discoveredArticles": 462,
+    "checkedArticles": 467,
     "failedArticles": 0
   },
   "history": [
@@ -27172,11 +27029,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-30T06:51:50Z",
+      "counts": {
+        "01": 22,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 14,
+        "22": 8,
+        "23": 29,
+        "24": 7,
+        "25": 9,
+        "26": 33,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 22,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 4,
+        "40": 19,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 6,
+        "45": 5,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-30T03:57:13.698Z",
+    "checkedAt": "2026-12-30T06:51:51.478Z",
     "source": {
       "snapshotId": "470492c9-cfaf-40b3-a5a7-4fa5aba1f418",
       "capturedAt": 1798582087983
