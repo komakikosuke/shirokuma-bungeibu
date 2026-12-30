@@ -1,8 +1,47 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-30T00:55:30Z",
+  "generatedAt": "2026-12-30T03:57:12Z",
   "articles": [
+    {
+      "key": "nc0d1daa33c3f",
+      "url": "https://note.com/geogeist/n/nc0d1daa33c3f",
+      "title": "山？の記録｜太安万侶は富有柿の夢を見るか。",
+      "publishedAt": "2026-12-30T12:03:06+09:00",
+      "author": {
+        "handle": "geogeist",
+        "name": "わたくさす｜あるきにすと",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/307242968/profile_dd925015859bfc97a9bbff9d46a2aee0.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/351861453/rectangle_large_type_2_3c9eb4d540abf1fd4e63f99a47a5b4f8.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "わたくさす節",
+        "タッチ",
+        "フィールドノート",
+        "古事記",
+        "四季",
+        "子規",
+        "富有柿",
+        "山の信仰",
+        "山の記録",
+        "山歩き",
+        "岐阜県",
+        "戸隠神社",
+        "文学的実験",
+        "文芸",
+        "浅倉南",
+        "登らない",
+        "登山",
+        "神話",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "21"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-30T03:57:12Z",
+      "isMember": false
+    },
     {
       "key": "n5062537b2cdd",
       "url": "https://note.com/grand_slug6557/n/n5062537b2cdd",
@@ -14435,13 +14474,14 @@
     "n4a365d2db701": "2026-12-29T15:52:27Z",
     "n5062537b2cdd": "2026-12-30T00:55:30Z",
     "na0575de00ef5": "2026-12-30T00:55:30Z",
-    "nc98513e9952b": "2026-12-30T00:55:30Z"
+    "nc98513e9952b": "2026-12-30T00:55:30Z",
+    "nc0d1daa33c3f": "2026-12-30T03:57:12Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 465,
-    "checkedArticles": 465,
+    "discoveredArticles": 466,
+    "checkedArticles": 466,
     "failedArticles": 0
   },
   "history": [
@@ -27080,11 +27120,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-30T03:57:12Z",
+      "counts": {
+        "01": 27,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 5,
+        "08": 3,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 26,
+        "14": 5,
+        "15": 12,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 15,
+        "22": 8,
+        "23": 29,
+        "24": 7,
+        "25": 9,
+        "26": 32,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 22,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 5,
+        "40": 19,
+        "41": 2,
+        "42": 5,
+        "43": 8,
+        "44": 6,
+        "45": 5,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-30T00:55:31.442Z",
+    "checkedAt": "2026-12-30T03:57:13.698Z",
     "source": {
       "snapshotId": "470492c9-cfaf-40b3-a5a7-4fa5aba1f418",
       "capturedAt": 1798582087983
