@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-31T15:50:07Z",
+  "generatedAt": "2026-12-31T18:55:32Z",
   "articles": [
     {
       "key": "n5314a75f9054",
@@ -2864,7 +2864,7 @@
       "author": {
         "handle": "serene_yarrow436",
         "name": "ポールミセス",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/357322089/profile_d8dfbf64f971b7b65f92e263eaf3d005.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/359473851/profile_5386001bcfc02adb6bd807863e6016d5.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/350567155/rectangle_large_type_2_4cffb06dd4e7e418fa979983e9767098.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -3196,7 +3196,7 @@
       "author": {
         "handle": "serene_yarrow436",
         "name": "ポールミセス",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/357322089/profile_d8dfbf64f971b7b65f92e263eaf3d005.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/359473851/profile_5386001bcfc02adb6bd807863e6016d5.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/349910580/rectangle_large_type_2_25b862ef14ff4befdf3965a66c33ceba.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -7321,7 +7321,7 @@
       "author": {
         "handle": "serene_yarrow436",
         "name": "ポールミセス",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/357322089/profile_d8dfbf64f971b7b65f92e263eaf3d005.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/359473851/profile_5386001bcfc02adb6bd807863e6016d5.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/344675936/rectangle_large_type_2_faccfda62ffb122b8432b89051d2a64e.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -14616,7 +14616,7 @@
     "status": "ok",
     "scannedPages": 10,
     "discoveredArticles": 470,
-    "checkedArticles": 471,
+    "checkedArticles": 470,
     "failedArticles": 0
   },
   "history": [
@@ -27983,11 +27983,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-31T18:55:32Z",
+      "counts": {
+        "01": 22,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 6,
+        "08": 4,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 13,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 14,
+        "22": 8,
+        "23": 31,
+        "24": 7,
+        "25": 9,
+        "26": 33,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 22,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 4,
+        "40": 19,
+        "41": 2,
+        "42": 6,
+        "43": 8,
+        "44": 6,
+        "45": 6,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-31T15:50:08.721Z",
+    "checkedAt": "2026-12-31T18:55:33.908Z",
     "source": {
       "snapshotId": "536c3365-4f90-4cc1-b586-acfcbaad0db7",
       "capturedAt": 1798668548290
