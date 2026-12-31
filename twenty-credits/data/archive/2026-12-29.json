@@ -7,11 +7,11 @@
     "since": "2026-12-29T19:00:00+09:00",
     "until": "2026-12-31T00:00:00+09:00"
   },
-  "generatedAt": "2026-12-30T23:45:23Z",
+  "generatedAt": "2026-12-31T00:15:43Z",
   "countRule": "extended-grapheme-clusters:regex-2024.11.6:unicode-16.0",
   "sourceSummary": {
     "checked": 217,
-    "extracted": 214
+    "extracted": 211
   },
   "works": [
     {
@@ -389,18 +389,6 @@
       "title": "#20字小説： 推理、不要。究極の二択ミステリー",
       "publishedAt": "2026-12-29T20:00:02+09:00",
       "url": "https://note.com/cosmos_books/n/n45e6ef3a4ae1"
-    },
-    {
-      "key": "nb110c925ca9c",
-      "text": "激しく腰動かす君、マジでどこの誰だっけ？",
-      "charCount": 20,
-      "authorName": "土下座",
-      "handle": "charm_fennel4901",
-      "creditGroup": "club",
-      "sourceType": "extracted",
-      "title": "誰？｜ミステリー20字小説",
-      "publishedAt": "2026-12-29T20:00:02+09:00",
-      "url": "https://note.com/charm_fennel4901/n/nb110c925ca9c"
     },
     {
       "key": "ndfa7086b04a2",
@@ -1219,18 +1207,6 @@
       "url": "https://note.com/hon_to_toshokan/n/ncadb98436369"
     },
     {
-      "key": "n9808781ae7b9",
-      "text": "初めてなの？マジで？フェラ上手すぎない？",
-      "charCount": 20,
-      "authorName": "土下座",
-      "handle": "charm_fennel4901",
-      "creditGroup": "club",
-      "sourceType": "extracted",
-      "title": "スキルフル｜ミステリー｜20字小説",
-      "publishedAt": "2026-12-29T20:23:25+09:00",
-      "url": "https://note.com/charm_fennel4901/n/n9808781ae7b9"
-    },
-    {
       "key": "ne5714223b8c8",
       "text": "毎晩SNSでイイネを押す人。私の裏垢だ。",
       "charCount": 20,
@@ -1709,18 +1685,6 @@
       "title": "【企画参加】狼狽え慄く箱の中【20字小説】",
       "publishedAt": "2026-12-29T22:43:13+09:00",
       "url": "https://note.com/keen_lupine944/n/n3886cea64996"
-    },
-    {
-      "key": "ncf48fe3c571e",
-      "text": "私の友人のこの方を紹介したいと思います。",
-      "charCount": 20,
-      "authorName": "📕meimeiイラストエッセイ【meimeiの中の人】＠noteアートクリエイター",
-      "handle": "meimei0909mei",
-      "creditGroup": "club",
-      "sourceType": "extracted",
-      "title": "また読みたくなるnoteの書き方",
-      "publishedAt": "2026-12-29T22:44:33+09:00",
-      "url": "https://note.com/meimei0909mei/n/ncf48fe3c571e"
     },
     {
       "key": "n9d4f3e00e399",
