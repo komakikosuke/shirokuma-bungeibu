@@ -1,36 +1,62 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2026-12-31T12:51:44Z",
+  "generatedAt": "2026-12-31T15:50:07Z",
   "articles": [
     {
-      "key": "n7f1bc698525e",
-      "url": "https://note.com/lithe_sorrel8527/n/n7f1bc698525e",
-      "title": "VIVAN・T……な渡辺家の女たち",
-      "publishedAt": "2026-12-31T17:58:46+09:00",
+      "key": "n5314a75f9054",
+      "url": "https://note.com/nokori49/n/n5314a75f9054",
+      "title": "年を越す前に",
+      "publishedAt": "2026-12-31T22:30:56+09:00",
       "author": {
-        "handle": "lithe_sorrel8527",
-        "name": "渡辺ベルナール",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/358895513/profile_348bf296b6a86a6bf1715b2ee81c24f4.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "handle": "nokori49",
+        "name": "二毛猫",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/289585285/profile_fe1133938d6d7bac687454ad323b5a6e.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
-      "imageUrl": "https://assets.st-note.com/production/uploads/images/359156575/rectangle_large_type_2_d795e8fe9572eaa6eef8d27425f03f41.png?fit=bounds&quality=85&width=1280",
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/359352736/rectangle_large_type_2_62d7e0cdf50b48fbb9e33bd2ea02fc0c.png?fit=bounds&quality=85&width=1280",
       "tags": [
-        "VIVANT",
-        "はじめてのnote",
-        "エッセイ",
-        "勘違い",
-        "大晦日",
-        "天然",
-        "愛知県",
-        "脱力系",
-        "言い間違い",
+        "二毛猫",
+        "喪失と再生",
+        "家族",
+        "小説",
+        "年越し",
+        "幻想文学",
+        "怪異",
+        "新潟県",
+        "現代ファンタジー",
+        "短編小説",
         "記事で塗る日本地図"
       ],
       "prefectures": [
-        "23"
+        "15"
       ],
       "isPaid": false,
-      "firstCollectedAt": "2026-12-31T09:54:02Z",
+      "firstCollectedAt": "2026-12-31T15:50:07Z",
+      "isMember": false
+    },
+    {
+      "key": "n61ad51ce0ae2",
+      "url": "https://note.com/proper_hyena2422/n/n61ad51ce0ae2",
+      "title": "つくば、午前零時三十六分の初詣信号と三十六個目の星",
+      "publishedAt": "2026-12-31T21:59:29+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/359326546/rectangle_large_type_2_9ccfde1b113df3cbd5bf60f47d6bed42.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "SF",
+        "つくば",
+        "短編小説",
+        "茨城県",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "08"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-31T15:50:07Z",
       "isMember": false
     },
     {
@@ -1883,7 +1909,7 @@
       "author": {
         "handle": "temari_korokoro",
         "name": "てまり（手鞠の妖精）",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/296534050/profile_c2542f01794c656aaf7ed0f1ba0daece.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/359376719/profile_e11892e6c782c5e5d5d39d6bc24c8ddf.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/352704153/rectangle_large_type_2_57c050b540bf697738168741bfea431d.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -1967,7 +1993,7 @@
       "author": {
         "handle": "temari_korokoro",
         "name": "てまり（手鞠の妖精）",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/296534050/profile_c2542f01794c656aaf7ed0f1ba0daece.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/359376719/profile_e11892e6c782c5e5d5d39d6bc24c8ddf.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/351675371/rectangle_large_type_2_88654085db4877743668fb720f520b8a.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -3141,7 +3167,7 @@
       "author": {
         "handle": "temari_korokoro",
         "name": "てまり（手鞠の妖精）",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/296534050/profile_c2542f01794c656aaf7ed0f1ba0daece.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/359376719/profile_e11892e6c782c5e5d5d39d6bc24c8ddf.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/350070623/rectangle_large_type_2_39ef4f16e5aefc4f8416cd3bd2f1f383.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -3521,7 +3547,7 @@
       "author": {
         "handle": "temari_korokoro",
         "name": "てまり（手鞠の妖精）",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/296534050/profile_c2542f01794c656aaf7ed0f1ba0daece.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/359376719/profile_e11892e6c782c5e5d5d39d6bc24c8ddf.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/348693363/rectangle_large_type_2_55330fc35929b982ee60dafa19b7a14e.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -5285,7 +5311,7 @@
       "author": {
         "handle": "temari_korokoro",
         "name": "てまり（手鞠の妖精）",
-        "avatarUrl": "https://assets.st-note.com/production/uploads/images/296534050/profile_c2542f01794c656aaf7ed0f1ba0daece.png?fit=bounds&format=jpeg&quality=85&width=330"
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/359376719/profile_e11892e6c782c5e5d5d39d6bc24c8ddf.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/346546631/rectangle_large_type_2_9d1af4945d6d097f9011e898dcff1363.png?fit=bounds&quality=85&width=1280",
       "tags": [
@@ -5713,7 +5739,7 @@
       "publishedAt": "2026-12-07T14:20:34+09:00",
       "author": {
         "handle": "mashacocco",
-        "name": "春野ことは",
+        "name": "はるのことは",
         "avatarUrl": "https://assets.st-note.com/production/uploads/images/285106101/profile_e69dc1930f2b0724ff8b0ef728febd08.png?fit=bounds&format=jpeg&quality=85&width=330"
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/346032953/rectangle_large_type_2_497594555bb3cc2d5db0b38435d025d6.png?fit=bounds&quality=85&width=1280",
@@ -8430,6 +8456,45 @@
       "isPaid": false,
       "firstCollectedAt": "2026-12-01T15:52:51Z",
       "isMember": true
+    },
+    {
+      "key": "na362094e42f6",
+      "url": "https://note.com/ample_takin9152/n/na362094e42f6",
+      "title": "南国！雨の中オオニベ狙うグルメ旅【宮崎】",
+      "publishedAt": "2026-12-01T22:45:25+09:00",
+      "author": {
+        "handle": "ample_takin9152",
+        "name": "おさかな好き｜人生を楽しむ研究所",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/340340168/profile_83fd2237fa0cf5ec869e0095ca361ae2.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343419093/rectangle_large_type_2_094e5e59b09d1b6d4a443d46982e1bed.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "note",
+        "noteはじめました",
+        "note初心者",
+        "はじめてのnote",
+        "オオニベ",
+        "オオニベ釣り",
+        "サーフフィッシング",
+        "チキン南蛮",
+        "宮崎",
+        "宮崎グルメ",
+        "宮崎県",
+        "怪魚",
+        "旅行",
+        "記事",
+        "記事で塗る日本地図",
+        "釣り",
+        "釣り旅行",
+        "食べ歩き",
+        "魚釣り"
+      ],
+      "prefectures": [
+        "45"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2026-12-31T15:50:07Z",
+      "isMember": false
     },
     {
       "key": "ndb613951932f",
@@ -14542,13 +14607,16 @@
     "n299bf026458f": "2026-12-30T15:50:01Z",
     "naa7fd0e016d4": "2026-12-30T15:50:01Z",
     "nee013a133264": "2026-12-30T21:56:31Z",
-    "n7f1bc698525e": "2026-12-31T09:54:02Z"
+    "n7f1bc698525e": "2026-12-31T09:54:02Z",
+    "n5314a75f9054": "2026-12-31T15:50:07Z",
+    "n61ad51ce0ae2": "2026-12-31T15:50:07Z",
+    "na362094e42f6": "2026-12-31T15:50:07Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 468,
-    "checkedArticles": 468,
+    "discoveredArticles": 470,
+    "checkedArticles": 471,
     "failedArticles": 0
   },
   "history": [
@@ -27863,11 +27931,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2026-12-31T15:50:07Z",
+      "counts": {
+        "01": 22,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 6,
+        "08": 4,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 13,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 14,
+        "22": 8,
+        "23": 31,
+        "24": 7,
+        "25": 9,
+        "26": 33,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 22,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 2,
+        "37": 4,
+        "38": 5,
+        "39": 4,
+        "40": 19,
+        "41": 2,
+        "42": 6,
+        "43": 8,
+        "44": 6,
+        "45": 6,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2026-12-31T12:51:45.666Z",
+    "checkedAt": "2026-12-31T15:50:08.721Z",
     "source": {
       "snapshotId": "536c3365-4f90-4cc1-b586-acfcbaad0db7",
       "capturedAt": 1798668548290
