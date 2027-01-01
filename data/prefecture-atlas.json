@@ -1,8 +1,61 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2027-01-01T12:54:44Z",
+  "generatedAt": "2027-01-01T15:58:06Z",
   "articles": [
+    {
+      "key": "n66c4dc457116",
+      "url": "https://note.com/proper_hyena2422/n/n66c4dc457116",
+      "title": "高山、午後五時三十七分の雪明かりと三十七本目のろうそく",
+      "publishedAt": "2027-01-01T21:57:40+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/359978654/rectangle_large_type_2_1fdf0fe18d49ca969691831cbe178543.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "岐阜県",
+        "恋愛",
+        "短編小説",
+        "記事で塗る日本地図",
+        "高山"
+      ],
+      "prefectures": [
+        "21"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2027-01-01T15:58:06Z",
+      "isMember": false
+    },
+    {
+      "key": "n20236dbc9d57",
+      "url": "https://note.com/lithe_sorrel8527/n/n20236dbc9d57",
+      "title": "【初夢企画】『渡辺夢日本全図』の夢旅行＿＿夢の中の架空地理",
+      "publishedAt": "2027-01-01T14:14:57+09:00",
+      "author": {
+        "handle": "lithe_sorrel8527",
+        "name": "渡辺ベルナール",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/359689469/profile_ebf943c75bbfd787bc1d3711b97fbdee.jpg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/359710883/rectangle_large_type_2_eaedaa92526dece55f08d9c22d4ecf0e.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "note書き初め",
+        "お正月",
+        "エッセイ",
+        "三重県",
+        "初夢",
+        "地図",
+        "旅",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "24"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2027-01-01T15:58:06Z",
+      "isMember": false
+    },
     {
       "key": "n5314a75f9054",
       "url": "https://note.com/nokori49/n/n5314a75f9054",
@@ -1616,7 +1669,7 @@
     {
       "key": "n4da9a0ae809f",
       "url": "https://note.com/tt_poyo3216/n/n4da9a0ae809f",
-      "title": "お伊勢参り",
+      "title": "【伊勢神宮】初めてのお伊勢参り",
       "publishedAt": "2026-12-22T07:05:15+09:00",
       "author": {
         "handle": "tt_poyo3216",
@@ -1628,7 +1681,10 @@
         "お伊勢参り",
         "三重県",
         "伊勢神宮",
+        "旅",
         "旅の記録",
+        "旅行",
+        "神社",
         "記事で塗る日本地図"
       ],
       "prefectures": [
@@ -1885,7 +1941,7 @@
     {
       "key": "n35b44077be72",
       "url": "https://note.com/tt_poyo3216/n/n35b44077be72",
-      "title": "志賀海神社",
+      "title": "【志賀海神社】",
       "publishedAt": "2026-12-20T21:10:57+09:00",
       "author": {
         "handle": "tt_poyo3216",
@@ -1894,9 +1950,12 @@
       },
       "imageUrl": "https://assets.st-note.com/production/uploads/images/352834606/rectangle_large_type_2_660c9ecd500b7ce5b212d84dfa4bf699.jpeg?fit=bounds&quality=85&width=1280",
       "tags": [
+        "パワースポット",
+        "御朱印",
         "志賀海神社",
         "旅の記録",
         "神社",
+        "福岡",
         "福岡県",
         "記事で塗る日本地図"
       ],
@@ -2810,7 +2869,7 @@
     {
       "key": "nfd6d09990827",
       "url": "https://note.com/tt_poyo3216/n/nfd6d09990827",
-      "title": "銀山温泉｜昼と夜で別の顔",
+      "title": "【銀山温泉】昼と夜で別の顔",
       "publishedAt": "2026-12-16T21:06:36+09:00",
       "author": {
         "handle": "tt_poyo3216",
@@ -2821,7 +2880,9 @@
       "tags": [
         "山形",
         "山形県",
+        "旅",
         "旅の記録",
+        "旅行",
         "温泉",
         "記事で塗る日本地図",
         "銀山温泉"
@@ -7983,6 +8044,33 @@
       "isPaid": false,
       "firstCollectedAt": "2026-12-02T19:05:27Z",
       "isMember": true
+    },
+    {
+      "key": "nab28dc182fe5",
+      "url": "https://note.com/paint_blue_gang/n/nab28dc182fe5",
+      "title": "阿波藍と青",
+      "publishedAt": "2026-12-02T22:11:13+09:00",
+      "author": {
+        "handle": "paint_blue_gang",
+        "name": "PBG",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/350681626/profile_144f2541add4430897190fbee08978d3.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/343860982/rectangle_large_type_2_d777523cfc1a204815fd2a203a6d8be7.jpeg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "エッセイ",
+        "創作",
+        "小説",
+        "徳島県",
+        "旅",
+        "短編小説",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "36"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2027-01-01T15:58:06Z",
+      "isMember": false
     },
     {
       "key": "n4b86df94a017",
@@ -14627,13 +14715,16 @@
     "n7f1bc698525e": "2026-12-31T09:54:02Z",
     "n5314a75f9054": "2026-12-31T15:50:07Z",
     "n61ad51ce0ae2": "2026-12-31T15:50:07Z",
-    "na362094e42f6": "2026-12-31T15:50:07Z"
+    "na362094e42f6": "2026-12-31T15:50:07Z",
+    "n66c4dc457116": "2027-01-01T15:58:06Z",
+    "n20236dbc9d57": "2027-01-01T15:58:06Z",
+    "nab28dc182fe5": "2027-01-01T15:58:06Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 470,
-    "checkedArticles": 470,
+    "discoveredArticles": 473,
+    "checkedArticles": 473,
     "failedArticles": 0
   },
   "history": [
@@ -28364,11 +28455,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2027-01-01T15:58:06Z",
+      "counts": {
+        "01": 22,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 6,
+        "08": 4,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 13,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 15,
+        "22": 8,
+        "23": 31,
+        "24": 8,
+        "25": 9,
+        "26": 33,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 22,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 3,
+        "37": 4,
+        "38": 5,
+        "39": 4,
+        "40": 19,
+        "41": 2,
+        "42": 6,
+        "43": 8,
+        "44": 6,
+        "45": 6,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2027-01-01T12:54:45.522Z",
+    "checkedAt": "2027-01-01T15:58:07.310Z",
     "source": {
       "snapshotId": "35e515cc-a63f-4e82-ba84-5526b018b410",
       "capturedAt": 1798755008314
