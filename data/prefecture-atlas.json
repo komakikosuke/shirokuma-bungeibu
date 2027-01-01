@@ -1,8 +1,34 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2027-01-01T15:58:06Z",
+  "generatedAt": "2027-01-01T18:50:45Z",
   "articles": [
+    {
+      "key": "n3da6aa5e88f3",
+      "url": "https://note.com/kaoruhiko01kyoto/n/n3da6aa5e88f3",
+      "title": "【下鴨便り・0101】  お正月は、食事難民さんの長〜い行列、",
+      "publishedAt": "2027-01-02T01:05:47+09:00",
+      "author": {
+        "handle": "kaoruhiko01kyoto",
+        "name": "薫ひこの京便り",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/166926172/profile_7c18dbf35facc9e621d95b37b573c5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/360027819/rectangle_large_type_2_4b19d543116174a9c42771b0fde33228.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "2027年元旦",
+        "kyoto1000diary",
+        "ファン京都",
+        "下鴨アンティシェンエ",
+        "京都府",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "26"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2027-01-01T18:50:45Z",
+      "isMember": false
+    },
     {
       "key": "n66c4dc457116",
       "url": "https://note.com/proper_hyena2422/n/n66c4dc457116",
@@ -14718,13 +14744,14 @@
     "na362094e42f6": "2026-12-31T15:50:07Z",
     "n66c4dc457116": "2027-01-01T15:58:06Z",
     "n20236dbc9d57": "2027-01-01T15:58:06Z",
-    "nab28dc182fe5": "2027-01-01T15:58:06Z"
+    "nab28dc182fe5": "2027-01-01T15:58:06Z",
+    "n3da6aa5e88f3": "2027-01-01T18:50:45Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 473,
-    "checkedArticles": 473,
+    "discoveredArticles": 474,
+    "checkedArticles": 474,
     "failedArticles": 0
   },
   "history": [
@@ -28507,11 +28534,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2027-01-01T18:50:45Z",
+      "counts": {
+        "01": 22,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 6,
+        "08": 4,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 13,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 15,
+        "22": 8,
+        "23": 31,
+        "24": 8,
+        "25": 9,
+        "26": 34,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 5,
+        "31": 3,
+        "32": 22,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 3,
+        "37": 4,
+        "38": 5,
+        "39": 4,
+        "40": 19,
+        "41": 2,
+        "42": 6,
+        "43": 8,
+        "44": 6,
+        "45": 6,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2027-01-01T15:58:07.310Z",
+    "checkedAt": "2027-01-01T18:50:45.929Z",
     "source": {
       "snapshotId": "35e515cc-a63f-4e82-ba84-5526b018b410",
       "capturedAt": 1798755008314
