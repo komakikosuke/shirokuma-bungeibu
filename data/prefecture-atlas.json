@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2027-01-01T21:53:07Z",
+  "generatedAt": "2027-01-02T00:55:15Z",
   "articles": [
     {
       "key": "n3da6aa5e88f3",
@@ -14196,6 +14196,35 @@
       "isMember": false
     },
     {
+      "key": "n165f506a9364",
+      "url": "https://note.com/dainauki/n/n165f506a9364",
+      "title": "こんな場所に行きました【友ヶ島】 in 2025",
+      "publishedAt": "2026-01-07T15:04:10+09:00",
+      "author": {
+        "handle": "dainauki",
+        "name": "だいな",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/264000748/profile_e9a4dcd2fc74bd75cbecd8d92214ed5d.jpeg?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/241980741/rectangle_large_type_2_38ca6df7475b5a50f784df6b3377c925.jpg?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "お気に入り写真",
+        "一度は行きたいあの場所",
+        "友ヶ島",
+        "和歌山県",
+        "四日坊主でいいじゃない",
+        "旅行記録",
+        "日記",
+        "行ってみた",
+        "記事で塗る日本地図"
+      ],
+      "prefectures": [
+        "30"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2027-01-02T00:55:15Z",
+      "isMember": false
+    },
+    {
       "key": "n97c99f9bef9c",
       "url": "https://note.com/point_mazuhakore/n/n97c99f9bef9c",
       "title": "楽天ﾓﾊﾞｲﾙ✕ﾃﾞｨｽﾞﾆｰｼｰ✕混雑日✕朝一は他社と同様に繋がりづらい、それより他の攻略の方が重要①早起き②入園直前のQR表示時,機内ﾓｰﾄﾞ③ｴﾝﾄﾗﾝｽから少し離れてDPA④ｶｰﾄﾞ決済した事あるﾒﾝﾊﾞｰがDPA取得(楽天カード初使用時はenaviで本人確認&制限解除)...を行う| Poma Noah",
@@ -14745,13 +14774,14 @@
     "n66c4dc457116": "2027-01-01T15:58:06Z",
     "n20236dbc9d57": "2027-01-01T15:58:06Z",
     "nab28dc182fe5": "2027-01-01T15:58:06Z",
-    "n3da6aa5e88f3": "2027-01-01T18:50:45Z"
+    "n3da6aa5e88f3": "2027-01-01T18:50:45Z",
+    "n165f506a9364": "2027-01-02T00:55:15Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 474,
-    "checkedArticles": 474,
+    "discoveredArticles": 475,
+    "checkedArticles": 475,
     "failedArticles": 0
   },
   "history": [
@@ -28638,11 +28668,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2027-01-02T00:55:15Z",
+      "counts": {
+        "01": 22,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 6,
+        "08": 4,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 13,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 15,
+        "22": 8,
+        "23": 31,
+        "24": 8,
+        "25": 9,
+        "26": 34,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 6,
+        "31": 3,
+        "32": 22,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 3,
+        "37": 4,
+        "38": 5,
+        "39": 4,
+        "40": 19,
+        "41": 2,
+        "42": 6,
+        "43": 8,
+        "44": 6,
+        "45": 6,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2027-01-01T21:53:08.482Z",
+    "checkedAt": "2027-01-02T00:55:16.440Z",
     "source": {
       "snapshotId": "3b47b012-4911-4edc-8cab-cad3737f43eb",
       "capturedAt": 1798839664451
