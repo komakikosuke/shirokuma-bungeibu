@@ -1,8 +1,33 @@
 {
   "version": 1,
   "tag": "記事で塗る日本地図",
-  "generatedAt": "2027-01-02T12:51:48Z",
+  "generatedAt": "2027-01-02T15:55:16Z",
   "articles": [
+    {
+      "key": "n4e8adaea67c6",
+      "url": "https://note.com/proper_hyena2422/n/n4e8adaea67c6",
+      "title": "境港、午前六時三十八分の水揚げと三十八杯目のカニ汁",
+      "publishedAt": "2027-01-02T21:57:22+09:00",
+      "author": {
+        "handle": "proper_hyena2422",
+        "name": "proper_hyena2422",
+        "avatarUrl": "https://assets.st-note.com/production/uploads/images/342334358/profile_439d78e93b7c065ddbd7bd4b012064f8.png?fit=bounds&format=jpeg&quality=85&width=330"
+      },
+      "imageUrl": "https://assets.st-note.com/production/uploads/images/360604299/rectangle_large_type_2_924422f6fc2308a2494ec5e8b30fd9ea.png?fit=bounds&quality=85&width=1280",
+      "tags": [
+        "ヒューマンドラマ",
+        "境港",
+        "短編小説",
+        "記事で塗る日本地図",
+        "鳥取県"
+      ],
+      "prefectures": [
+        "31"
+      ],
+      "isPaid": false,
+      "firstCollectedAt": "2027-01-02T15:55:16Z",
+      "isMember": false
+    },
     {
       "key": "n3da6aa5e88f3",
       "url": "https://note.com/kaoruhiko01kyoto/n/n3da6aa5e88f3",
@@ -14775,13 +14800,14 @@
     "n20236dbc9d57": "2027-01-01T15:58:06Z",
     "nab28dc182fe5": "2027-01-01T15:58:06Z",
     "n3da6aa5e88f3": "2027-01-01T18:50:45Z",
-    "n165f506a9364": "2027-01-02T00:55:15Z"
+    "n165f506a9364": "2027-01-02T00:55:15Z",
+    "n4e8adaea67c6": "2027-01-02T15:55:16Z"
   },
   "sync": {
     "status": "ok",
     "scannedPages": 10,
-    "discoveredArticles": 475,
-    "checkedArticles": 475,
+    "discoveredArticles": 476,
+    "checkedArticles": 476,
     "failedArticles": 0
   },
   "history": [
@@ -28928,11 +28954,63 @@
         "46": 9,
         "47": 5
       }
+    },
+    {
+      "at": "2027-01-02T15:55:16Z",
+      "counts": {
+        "01": 22,
+        "02": 6,
+        "03": 7,
+        "04": 6,
+        "05": 6,
+        "06": 39,
+        "07": 6,
+        "08": 4,
+        "09": 5,
+        "10": 3,
+        "11": 9,
+        "12": 7,
+        "13": 27,
+        "14": 5,
+        "15": 13,
+        "16": 26,
+        "17": 2,
+        "18": 14,
+        "19": 7,
+        "20": 9,
+        "21": 15,
+        "22": 8,
+        "23": 31,
+        "24": 8,
+        "25": 9,
+        "26": 34,
+        "27": 22,
+        "28": 16,
+        "29": 12,
+        "30": 6,
+        "31": 4,
+        "32": 22,
+        "33": 12,
+        "34": 12,
+        "35": 4,
+        "36": 3,
+        "37": 4,
+        "38": 5,
+        "39": 4,
+        "40": 19,
+        "41": 2,
+        "42": 6,
+        "43": 8,
+        "44": 6,
+        "45": 6,
+        "46": 9,
+        "47": 5
+      }
     }
   ],
   "membership": {
     "status": "ok",
-    "checkedAt": "2027-01-02T12:51:49.371Z",
+    "checkedAt": "2027-01-02T15:55:17.231Z",
     "source": {
       "snapshotId": "3b47b012-4911-4edc-8cab-cad3737f43eb",
       "capturedAt": 1798839664451
